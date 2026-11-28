@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1785,
+    "postings_tracked": 1783,
     "sources": 1,
     "companies": 667,
     "last_updated": "2026-11-28"
@@ -11489,24 +11489,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:76f81261-3cc0-45e5-938b-cc7d06c83756",
-      "company": "HP Inc.",
-      "title": "Software Quality Assurance Intern",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4802",
-      "date_posted": "2026-10-28",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -25816,23 +25798,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:6af66330-0329-40f5-abaf-5feaf563f36d",
-      "company": "Textron",
-      "title": "Software Engineer Intern - Sea Systems",
-      "location": "Hunt Valley, Cockeysville, MD",
-      "locations": [
-        "Hunt Valley, Cockeysville, MD"
-      ],
-      "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342935",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
