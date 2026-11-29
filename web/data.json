@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1784,
+    "postings_tracked": 1785,
     "sources": 1,
     "companies": 669,
     "last_updated": "2026-11-29"
@@ -21103,6 +21103,24 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2d6b647d-ac44-4539-b4ac-403a696b90b1",
+      "company": "Rippling",
+      "title": "Data Science Intern - Summer 2027",
+      "location": "SF",
+      "locations": [
+        "SF"
+      ],
+      "url": "https://ats.rippling.com/rippling/jobs/f255bf03-9173-4c0a-8a18-7cc43c27ded8",
+      "date_posted": "2026-09-22",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
