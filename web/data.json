@@ -2,7 +2,7 @@
   "stats": {
     "postings_tracked": 1784,
     "sources": 1,
-    "companies": 668,
+    "companies": 669,
     "last_updated": "2026-11-29"
   },
   "postings": [
@@ -4021,21 +4021,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:f3ce032f-3da7-469e-99e8-99c6b50ddb73",
-      "company": "Northrop Grumman",
-      "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-      "location": "Morrisville, NC",
-      "locations": [
-        "Morrisville, NC"
-      ],
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1",
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": []
     },
     {
       "id": "simplify:de9353f8-ecea-4256-bbfc-b3c2d5db2fcf",
@@ -21121,24 +21106,6 @@
       ]
     },
     {
-      "id": "simplify:2d6b647d-ac44-4539-b4ac-403a696b90b1",
-      "company": "Rippling",
-      "title": "Data Science Intern - Summer 2027",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://ats.rippling.com/rippling/jobs/f255bf03-9173-4c0a-8a18-7cc43c27ded8",
-      "date_posted": "2026-09-22",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
       "company": "Rippling",
       "title": "Machine Learning Software Engineer Intern - Summer 2027",
@@ -23971,6 +23938,38 @@
       "degrees": [
         "Bachelor's"
       ]
+    },
+    {
+      "id": "simplify:17a13553-3723-4841-bb49-b6cbc0c78591",
+      "company": "TTM Technologies",
+      "title": "Software Engineer Intern",
+      "location": "Farmingdale, NY",
+      "locations": [
+        "Farmingdale, NY"
+      ],
+      "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+      "date_posted": "2026-09-09",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:0175b4b6-cb44-4fcb-911c-b32b7c786a9c",
+      "company": "TTM Technologies",
+      "title": "Electrical Engineering Intern",
+      "location": "Syracuse, NY",
+      "locations": [
+        "Syracuse, NY"
+      ],
+      "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineering-Intern_R17947",
+      "date_posted": "2026-09-09",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
     },
     {
       "id": "simplify:536606c4-92da-492e-9413-10a39c4c011b",
