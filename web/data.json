@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1783,
+    "postings_tracked": 1784,
     "sources": 1,
-    "companies": 667,
-    "last_updated": "2026-11-28"
+    "companies": 668,
+    "last_updated": "2026-11-29"
   },
   "postings": [
     {
@@ -39,6 +39,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:ef1ea86c-fd3e-4590-a846-7dd436755c2a",
+      "company": "General Dynamics Mission Systems",
+      "title": "Electrical Design Engineer-Hardware Intern",
+      "location": "Pittsfield, MA",
+      "locations": [
+        "Pittsfield, MA"
+      ],
+      "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+      "date_posted": "2026-11-28",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -1135,25 +1152,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:9836ddb1-23e2-48e9-a1d2-508f9e46ab0f",
-      "company": "RTX",
-      "title": "FPGA Electrical Engineer Intern - Summer 2027",
-      "location": "El Segundo, CA",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532",
-      "date_posted": "2026-11-24",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -10563,6 +10561,23 @@
         "Bachelor's",
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:def9df22-e128-4dda-9596-1d0de6902d93",
+      "company": "Snowflake",
+      "title": "Product Management Intern",
+      "location": "Menlo Park, CA",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true",
+      "date_posted": "2026-10-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "MBA"
       ]
     },
     {
