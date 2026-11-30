@@ -2,8 +2,8 @@
   "stats": {
     "postings_tracked": 1785,
     "sources": 1,
-    "companies": 669,
-    "last_updated": "2026-11-29"
+    "companies": 668,
+    "last_updated": "2026-11-30"
   },
   "postings": [
     {
@@ -5865,24 +5865,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:de5725f8-73f9-4e2d-aaef-780c14e2bb0a",
-      "company": "Trane Technologies",
-      "title": "Product Management Engineering Co-op",
-      "location": "Pueblo, CO / Grand Rapids, MI",
-      "locations": [
-        "Pueblo, CO",
-        "Grand Rapids, MI"
-      ],
-      "url": "https://careers.tranetechnologies.com/global/en/job/JR-10435",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -26214,6 +26196,23 @@
       "date_posted": "2026-09-01",
       "deadline": "",
       "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:b0648d71-d12b-4d3a-8b63-eb8af57bde8d",
+      "company": "Genuine Parts Company",
+      "title": "Software Developer Intern",
+      "location": "Birmingham, AL",
+      "locations": [
+        "Birmingham, AL"
+      ],
+      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140",
+      "date_posted": "2026-09-01",
+      "deadline": "",
+      "season": "Summer 2026",
       "category": "Software",
       "degrees": [
         "Bachelor's"
