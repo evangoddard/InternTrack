@@ -1,11 +1,85 @@
 {
   "stats": {
-    "postings_tracked": 1785,
+    "postings_tracked": 1778,
     "sources": 1,
-    "companies": 668,
+    "companies": 666,
     "last_updated": "2026-11-30"
   },
   "postings": [
+    {
+      "id": "simplify:432e60f0-f4e4-4063-bb04-172b596b03a8",
+      "company": "Nucor",
+      "title": "Software Engineer Intern",
+      "location": "Rock Hill, SC",
+      "locations": [
+        "Rock Hill, SC"
+      ],
+      "url": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors",
+      "date_posted": "2026-11-30",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:e84c9944-c428-4580-a943-cb580209929f",
+      "company": "Dymon Asia Capital",
+      "title": "Quantitative Engineering & Data Internship - Systematic Futures",
+      "location": "London, UK / Singapore",
+      "locations": [
+        "London, UK",
+        "Singapore"
+      ],
+      "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
+      "date_posted": "2026-11-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:e9b7ba96-1fa9-4822-a207-495549d58286",
+      "company": "Dymon Asia Capital",
+      "title": "Quantitative Research Intern - Systematic Futures",
+      "location": "London, UK / Singapore",
+      "locations": [
+        "London, UK",
+        "Singapore"
+      ],
+      "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+      "date_posted": "2026-11-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:37d341cc-fdae-4247-9560-7bcd7e6f2e54",
+      "company": "Travelers",
+      "title": "Data Science Leadership Development Program Intern",
+      "location": "Hartford, CT / St Paul, MN",
+      "locations": [
+        "Hartford, CT",
+        "St Paul, MN"
+      ],
+      "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+      "date_posted": "2026-11-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:b4b316f2-73f4-4cbc-acd9-c0cc67ba0d78",
       "company": "Applied Materials",
@@ -5833,6 +5907,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:d02a74dd-8183-4a37-8203-b66654240269",
+      "company": "NextEra Energy",
+      "title": "Software Engineering Intern - Technical",
+      "location": "St Paul, MN",
+      "locations": [
+        "St Paul, MN"
+      ],
+      "url": "https://jobs.nexteraenergy.com/job/Juno-Beach-Summer-Intern-Technical-FL-33408/1450749000/?ats=successfactors",
+      "date_posted": "2026-11-13",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -12396,23 +12487,6 @@
       ]
     },
     {
-      "id": "simplify:00953f3c-6f6f-4019-b9c6-068ae4854c7e",
-      "company": "General Dynamics Mission Systems",
-      "title": "Systems Engineering Intern - Sonar",
-      "location": "Manassas, VA",
-      "locations": [
-        "Manassas, VA"
-      ],
-      "url": "https://careers-gdms.icims.com/jobs/75796/job?mobile=true&needsRedirect=false",
-      "date_posted": "2026-10-26",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:ac0eeab5-5595-4d4b-978c-2ca02dc6caa7",
       "company": "Dell Technologies",
       "title": "Data Science Intern",
@@ -14080,78 +14154,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:a3402104-9822-4ba3-8b75-e30551bc1b32",
-      "company": "Graphcore",
-      "title": "Software Engineer Intern - Drivers and Utilities",
-      "location": "Bristol, UK",
-      "locations": [
-        "Bristol, UK"
-      ],
-      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894376002",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:5d44526a-f8fc-4069-b5c4-3c14ef37ef6d",
-      "company": "Graphcore",
-      "title": "Silicon Intern",
-      "location": "Bristol, UK / Cambridge, UK",
-      "locations": [
-        "Bristol, UK",
-        "Cambridge, UK"
-      ],
-      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8879329002",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:1485ec07-2c14-4ae8-a084-e66e813ed92a",
-      "company": "Graphcore",
-      "title": "Hardware Intern",
-      "location": "Bristol, UK",
-      "locations": [
-        "Bristol, UK"
-      ],
-      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894753002",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:2daa0935-6cda-4a8e-abbb-535d071cc192",
-      "company": "Graphcore",
-      "title": "Firmware Intern",
-      "location": "Bristol, UK",
-      "locations": [
-        "Bristol, UK"
-      ],
-      "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894770002",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -16012,23 +16014,6 @@
       ]
     },
     {
-      "id": "simplify:f07c4188-7f6d-47ee-b9ab-5a380934c27d",
-      "company": "Manulife Financial",
-      "title": "Software Engineer Intern",
-      "location": "Waterloo, ON, Canada",
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
-      "date_posted": "2026-10-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:8efc5434-3c49-410a-90f6-5f6124037e2b",
       "company": "General Motors",
       "title": "Product Management Intern - Vehicle Autonomy",
@@ -17591,24 +17576,6 @@
       ]
     },
     {
-      "id": "simplify:fd295519-9a15-422a-a9c7-36067c9a404a",
-      "company": "Modernizing Medicine",
-      "title": "Software Engineer Intern",
-      "location": "Boca Raton, FL",
-      "locations": [
-        "Boca Raton, FL"
-      ],
-      "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
-      "date_posted": "2026-10-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:9336555d-472f-4804-b5f7-a1e52e004ac6",
       "company": "General Motors",
       "title": "Autonomous Driving Software Engineer Intern",
@@ -18606,24 +18573,6 @@
       ]
     },
     {
-      "id": "simplify:fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
-      "company": "ABB",
-      "title": "AI Engineering Intern - Business Systems",
-      "location": "Cary, NC",
-      "locations": [
-        "Cary, NC"
-      ],
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:dc82a841-9a85-4033-ac1d-61f15f22a355",
       "company": "GE Healthcare",
       "title": "Electrical Engineering Technician Co-op",
@@ -18650,24 +18599,6 @@
         "Torrance, CA"
       ],
       "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19827",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:9f1c1a85-4cae-4368-9581-1d11c5fa2ed0",
-      "company": "RTX",
-      "title": "FPGA Engineer Intern",
-      "location": "McKinney, TX",
-      "locations": [
-        "McKinney, TX"
-      ],
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/FPGA-Engineering-Intern--Summer-2027--Onsite-_01880037",
       "date_posted": "2026-10-06",
       "deadline": "",
       "season": "Summer 2027",
@@ -25379,24 +25310,6 @@
       ]
     },
     {
-      "id": "simplify:124b21b2-cf3e-4f05-b00b-9a085a704bbe",
-      "company": "GE Vernova",
-      "title": "Hardware Engineer Intern - Critical Infrastructure Communications",
-      "location": "Rochester, NY",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Rochester/GE-Vernova-Grid-Solutions---Hardware-Engineering-Intern--Critical-Infrastructure-Communications----Spring-Summer-2027_R5051647-1",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:f455fc61-2abc-42c1-96e2-b19e6f175508",
       "company": "Sierra Nevada Corporation",
       "title": "Software Engineer Intern",
@@ -26282,23 +26195,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:bb2f8b27-d8ac-4010-844d-cd271e47879e",
-      "company": "Vermeer",
-      "title": "Software Engineer Intern - IT",
-      "location": "Pella, IA",
-      "locations": [
-        "Pella, IA"
-      ],
-      "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/IT-Software-Engineer-Internship-Summer-2027_REQ-22178",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
       "degrees": [
         "Bachelor's"
       ]
@@ -28403,23 +28299,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:093ca891-a330-4763-aeb5-b6195cb0df79",
-      "company": "KeyBank",
-      "title": "Analytics and Quantitative Modeling Intern - Analytics & Quantitative Modeling",
-      "location": "Cleveland, OH",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Cleveland-OH/XMLNAME-2027-Summer-Analytics-and-Quantitative-Modeling-Internship--Cleveland_R-41380",
-      "date_posted": "2026-08-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
