@@ -1,11 +1,30 @@
 {
   "stats": {
-    "postings_tracked": 1740,
+    "postings_tracked": 1739,
     "sources": 1,
     "companies": 673,
     "last_updated": "2026-12-05"
   },
   "postings": [
+    {
+      "id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
+      "company": "Seven Research",
+      "title": "Machine Learning Engineer Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+      "date_posted": "2026-12-05",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:f19abac7-34db-421e-bbfb-6b4bf288fca8",
       "company": "Starfish Space",
@@ -9675,53 +9694,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": []
-    },
-    {
-      "id": "simplify:e832399b-6fc9-412c-8faf-1b119592a939",
-      "company": "DreamWorks Animation",
-      "title": "Streaming Platforms \u2013 Product Management Intern",
-      "location": "NYC",
-      "locations": [
-        "NYC"
-      ],
-      "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:afbcd8c5-60ad-498a-905c-6a091dffe1a3",
-      "company": "DreamWorks Animation",
-      "title": "Software Engineer Intern",
-      "location": "NYC",
-      "locations": [
-        "NYC"
-      ],
-      "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
-    },
-    {
-      "id": "simplify:cd84e473-a1ed-43d0-aa60-ec9767d01242",
-      "company": "DreamWorks Animation",
-      "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-      "location": "NYC",
-      "locations": [
-        "NYC"
-      ],
-      "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": []
     },
     {
@@ -21383,6 +21355,24 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
+      "company": "Rippling",
+      "title": "Machine Learning Software Engineer Intern - Summer 2027",
+      "location": "SF",
+      "locations": [
+        "SF"
+      ],
+      "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
+      "date_posted": "2026-09-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
