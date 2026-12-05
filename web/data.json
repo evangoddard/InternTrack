@@ -1,11 +1,30 @@
 {
   "stats": {
-    "postings_tracked": 1744,
+    "postings_tracked": 1740,
     "sources": 1,
-    "companies": 676,
+    "companies": 673,
     "last_updated": "2026-12-05"
   },
   "postings": [
+    {
+      "id": "simplify:f19abac7-34db-421e-bbfb-6b4bf288fca8",
+      "company": "Starfish Space",
+      "title": "Software Engineer Intern",
+      "location": "Tukwila, WA",
+      "locations": [
+        "Tukwila, WA"
+      ],
+      "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+      "date_posted": "2026-12-05",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
       "company": "Honeywell",
@@ -595,6 +614,26 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:47254cbe-8e4e-4823-9498-2c31032a6739",
+      "company": "NVIDIA",
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "location": "Canada +2 more",
+      "locations": [
+        "Canada",
+        "Santa Clara, CA",
+        "United States"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+      "date_posted": "2026-12-04",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -8793,23 +8832,6 @@
       ]
     },
     {
-      "id": "simplify:54a75919-6e10-4a6a-8257-af5ebf85bf60",
-      "company": "NBCUniversal",
-      "title": "Software Engineer Intern",
-      "location": "Universal City, LA",
-      "locations": [
-        "Universal City, LA"
-      ],
-      "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529",
-      "date_posted": "2026-11-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:c48a8bd9-394e-4903-9aca-c9b457df42a3",
       "company": "Samsung",
       "title": "AI System Architecture Research Scientist Intern",
@@ -11614,23 +11636,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:5e330896-c4d5-49b9-815e-79ff21bc19c7",
-      "company": "LexisNexis Risk Solutions",
-      "title": "Product Management Intern - Insurance",
-      "location": "Alpharetta, GA",
-      "locations": [
-        "Alpharetta, GA"
-      ],
-      "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
-      "date_posted": "2026-11-02",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -18652,24 +18657,6 @@
       ]
     },
     {
-      "id": "simplify:c8f21f2d-6090-47e0-9b3c-d232b71af4e6",
-      "company": "Waymo",
-      "title": "Perception Intern - Robotics",
-      "location": "Mountain View, CA",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
-      "date_posted": "2026-10-07",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:7482de07-822e-4441-b97e-1d36e1c60853",
       "company": "Tenstorrent",
       "title": "Hardware Intern - Architecture - AI HW & System on a Chip",
@@ -21399,24 +21386,6 @@
       ]
     },
     {
-      "id": "simplify:93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
-      "company": "Rippling",
-      "title": "Machine Learning Software Engineer Intern - Summer 2027",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
-      "date_posted": "2026-09-22",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:7d13cca3-9bb7-4870-9711-350dc2d4a39e",
       "company": "Two Sigma",
       "title": "Hardware Engineering Intern",
@@ -21788,24 +21757,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:9e8ec50b-4857-4cc5-b158-8915ba1d6071",
-      "company": "TRC Companies",
-      "title": "Software Engineer Intern",
-      "location": "Calgary, AB, Canada",
-      "locations": [
-        "Calgary, AB, Canada"
-      ],
-      "url": "https://careers.trccompanies.com/jobs/26840?icims=1",
-      "date_posted": "2026-09-18",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Associate's"
       ]
     },
     {
@@ -22383,6 +22334,24 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:25dd4ce6-5b41-41fb-9f9c-dabce0749a16",
+      "company": "Citadel Securities",
+      "title": "Quantitative Researcher Intern - US",
+      "location": "Miami, FL / NYC",
+      "locations": [
+        "Miami, FL",
+        "NYC"
+      ],
+      "url": "https://www.citadelsecurities.com/careers/details/quantitative-researcher-post-doctoral-intern-us/",
+      "date_posted": "2026-09-15",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "Quant",
+      "degrees": [
+        "PhD"
       ]
     },
     {
@@ -24331,24 +24300,6 @@
       ]
     },
     {
-      "id": "simplify:30dd5981-4dd4-4270-a114-1f8d10583205",
-      "company": "Ingredion",
-      "title": "Supply Chain Data Science Intern",
-      "location": "Westchester, IL",
-      "locations": [
-        "Westchester, IL"
-      ],
-      "url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/Global-Supply-Chain-Data-Science-Intern_Req-40226-1",
-      "date_posted": "2026-09-08",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:107f6694-f8a2-45ff-bb58-e77552dc317c",
       "company": "RTX",
       "title": "Software Engineer Co-op",
@@ -24790,24 +24741,6 @@
       "season": "Summer 2027 / Fall 2027 / Winter 2028 / Spring 2028 / Summer 2028",
       "category": "Hardware",
       "degrees": [
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:282fc534-4cf8-4c34-b2b9-92e29bff62ce",
-      "company": "CNA Insurance",
-      "title": "Technology Internship - Software Engineering",
-      "location": "Chicago, IL",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Chicago-IL-USA/Technology-Internship-Program--Software-Engineering-_R-8107",
-      "date_posted": "2026-09-04",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
         "Master's"
       ]
     },
