@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1742,
+    "postings_tracked": 1746,
     "sources": 1,
     "companies": 673,
     "last_updated": "2026-12-06"
@@ -3862,6 +3862,24 @@
       "degrees": []
     },
     {
+      "id": "simplify:119db96f-72b5-430c-ab66-31ab464115ab",
+      "company": "Skyworks",
+      "title": "Firmware Co-op",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors",
+      "date_posted": "2026-11-24",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:11f4ffec-8602-40ac-b28a-7e926f238340",
       "company": "WSP",
       "title": "Geographic Information Systems Science Intern",
@@ -6009,23 +6027,6 @@
       ]
     },
     {
-      "id": "simplify:09de125b-81fc-4aaf-abf4-9de34a890a79",
-      "company": "Texas Instruments",
-      "title": "Systems Engineer Intern - Gan",
-      "location": "Dallas, TX",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388",
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:d2751e58-6e6b-4d56-89ff-009147539a34",
       "company": "Texas Instruments",
       "title": "Compute In-Memory System Engineer Intern",
@@ -7531,6 +7532,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:7773a702-7d45-44c7-b86b-0b8ad53a257b",
+      "company": "Toyota Research Institute",
+      "title": "Research Intern - Spatial Intelligence for Robotics",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply",
+      "date_posted": "2026-11-16",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
         "PhD"
       ]
     },
@@ -12655,6 +12673,25 @@
       ]
     },
     {
+      "id": "simplify:1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+      "company": "Skyworks",
+      "title": "Digital Systems Engineering Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
+      "date_posted": "2026-10-28",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:1c6d1a76-8aaa-45c0-aed9-3c1dee238b16",
       "company": "Nintendo",
       "title": "Software Engineer Intern - CPU Debugger - NTD",
@@ -13480,6 +13517,23 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:21e5f93e-c355-40ee-9a8f-0065071b8782",
+      "company": "Skyworks",
+      "title": "Software Engineer Intern - Software R&D",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors",
+      "date_posted": "2026-10-26",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:1d87e6f3-bd5a-4035-b658-93ab445d8967",
@@ -16774,23 +16828,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:07aad510-60aa-4f59-a810-1efbb9d74d6f",
-      "company": "Indie",
-      "title": "Applications Software Developer Intern",
-      "location": "Aliso Viejo, CA",
-      "locations": [
-        "Aliso Viejo, CA"
-      ],
-      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
-      "date_posted": "2026-10-14",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -21591,6 +21628,42 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1bf66123-b5cc-4e7a-bf00-983666df4088",
+      "company": "Skyworks",
+      "title": "Product Test Engineer Co-op",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Austin-Co-Op-TX-78702/1431937600/?ats=successfactors",
+      "date_posted": "2026-09-21",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1671cc1d-e232-4d35-84da-0a15a2189a9d",
+      "company": "Skyworks",
+      "title": "Software Engineer Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors",
+      "date_posted": "2026-09-21",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
         "Master's"
       ]
     },
