@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1739,
+    "postings_tracked": 1742,
     "sources": 1,
     "companies": 673,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   "postings": [
     {
@@ -10814,6 +10814,23 @@
       ]
     },
     {
+      "id": "simplify:7da3c280-040c-4a6b-bbdc-ccf7e3d9f527",
+      "company": "Susquehanna International Group",
+      "title": "Machine Learning Research Intern",
+      "location": "Bala Cynwyd, PA",
+      "locations": [
+        "Bala Cynwyd, PA"
+      ],
+      "url": "https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false",
+      "date_posted": "2026-11-05",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:15d406e9-3878-4d74-9dad-5e1263d13af7",
       "company": "General Dynamics Mission Systems",
       "title": "Engineer Intern - Infrastructure Hardware/Network",
@@ -11213,21 +11230,6 @@
         "Bachelor's",
         "Master's"
       ]
-    },
-    {
-      "id": "simplify:18a5b607-afda-4651-8127-866b02920c87",
-      "company": "Logiqal",
-      "title": "Quantum Error Correction and Architecture Intern",
-      "location": "Princeton, NJ",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "url": "https://jobs.ashbyhq.com/logiqal/2ee3439f-b612-408e-ad7c-1012362c640f/application?embed=true",
-      "date_posted": "2026-11-04",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:ebba2264-4c43-465b-b345-797fd47295cd",
@@ -11673,23 +11675,6 @@
       "season": "",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:150a2f8b-ff3c-4b5e-b0e9-62ac7286a822",
-      "company": "ParetoHealth",
-      "title": "Product Manager Intern",
-      "location": "Philadelphia, PA",
-      "locations": [
-        "Philadelphia, PA"
-      ],
-      "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006",
-      "date_posted": "2026-11-02",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:3e3542da-92e1-4fce-8d59-ea40698747be",
@@ -12791,6 +12776,24 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:b49479c8-08f3-4e18-b9aa-00ebbcbf2f9d",
+      "company": "Intuitive Surgical",
+      "title": "Manufacturing Software Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
+      "date_posted": "2026-10-28",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -14769,6 +14772,27 @@
       ]
     },
     {
+      "id": "simplify:e41fbb04-5d3a-4afb-bf00-859f48e0a2aa",
+      "company": "Uline",
+      "title": "Software Developer Intern",
+      "location": "Waukegan, IL +4 more",
+      "locations": [
+        "Waukegan, IL",
+        "Milwaukee, WI",
+        "Glenview, IL",
+        "Pleasant Prairie, WI",
+        "Kenosha, WI"
+      ],
+      "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537",
+      "date_posted": "2026-10-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:ccdb3dc3-8922-4bcb-b317-28364bbe1843",
       "company": "Intel",
       "title": "Compiler Engineering Intern",
@@ -15830,6 +15854,24 @@
       "degrees": []
     },
     {
+      "id": "simplify:7279833d-80f1-47a8-a643-9f4ca1885c6b",
+      "company": "Jain Global",
+      "title": "Quantitative Research Intern - Equity Arbitrage",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617-1",
+      "date_posted": "2026-10-19",
+      "deadline": "",
+      "season": "",
+      "category": "Quant",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:409557ba-787e-483f-90a0-5070340bc017",
       "company": "NVIDIA",
       "title": "ASIC Verification Intern",
@@ -16732,6 +16774,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:07aad510-60aa-4f59-a810-1efbb9d74d6f",
+      "company": "Indie",
+      "title": "Applications Software Developer Intern",
+      "location": "Aliso Viejo, CA",
+      "locations": [
+        "Aliso Viejo, CA"
+      ],
+      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
+      "date_posted": "2026-10-14",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
