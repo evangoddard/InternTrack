@@ -1,11 +1,29 @@
 {
   "stats": {
-    "postings_tracked": 1746,
+    "postings_tracked": 1759,
     "sources": 1,
-    "companies": 673,
+    "companies": 676,
     "last_updated": "2026-12-06"
   },
   "postings": [
+    {
+      "id": "simplify:14de3c35-e9be-473f-8731-cc251ccaaa07",
+      "company": "Intel",
+      "title": "GPU Compiler Engineer Intern",
+      "location": "Hillsboro, OR / Folsom, CA",
+      "locations": [
+        "Hillsboro, OR",
+        "Folsom, CA"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+      "date_posted": "2026-12-06",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
       "company": "Seven Research",
@@ -23,6 +41,23 @@
         "Bachelor's",
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:d4a3b4bc-1846-4589-8667-a402d2e76552",
+      "company": "Skyworks",
+      "title": "Test Engineer Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors",
+      "date_posted": "2026-12-05",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -785,6 +820,21 @@
       "degrees": [
         "Bachelor's"
       ]
+    },
+    {
+      "id": "simplify:d5d8d2c7-783e-454c-af38-273cd79f2bf4",
+      "company": "TE Connectivity",
+      "title": "Product Management Intern",
+      "location": "Middletown, PA",
+      "locations": [
+        "Middletown, PA"
+      ],
+      "url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
+      "date_posted": "2026-12-03",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": []
     },
     {
       "id": "simplify:aa54dd51-bbb1-4309-bb70-06359f2061c8",
@@ -5303,6 +5353,24 @@
       ]
     },
     {
+      "id": "simplify:3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
+      "company": "Biohub",
+      "title": "AI Research Scientist Intern",
+      "location": "Redwood City, CA / NYC",
+      "locations": [
+        "Redwood City, CA",
+        "NYC"
+      ],
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+      "date_posted": "2026-11-20",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:c4cc35c2-b5a9-489d-bd2f-538c715c8761",
       "company": "Lucid Motors",
       "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027",
@@ -9439,6 +9507,24 @@
       ]
     },
     {
+      "id": "simplify:3d4d9a7e-4ba0-4871-8e32-fba72eacecdf",
+      "company": "Skyworks",
+      "title": "Product Test Engineer Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors",
+      "date_posted": "2026-11-10",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:ad7a72cf-ccd7-4926-a711-e4ff9a6f8520",
       "company": "Legrand",
       "title": "Product Management Intern",
@@ -10760,6 +10846,24 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:c856142a-f394-49c5-b12d-1b6b4aaade29",
+      "company": "Toyota Research Institute",
+      "title": "Robotics Intern - Human-Robot Interaction",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
+      "date_posted": "2026-11-05",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -12692,6 +12796,25 @@
       ]
     },
     {
+      "id": "simplify:7247b331-f878-4713-9f63-e34b3468a727",
+      "company": "Skyworks",
+      "title": "Product Management Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors",
+      "date_posted": "2026-10-28",
+      "deadline": "",
+      "season": "",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
       "id": "simplify:1c6d1a76-8aaa-45c0-aed9-3c1dee238b16",
       "company": "Nintendo",
       "title": "Software Engineer Intern - CPU Debugger - NTD",
@@ -13144,6 +13267,25 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:a943755a-40a9-40b7-a44d-e72c39c8e2c2",
+      "company": "Skyworks",
+      "title": "Test Engineering Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/?ats=successfactors",
+      "date_posted": "2026-10-27",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
     },
     {
       "id": "simplify:28d0195c-1d74-4ea8-af4b-8d6f20cb117c",
@@ -16710,6 +16852,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:8aff9184-5cc8-4994-994f-c6d82b5cb3cb",
+      "company": "TE Connectivity",
+      "title": "Software Engineer Intern",
+      "location": "Webster, NY",
+      "locations": [
+        "Webster, NY"
+      ],
+      "url": "https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000/?ats=successfactors",
+      "date_posted": "2026-10-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -21212,6 +21371,21 @@
       ]
     },
     {
+      "id": "simplify:930d3a8d-8b5a-4a93-8042-36c829121162",
+      "company": "Skyworks",
+      "title": "AI/ML Intern",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors",
+      "date_posted": "2026-09-24",
+      "deadline": "",
+      "season": "Winter 2027 / Summer 2027 / Fall 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
       "id": "simplify:576efb35-6523-4979-8e5d-7188d3bd98b9",
       "company": "Enterprise Holdings",
       "title": "Data Engineer Intern - IT",
@@ -21344,6 +21518,23 @@
       "deadline": "",
       "season": "Summer 2028",
       "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:b4aee133-62d1-422b-906d-3ccb6a5e95e4",
+      "company": "Colgate-Palmolive",
+      "title": "Digital Product Management Intern",
+      "location": "Overland Park, KS",
+      "locations": [
+        "Overland Park, KS"
+      ],
+      "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors",
+      "date_posted": "2026-09-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
       "degrees": [
         "Bachelor's"
       ]
@@ -26336,6 +26527,24 @@
       ]
     },
     {
+      "id": "simplify:6fdf122b-0104-4446-9555-cc2d2eb22573",
+      "company": "Skyworks",
+      "title": "Data Engineering Co-op",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors",
+      "date_posted": "2026-08-28",
+      "deadline": "",
+      "season": "Summer 2027 / Fall 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:2e492cf4-1ab3-4d87-8635-ac464c92fb94",
       "company": "Hewlett Packard Enterprise",
       "title": "Product Management Intern",
@@ -26958,6 +27167,24 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:a2ef705e-4179-4cfa-b899-7f2e4cb54065",
+      "company": "Skyworks",
+      "title": "Radio Frequency Front End Modules Co-op",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Modules-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1422359300/?ats=successfactors",
+      "date_posted": "2026-08-24",
+      "deadline": "",
+      "season": "Summer 2027 / Fall 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Master's",
         "PhD"
       ]
     },
