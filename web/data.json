@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1759,
+    "postings_tracked": 1756,
     "sources": 1,
-    "companies": 676,
-    "last_updated": "2026-12-06"
+    "companies": 674,
+    "last_updated": "2026-12-07"
   },
   "postings": [
     {
@@ -2147,25 +2147,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:fbeedce7-3f15-4e82-8eb5-14b234263cb7",
-      "company": "United Educators",
-      "title": "Product Management Intern",
-      "location": "Bethesda, MD",
-      "locations": [
-        "Bethesda, MD"
-      ],
-      "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
-      "date_posted": "2026-12-01",
-      "deadline": "",
-      "season": "",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's",
-        "Associate's",
-        "JD"
       ]
     },
     {
@@ -25599,41 +25580,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:41911f17-07a7-48d7-851e-c45ea9dc2e89",
-      "company": "TWG Global",
-      "title": "Data Science Intern - MAQR",
-      "location": "Santa Monica, CA",
-      "locations": [
-        "Santa Monica, CA"
-      ],
-      "url": "https://apply.workable.com/twgai/j/AC536E5EE2/apply",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:249dfb65-9e20-4363-a0e2-63f60ee6ee41",
-      "company": "TWG Global",
-      "title": "Data Science Intern - SOLT",
-      "location": "Santa Monica, CA",
-      "locations": [
-        "Santa Monica, CA"
-      ],
-      "url": "https://apply.workable.com/twgai/j/263B34D737/apply",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
