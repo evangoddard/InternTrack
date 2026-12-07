@@ -1,27 +1,80 @@
 {
   "stats": {
-    "postings_tracked": 1756,
+    "postings_tracked": 1751,
     "sources": 1,
-    "companies": 674,
+    "companies": 671,
     "last_updated": "2026-12-07"
   },
   "postings": [
     {
-      "id": "simplify:14de3c35-e9be-473f-8731-cc251ccaaa07",
-      "company": "Intel",
-      "title": "GPU Compiler Engineer Intern",
-      "location": "Hillsboro, OR / Folsom, CA",
+      "id": "simplify:2f6f4ddf-a349-4287-bb0e-7b89c460bd8e",
+      "company": "Honeywell Aerospace",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Tewkesbury, UK",
       "locations": [
-        "Hillsboro, OR",
-        "Folsom, CA"
+        "Tewkesbury, UK"
       ],
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
-      "date_posted": "2026-12-06",
+      "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790",
+      "date_posted": "2026-12-07",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:be780d34-2eb4-4df4-bf81-acc6659daab5",
+      "company": "Apple",
+      "title": "Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+      "location": "London, UK",
+      "locations": [
+        "London, UK"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200698078",
+      "date_posted": "2026-12-07",
       "deadline": "",
       "season": "",
-      "category": "Software",
+      "category": "AI/ML/Data",
       "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:d399c341-4a3c-4c0f-96e3-69859255bb3e",
+      "company": "Solventum",
+      "title": "Data Science Intern",
+      "location": "Eagan, MN",
+      "locations": [
+        "Eagan, MN"
+      ],
+      "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+      "date_posted": "2026-12-06",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+      "company": "RTX",
+      "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+      "location": "Connecticut / East Hartford, CT",
+      "locations": [
+        "Connecticut",
+        "East Hartford, CT"
+      ],
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+      "date_posted": "2026-12-06",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -304,23 +357,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:954f9373-fd46-49bf-abea-1414344ef13f",
-      "company": "Chick-fil-A",
-      "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-      "location": "Atlanta, GA",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
-      "date_posted": "2026-12-04",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:1e4feefc-c4b1-43be-9809-42cd9459bded",
@@ -1011,24 +1047,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:6ca248a0-0aef-43d6-b39a-2a3fef4b3775",
-      "company": "Northrop Grumman",
-      "title": "Computer Systems Analyst Intern",
-      "location": "Linthicum Heights, MD",
-      "locations": [
-        "Linthicum Heights, MD"
-      ],
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -4751,25 +4769,6 @@
       ]
     },
     {
-      "id": "simplify:049e7c3d-16e1-4ab9-adde-4ece12c192be",
-      "company": "Genentech",
-      "title": "Software Engineer Intern - Robotics - Lab Automation",
-      "location": "South SF",
-      "locations": [
-        "South SF"
-      ],
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
-      "date_posted": "2026-11-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
       "company": "Neogen",
       "title": "Embedded Systems Engineer Intern",
@@ -5840,24 +5839,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:aa0bb621-9994-4c59-bf19-588c3ec268c6",
-      "company": "Advance Auto Parts",
-      "title": "Data Science Intern",
-      "location": "Raleigh, NC",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "url": "https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1",
-      "date_posted": "2026-11-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -7212,21 +7193,6 @@
       ]
     },
     {
-      "id": "simplify:d41e138a-8737-4f04-8bfc-1cf248d694a2",
-      "company": "Havas",
-      "title": "Data & Analytics Platformer Intern",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/Data---Analytics-Platformer_JR0101641",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
       "id": "simplify:14cf296e-5ae4-4ed9-af34-b633a9f68b7d",
       "company": "Warp Sciences",
       "title": "Robot Learning Intern - Robotics Learning",
@@ -7244,21 +7210,6 @@
         "Master's",
         "PhD"
       ]
-    },
-    {
-      "id": "simplify:cd5de118-e876-4d4d-a89d-8260ff33254d",
-      "company": "Havas",
-      "title": "Junior Google Analytics Platformer Intern",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/Google--Analytics--Enablement-Platformer_JR0101727",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": []
     },
     {
       "id": "simplify:0d7f3334-a2be-4353-86dc-4628c5717a0c",
@@ -11035,64 +10986,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:e60dfb39-6279-46ca-9802-7328d053355a",
-      "company": "PayPal",
-      "title": "Machine Learning Engineer Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://paypal.eightfold.ai/careers/job/274922983149",
-      "date_posted": "2026-11-05",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:9e2a3eab-c04d-4789-a788-f263deafe9ab",
-      "company": "PayPal",
-      "title": "Mobile Engineer Intern",
-      "location": "Austin, TX +4 more",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA",
-        "Chicago, IL",
-        "Omaha, NE",
-        "Scottsdale, AZ"
-      ],
-      "url": "https://paypal.eightfold.ai/careers/job/274922982818",
-      "date_posted": "2026-11-05",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:895e7a39-8d76-43eb-8176-ea90e58b2223",
-      "company": "PayPal",
-      "title": "Data Scientist Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://paypal.eightfold.ai/careers/job/274922982821",
-      "date_posted": "2026-11-05",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -18411,6 +18304,25 @@
       ]
     },
     {
+      "id": "simplify:9187fc2c-03e7-4644-8d01-d1d0a44fc73d",
+      "company": "Workday",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
+      "locations": [
+        "Toronto, ON, Canada",
+        "Vancouver, BC, Canada"
+      ],
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
+      "date_posted": "2026-10-09",
+      "deadline": "",
+      "season": "Winter 2027 / Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:a88c4837-dfcb-4510-8be0-2b25c43d5754",
       "company": "Waymo",
       "title": "Summer Intern - Machine Learning - Planning/Prediction",
@@ -21930,26 +21842,6 @@
       ]
     },
     {
-      "id": "simplify:e90daa3f-ccbc-4cb4-a7b9-b19d4eaf6594",
-      "company": "Fidelity Investments",
-      "title": "Quantitative Development & Data Science Intern",
-      "location": "Boston, MA +2 more",
-      "locations": [
-        "Boston, MA",
-        "Jersey City, NJ",
-        "Merrimack, NH"
-      ],
-      "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/200-Seaport-Blvd-Boston-MA/Quantitative-Development---Data-Science-Internship_2134404",
-      "date_posted": "2026-09-21",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Quant",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:5292f2d8-70e9-44a6-a50e-aea6724dfacd",
       "company": "Symbotic",
       "title": "Software Engineer",
@@ -25102,6 +24994,24 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:cebe2404-0f14-43f7-a80e-93b201cd0441",
+      "company": "InfiniteQuant",
+      "title": "Quantitative Developer Intern",
+      "location": "Dubai - United Arab Emirates / NYC",
+      "locations": [
+        "Dubai - United Arab Emirates",
+        "NYC"
+      ],
+      "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147163879",
+      "date_posted": "2026-09-03",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
       "degrees": [
         "Bachelor's"
       ]
