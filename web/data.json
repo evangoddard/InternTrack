@@ -2,10 +2,79 @@
   "stats": {
     "postings_tracked": 1749,
     "sources": 1,
-    "companies": 674,
+    "companies": 672,
     "last_updated": "2026-12-08"
   },
   "postings": [
+    {
+      "id": "simplify:49777806-d11d-4a4b-8912-8f746f402c4e",
+      "company": "Thorlabs",
+      "title": "Graduate Software Engineering Scholarship Programme Intern",
+      "location": "Ely, UK",
+      "locations": [
+        "Ely, UK"
+      ],
+      "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
+      "company": "Samsung",
+      "title": "Generative AI Software Engineer Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:98b5a9b6-9b3e-4e0a-9a9c-906ca759af1a",
+      "company": "ByteDance",
+      "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:f50b8554-b043-4841-8f08-99b7b8700279",
+      "company": "Woven",
+      "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:d969f4a7-068d-48ad-a4f3-0fcf14f0f5c3",
       "company": "Synopsys",
@@ -38,6 +107,23 @@
       "category": "Software",
       "degrees": [
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:a42361e1-3b85-4ba7-bcc8-13f27e565342",
+      "company": "Smartsheet",
+      "title": "Software Engineering Intern - Vsactual",
+      "location": "Bellevue, WA",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -121,6 +207,23 @@
       "season": "",
       "category": "Software",
       "degrees": []
+    },
+    {
+      "id": "simplify:e5b3e14d-c3ad-4946-ba43-d81148fc8179",
+      "company": "Smartsheet",
+      "title": "Software Engineer Intern - Find Team",
+      "location": "Bellevue, WA",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+      "date_posted": "2026-12-07",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:b3494712-a43c-4332-988a-29ccb4df689d",
@@ -585,6 +688,25 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2e30605e-0ce4-44c8-9bdf-7065b7d76dbf",
+      "company": "Bristol Myers Squibb",
+      "title": "Spatial Omics Data Platform & AI Agents Intern",
+      "location": "Cambridge, MA / Princeton, NJ",
+      "locations": [
+        "Cambridge, MA",
+        "Princeton, NJ"
+      ],
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+      "date_posted": "2026-12-07",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -1611,23 +1733,6 @@
       ]
     },
     {
-      "id": "simplify:e9e2ec9c-5503-428a-8e79-a1f6cbd3fedd",
-      "company": "Zebra Technologies",
-      "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-      "location": "Holtsville, NY",
-      "locations": [
-        "Holtsville, NY"
-      ],
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:9bd89768-abf8-405b-943c-305d6851c853",
       "company": "Analog Devices",
       "title": "Design Evaluation Engineer Intern - Summer 2027",
@@ -2568,23 +2673,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:56915002-69cc-4e19-84cc-caea96c1262b",
-      "company": "Cryptic Vector",
-      "title": "Electrical Engineer Intern",
-      "location": "Cincinnati, OH",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529916009",
-      "date_posted": "2026-12-01",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -6384,24 +6472,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:23c15372-9632-404c-a541-af54e55a15f8",
-      "company": "Lucid Motors",
-      "title": "AI & Data Intern - Applied AI/Machine Learning",
-      "location": "Newark, CA",
-      "locations": [
-        "Newark, CA"
-      ],
-      "url": "https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007",
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:bfc7b38a-bae3-4573-8b03-da5a8bbff0de",
       "company": "Lucid Motors",
       "title": "Embedded Software Intern",
@@ -8547,23 +8617,6 @@
       ]
     },
     {
-      "id": "simplify:ec82affa-7a1c-4750-af20-7ed5c5aabcd6",
-      "company": "Samsung",
-      "title": "AI Systems Performance Engineer Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202927003",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Hardware",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:2893eedc-72f1-40de-824d-9bcf11d29bd1",
       "company": "Samsung",
       "title": "SSD Firmware Development Intern",
@@ -9323,6 +9376,23 @@
       ]
     },
     {
+      "id": "simplify:895887b9-4d2a-4f50-bc34-3b9a8b82d541",
+      "company": "TikTok",
+      "title": "Platform Campaign Project Intern",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "url": "https://lifeattiktok.com/search/7706422460086159669",
+      "date_posted": "2026-11-11",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:9d5b1383-ff73-4c8f-b6f4-0197c46a6c9f",
       "company": "Bask Health",
       "title": "Product Management Intern",
@@ -9851,6 +9921,24 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:ff657a88-b620-4eb7-ab4d-c7ec92fada51",
+      "company": "Wayve",
+      "title": "Research Scientist Intern - GAIA World Models",
+      "location": "London, UK",
+      "locations": [
+        "London, UK"
+      ],
+      "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
+      "date_posted": "2026-11-10",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -14191,25 +14279,6 @@
       ]
     },
     {
-      "id": "simplify:25742b69-ab27-4a60-b5cb-6409d23c5bfe",
-      "company": "Multiply Labs",
-      "title": "Robotics Software Engineer Intern",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://jobs.lever.co/multiplylabs/acca98ab-c206-4f71-b7a5-6977e4828586/apply",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:9ee09be0-74d4-4f17-be8c-6ee90eefdb45",
       "company": "Meta",
       "title": "Research Scientist Intern - AI Core Machine Learning",
@@ -14624,6 +14693,23 @@
       ]
     },
     {
+      "id": "simplify:9e4636b4-4768-4f2d-9f37-957a86be35e0",
+      "company": "TikTok",
+      "title": "Seller Content Project Intern",
+      "location": "LA",
+      "locations": [
+        "LA"
+      ],
+      "url": "https://lifeattiktok.com/search/7699387964317600053",
+      "date_posted": "2026-10-23",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:e8ea91cb-3fa7-4221-b767-41057050b8cb",
       "company": "Analog Devices",
       "title": "Design Verification Intern",
@@ -14659,24 +14745,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:aa6b3f61-8852-49af-89cc-be95af37f033",
-      "company": "GlobalFoundries",
-      "title": "New Product Development Test Engineer Intern",
-      "location": "Richardson, TX",
-      "locations": [
-        "Richardson, TX"
-      ],
-      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer-Intern--Summer-2027-_JR-2603957",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -15393,23 +15461,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:42bed99f-4c2b-48e8-8628-267f69e7eaca",
-      "company": "Picton Mahoney Asset Management",
-      "title": "Data Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://pictonmahoney.bamboohr.com/careers/387/",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -19299,24 +19350,6 @@
       ]
     },
     {
-      "id": "simplify:8a42bb1e-8594-4567-9b1b-3293a2451a1f",
-      "company": "Judi Health",
-      "title": "Data Engineer Intern",
-      "location": "NYC / Denver, CO",
-      "locations": [
-        "NYC",
-        "Denver, CO"
-      ],
-      "url": "https://job-boards.greenhouse.io/judihealth/jobs/5418671008",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:ac58dc2d-b396-4361-bb77-56d82fb06fbb",
       "company": "Astera Labs",
       "title": "Platform Solutions Product Management Intern",
@@ -20005,24 +20038,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:3547945d-8818-43f2-878c-5ba1e5fc23e5",
-      "company": "Arc",
-      "title": "Electrical Hardware Engineering Intern",
-      "location": "Torrance, CA",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442853008",
-      "date_posted": "2026-10-02",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -25134,21 +25149,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
-      "degrees": []
-    },
-    {
-      "id": "simplify:6d54d38d-e5ea-4b4e-8d05-dbea32923015",
-      "company": "Shure",
-      "title": "Application Systems Development Intern - Motive Mix",
-      "location": "Niles, IL",
-      "locations": [
-        "Niles, IL"
-      ],
-      "url": "https://careersus-shure.icims.com/jobs/5021/job?mobile=true&needsRedirect=false",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
       "degrees": []
     },
     {
