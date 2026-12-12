@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1763,
+    "postings_tracked": 1762,
     "sources": 1,
     "companies": 678,
     "last_updated": "2026-12-12"
@@ -2820,24 +2820,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:ac439b9e-f181-49b4-8c99-d03558039e49",
-      "company": "Northrop Grumman",
-      "title": "AI and Data Analyst Intern",
-      "location": "Falls Church, VA",
-      "locations": [
-        "Falls Church, VA"
-      ],
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
-      "date_posted": "2026-12-07",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:4086daaa-9c7d-431c-99b0-11b9e21952b8",
       "company": "Underwriters Laboratories",
       "title": "Data Science Intern",
@@ -3454,6 +3436,23 @@
       "degrees": [
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
+      "company": "Cantor Fitzgerald",
+      "title": "FPGA Technology Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+      "date_posted": "2026-12-03",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -8532,23 +8531,6 @@
       "degrees": [
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:de5b84ef-da26-41b7-a59d-1dd83d33491c",
-      "company": "Fiskars Group",
-      "title": "Product Management Intern",
-      "location": "Middleton, WI",
-      "locations": [
-        "Middleton, WI"
-      ],
-      "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520",
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -20899,25 +20881,6 @@
       ]
     },
     {
-      "id": "simplify:93b4a798-697c-42d2-a104-cda1bb152b83",
-      "company": "General Motors",
-      "title": "Software Engineer Intern - AV/AI Platform",
-      "location": "Sunnyvale, CA / Warren, MI",
-      "locations": [
-        "Sunnyvale, CA",
-        "Warren, MI"
-      ],
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-      "date_posted": "2026-10-02",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:7221b5ee-e8cc-4524-8eaa-271123e68f19",
       "company": "Vanguard",
       "title": "College to Corporate Investment Systems Intern",
@@ -22490,6 +22453,25 @@
       ]
     },
     {
+      "id": "simplify:9cb80a43-fcfd-473d-8145-5aba8bb71782",
+      "company": "Marvell",
+      "title": "Test Engineering Intern",
+      "location": "Irvine, CA +2 more",
+      "locations": [
+        "Irvine, CA",
+        "Santa Clara, CA",
+        "Westlake Village, CA"
+      ],
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
+      "date_posted": "2026-09-21",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:d2c8d6aa-577e-4c0d-8edc-a385f1d6ad60",
       "company": "Symbotic",
       "title": "Hardware Engineer",
@@ -23692,6 +23674,21 @@
       "degrees": [
         "Bachelor's"
       ]
+    },
+    {
+      "id": "simplify:ff444496-1e1f-48f2-9ca2-7d93404b7eea",
+      "company": "Formlabs",
+      "title": "Hardware R&D Engineering Intern",
+      "location": "Somerville, MA",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
+      "date_posted": "2026-09-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
     },
     {
       "id": "simplify:e424769d-79d0-4699-9b2b-74dde7962427",
@@ -25031,25 +25028,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:c0c88d91-0dc1-44d5-84a4-0d4aa282ead5",
-      "company": "Cboe",
-      "title": "Software Engineer Intern - Web",
-      "location": "Chicago, IL +2 more",
-      "locations": [
-        "Chicago, IL",
-        "Kansas City, MO",
-        "NYC"
-      ],
-      "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Software-Engineer-Intern_R-4654",
-      "date_posted": "2026-09-08",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
