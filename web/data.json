@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1762,
+    "postings_tracked": 1760,
     "sources": 1,
-    "companies": 678,
-    "last_updated": "2026-12-12"
+    "companies": 676,
+    "last_updated": "2026-12-13"
   },
   "postings": [
     {
@@ -19,6 +19,23 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8d682f24-8036-4fc0-898b-0a505cfe4336",
+      "company": "Terranova",
+      "title": "Embedded Systems Engineer Intern - Summer 2027",
+      "location": "Berkeley, CA",
+      "locations": [
+        "Berkeley, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true",
+      "date_posted": "2026-12-12",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
@@ -444,24 +461,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": [
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:fddb03c4-5ab3-4b23-9752-167fada38094",
-      "company": "Planet Labs",
-      "title": "Software Engineer Intern - Enterprise AI",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-      "date_posted": "2026-12-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
         "Master's"
       ]
     },
@@ -964,23 +963,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:1e306da7-c943-41c5-a50a-ab98f3399d60",
-      "company": "Northrop Grumman",
-      "title": "Hardware Electronics Engineering Intern",
-      "location": "Apopka, FL",
-      "locations": [
-        "Apopka, FL"
-      ],
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120",
-      "date_posted": "2026-12-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:c2323a35-fd04-4724-ad64-f1ae8032c2ac",
@@ -19258,23 +19240,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:03eb8bf0-819f-42fb-9468-e63bf47f7af3",
-      "company": "BorgWarner",
-      "title": "Systems Integration Engineer Intern",
-      "location": "Kokomo, IN",
-      "locations": [
-        "Kokomo, IN"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/System-Integration-Intern_R2026-4042",
-      "date_posted": "2026-10-09",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
