@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1760,
+    "postings_tracked": 1761,
     "sources": 1,
-    "companies": 676,
-    "last_updated": "2026-12-13"
+    "companies": 677,
+    "last_updated": "2026-12-14"
   },
   "postings": [
     {
@@ -1990,6 +1990,23 @@
       ]
     },
     {
+      "id": "simplify:bc9dd616-1c69-4f0e-aab4-0570894b0fc0",
+      "company": "Banner Engineering",
+      "title": "Electrical Engineer Intern",
+      "location": "Plymouth, MN",
+      "locations": [
+        "Plymouth, MN"
+      ],
+      "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:eedfbc7b-439b-4911-8bb2-204b97a51d22",
       "company": "Kroll Bond Rating Agency",
       "title": "Quantitative Modeling Intern",
@@ -2558,6 +2575,23 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:afb1c77d-46e0-47b3-94fe-ef5cebd2a4ed",
+      "company": "Robert Bosch Venture Capital",
+      "title": "Scalable Firmware Update Systems Intern",
+      "location": "Pittsburgh, PA",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165827644",
+      "date_posted": "2026-12-07",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "PhD"
       ]
     },
     {
@@ -3296,21 +3330,6 @@
         "Master's",
         "PhD"
       ]
-    },
-    {
-      "id": "simplify:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-      "company": "Parsons",
-      "title": "Data Science Intern",
-      "location": "Huntsville, AL",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
-      "date_posted": "2026-12-04",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": []
     },
     {
       "id": "simplify:86fe6940-f296-4dc1-a921-65985edf985c",
@@ -20846,6 +20865,25 @@
       ]
     },
     {
+      "id": "simplify:93b4a798-697c-42d2-a104-cda1bb152b83",
+      "company": "General Motors",
+      "title": "Software Engineer Intern - AV/AI Platform",
+      "location": "Sunnyvale, CA / Warren, MI",
+      "locations": [
+        "Sunnyvale, CA",
+        "Warren, MI"
+      ],
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+      "date_posted": "2026-10-02",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:7221b5ee-e8cc-4524-8eaa-271123e68f19",
       "company": "Vanguard",
       "title": "College to Corporate Investment Systems Intern",
@@ -22413,25 +22451,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:9cb80a43-fcfd-473d-8145-5aba8bb71782",
-      "company": "Marvell",
-      "title": "Test Engineering Intern",
-      "location": "Irvine, CA +2 more",
-      "locations": [
-        "Irvine, CA",
-        "Santa Clara, CA",
-        "Westlake Village, CA"
-      ],
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
-      "date_posted": "2026-09-21",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
