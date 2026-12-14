@@ -1,11 +1,266 @@
 {
   "stats": {
-    "postings_tracked": 1761,
+    "postings_tracked": 1759,
     "sources": 1,
-    "companies": 677,
+    "companies": 674,
     "last_updated": "2026-12-14"
   },
   "postings": [
+    {
+      "id": "simplify:82875514-d862-4925-bc6c-5dfbaf007231",
+      "company": "Tampa International Forest Products",
+      "title": "AI & Business Systems Development Intern",
+      "location": "Tampa, FL",
+      "locations": [
+        "Tampa, FL"
+      ],
+      "url": "https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:466f3c40-f664-49de-8a48-8549eb34eb63",
+      "company": "Quest Analytics",
+      "title": "Data Engineer Intern - Summer 2027",
+      "location": "Overland Park, KS",
+      "locations": [
+        "Overland Park, KS"
+      ],
+      "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:aa65ff07-6333-4f82-9aff-88f9d864dae4",
+      "company": "Frazer-Nash Consultancy",
+      "title": "Data Science & Software Engineer Intern",
+      "location": "Leatherhead, UK",
+      "locations": [
+        "Leatherhead, UK"
+      ],
+      "url": "https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:36d570cb-0459-473f-8789-61743ea7ef06",
+      "company": "Point72",
+      "title": "Macro Data Analyst Intern",
+      "location": "London, UK",
+      "locations": [
+        "London, UK"
+      ],
+      "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:f5bdf702-20cc-40d9-b711-978e3dc12884",
+      "company": "Royal Bank of Canada",
+      "title": "Developer Co-op - Software Developer",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:acf80d35-006f-44b1-b1c7-f57dcdf1c154",
+      "company": "Royal Bank of Canada",
+      "title": "Capital Markets Co-op - QTS - Software Developer",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:06c97586-77a3-40fd-b95f-215037179d61",
+      "company": "Royal Bank of Canada",
+      "title": "Technology & Operations Developer Co-op - Software Developer",
+      "location": "Montreal, QC, Canada +4 more",
+      "locations": [
+        "Montreal, QC, Canada",
+        "Toronto, ON, Canada",
+        "Calgary, AB, Canada",
+        "Vancouver, BC, Canada",
+        "Halifax Regional Municipality, NS, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
+      "company": "Rockwell Automation",
+      "title": "Robotics Research Co-op - Physical AI",
+      "location": "Waterloo, ON, Canada",
+      "locations": [
+        "Waterloo, ON, Canada"
+      ],
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8912f875-586b-4416-9d66-bf20d4607d35",
+      "company": "Invenergy",
+      "title": "Data Engineer Intern - Operations Engineering",
+      "location": "Chicago, IL",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
+      "company": "HoYoverse",
+      "title": "Pretraining Infrastructure Researcher Intern",
+      "location": "Mountain View, CA",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:43ddcf19-678d-4b24-8f92-45e309c409d3",
+      "company": "Royal Bank of Canada",
+      "title": "Quantitative Technology Services Co-op - Capital Markets",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:09b36260-b58c-4582-850d-9ee04409b99d",
+      "company": "Parsons",
+      "title": "Electrical Engineering Intern",
+      "location": "Huntsville, AL",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:7c0852a6-c318-4991-b967-971ce5d678b4",
+      "company": "Freddie Mac",
+      "title": "Software Engineering and Data Intern",
+      "location": "McLean, VA",
+      "locations": [
+        "McLean, VA"
+      ],
+      "url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:cdc27a64-74b2-41c3-9bb6-460f3241e8f6",
+      "company": "Royal Bank of Canada",
+      "title": "Data Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:27aa35d9-d27d-422e-8cad-aa7f1e9badd8",
+      "company": "Royal Bank of Canada",
+      "title": "Product Management Analyst Intern - CDO",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": []
+    },
     {
       "id": "simplify:3e3e0ced-0aa4-4a94-80a9-5475332cbc44",
       "company": "Pinterest",
@@ -240,38 +495,6 @@
       "season": "",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:87e9db48-70ac-4605-a49b-884ef8f3faab",
-      "company": "Dana",
-      "title": "Electrical Design and Embedded Software Intern",
-      "location": "Boucherville, QC, Canada",
-      "locations": [
-        "Boucherville, QC, Canada"
-      ],
-      "url": "https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors",
-      "date_posted": "2026-12-11",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": []
-    },
-    {
-      "id": "simplify:e490970e-f104-44b6-90a6-ecd681d3fac6",
-      "company": "Dana",
-      "title": "Electrical Design and Embedded Software Engineer Intern",
-      "location": "Boucherville, QC, Canada",
-      "locations": [
-        "Boucherville, QC, Canada"
-      ],
-      "url": "https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors",
-      "date_posted": "2026-12-11",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:d2611cb0-845a-4f2a-ba12-ca18c805cd48",
@@ -1181,25 +1404,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:4d7bf680-4d9c-42a0-b068-0036f3403b5d",
-      "company": "Royal Bank of Canada",
-      "title": "Software Developer Co-op",
-      "location": "Montreal, QC, Canada +4 more",
-      "locations": [
-        "Montreal, QC, Canada",
-        "Toronto, ON, Canada",
-        "Calgary, AB, Canada",
-        "Vancouver, BC, Canada",
-        "Halifax Regional Municipality, NS, Canada"
-      ],
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
-      "date_posted": "2026-12-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
-    },
-    {
       "id": "simplify:f8bbae54-8df6-4630-8fc7-eb0207dcecb0",
       "company": "FormFactor",
       "title": "Automation Software Engineer Intern",
@@ -1215,21 +1419,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:5a9d9971-15e8-4379-87aa-e4a0ba776d05",
-      "company": "Royal Bank of Canada",
-      "title": "Technology & Operations Co-op - Technical Systems Analyst",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
-      "date_posted": "2026-12-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:747a490e-a9e2-4169-88b4-80abd4e7a87e",
@@ -1695,21 +1884,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": []
-    },
-    {
-      "id": "simplify:9db9f8ee-1408-4b36-84e2-404d47fff863",
-      "company": "Royal Bank of Canada",
-      "title": "Data Analyst Intern - Personal Banking",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": []
     },
     {
@@ -2272,23 +2446,6 @@
       ]
     },
     {
-      "id": "simplify:88e64909-beb5-453a-9302-f6fdac50ae46",
-      "company": "Viavi Solutions",
-      "title": "Software Engineer Intern",
-      "location": "Indianapolis, IN",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:3debc5b2-10a8-43ec-a80d-01284e512962",
       "company": "Leidos",
       "title": "Site Reliability Engineering Metrics Analyst Intern",
@@ -2371,24 +2528,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
-      "company": "NVIDIA",
-      "title": "Research Intern - Monai-Physio",
-      "location": "Durham, NC",
-      "locations": [
-        "Durham, NC"
-      ],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -3745,23 +3884,6 @@
       ]
     },
     {
-      "id": "simplify:885cd65a-3156-469d-9e61-e2622f872483",
-      "company": "Elevance Health",
-      "title": "Behavioral Health Product Management Intern",
-      "location": "Atlanta, GA",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:75f56a04-4059-4b1e-b46a-650c197887c1",
       "company": "Marvell",
       "title": "Hardware & Design Verification Intern",
@@ -3776,24 +3898,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:88f48764-6c86-4fc7-b473-00ac8a7bec00",
-      "company": "Moog",
-      "title": "Electrical Engineer Intern - FPGA Design",
-      "location": "East Aurora, NY",
-      "locations": [
-        "East Aurora, NY"
-      ],
-      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -4482,6 +4586,24 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
+      "company": "SAS",
+      "title": "AI and Data Science Intern",
+      "location": "Marlow, UK",
+      "locations": [
+        "Marlow, UK"
+      ],
+      "url": "https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false",
+      "date_posted": "2026-12-02",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -5454,21 +5576,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:1accb3be-2917-4ba9-bbad-e22e30bc9b73",
-      "company": "Trimble",
-      "title": "Software Engineering Intern",
-      "location": "Portsmouth, NH",
-      "locations": [
-        "Portsmouth, NH"
-      ],
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965",
-      "date_posted": "2026-11-30",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:998a2321-93cb-45d3-b32c-7892ecd825c0",
@@ -11686,26 +11793,6 @@
       ]
     },
     {
-      "id": "simplify:85e39c78-3214-458c-8c40-cb7cf34d83a1",
-      "company": "Persona AI",
-      "title": "Humanoid Robotics Software Intern",
-      "location": "Houston, TX / Pensacola, FL",
-      "locations": [
-        "Houston, TX",
-        "Pensacola, FL"
-      ],
-      "url": "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "Spring 2027 / Summer 2027 / Fall 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:956ebdb0-0f9f-4dbf-9e87-cc04a1c35594",
       "company": "Analog Devices",
       "title": "Machine Learning for Computational Sensing Research Intern",
@@ -15470,21 +15557,6 @@
         "Bachelor's",
         "Master's"
       ]
-    },
-    {
-      "id": "simplify:983d9672-a6fb-489d-b4c7-b5528e825fe9",
-      "company": "Glencore",
-      "title": "Industrial Placement Intern - Quantitative Research - Analytics",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5013289101",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": []
     },
     {
       "id": "simplify:ceb699dc-3064-45df-b7bc-da8b373ba861",
@@ -19282,24 +19354,6 @@
       ]
     },
     {
-      "id": "simplify:5bf92a94-5d4b-4a85-a6c6-ede434a4e74b",
-      "company": "Applied Materials",
-      "title": "Electrical Engineer Intern",
-      "location": "Santa Clara, CA",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Electrical-Engineer---BS-MS-Degree---Santa-Clara-_R2629428",
-      "date_posted": "2026-10-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:9187fc2c-03e7-4644-8d01-d1d0a44fc73d",
       "company": "Workday",
       "title": "Machine Learning Engineer Intern",
@@ -22099,24 +22153,6 @@
       ]
     },
     {
-      "id": "simplify:c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
-      "company": "Booz Allen",
-      "title": "Quantum Research Intern - Summer 2027",
-      "location": "Washington, DC",
-      "locations": [
-        "Washington, DC"
-      ],
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027---Quantum-Research-Intern_R0250129",
-      "date_posted": "2026-09-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:2d6b647d-ac44-4539-b4ac-403a696b90b1",
       "company": "Rippling",
       "title": "Data Science Intern - Summer 2027",
@@ -24167,6 +24203,23 @@
       ]
     },
     {
+      "id": "simplify:03022a61-b516-4ee6-87d5-7cee0f290ac2",
+      "company": "Momentive",
+      "title": "Product Management Intern - Specialty Additives",
+      "location": "Friendly, WV",
+      "locations": [
+        "Friendly, WV"
+      ],
+      "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816",
+      "date_posted": "2026-09-11",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:7530c688-5657-4159-baad-6d34c53ff482",
       "company": "Bedrock Robotics",
       "title": "Onboard Infrastructure Engineer Intern - ML Inference",
@@ -24495,42 +24548,6 @@
       "season": "Summer 2027",
       "category": "Product",
       "degrees": []
-    },
-    {
-      "id": "simplify:b4d94132-e8a4-4b79-b217-987f984623b5",
-      "company": "S&P Global",
-      "title": "Machine Learning Engineer Intern",
-      "location": "Cambridge, MA / NYC",
-      "locations": [
-        "Cambridge, MA",
-        "NYC"
-      ],
-      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1",
-      "date_posted": "2026-09-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:37b49760-4eb8-426a-b9d7-3452d4d88e99",
-      "company": "Kensho",
-      "title": "Machine Learning Engineer Intern",
-      "location": "Cambridge, MA / NYC",
-      "locations": [
-        "Cambridge, MA",
-        "NYC"
-      ],
-      "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714",
-      "date_posted": "2026-09-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:85526fc6-8bae-4c87-9ad5-ddef62ac39df",
@@ -26302,23 +26319,6 @@
       ]
     },
     {
-      "id": "simplify:6aedf2d9-49ab-471f-8cb3-45c3813875b0",
-      "company": "Booz Allen",
-      "title": "Systems Engineer Intern - University - 2027 Summer Games",
-      "location": "Annapolis Junction, MD",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Systems-Engineer-Intern---Annapolis-Junction--MD_R0248384",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:fa72707f-4823-4764-8588-290af3f65bee",
       "company": "AeroVironment",
       "title": "Systems Test Engineer Intern",
@@ -26698,25 +26698,6 @@
         "MBA",
         "PhD",
         "Associate's"
-      ]
-    },
-    {
-      "id": "simplify:88ee222e-f092-4c2a-ad37-b63eb0445010",
-      "company": "Persona AI",
-      "title": "Robotics Software Intern - Manipulation",
-      "location": "Houston, TX",
-      "locations": [
-        "Houston, TX"
-      ],
-      "url": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc/application?embed=true",
-      "date_posted": "2026-08-29",
-      "deadline": "",
-      "season": "Fall 2026 / Spring 2027 / Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -30525,25 +30506,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:63e35d52-59ef-41f5-9562-df62a222e103",
-      "company": "Persona AI",
-      "title": "Electrical Engineer Intern",
-      "location": "Houston, TX / Pensacola, FL",
-      "locations": [
-        "Houston, TX",
-        "Pensacola, FL"
-      ],
-      "url": "https://jobs.ashbyhq.com/persona.ai/a68c0823-0b61-4741-9fbc-a1f6d701e4ed/application?embed=true",
-      "date_posted": "2026-07-30",
-      "deadline": "",
-      "season": "Fall 2026 / Spring 2027 / Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:7e5feb76-9fea-420d-a0ea-32c19e256975",
