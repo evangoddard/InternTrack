@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 1809,
+    "postings_tracked": 1806,
     "sources": 1,
-    "companies": 707,
+    "companies": 705,
     "last_updated": "2026-12-16"
   },
   "postings": [
@@ -92,6 +92,97 @@
       "season": "Summer 2027",
       "category": "Hardware",
       "degrees": []
+    },
+    {
+      "id": "simplify:bd255125-acbb-4157-9c7f-2c033888fa9e",
+      "company": "HUD",
+      "title": "Research Engineer Intern",
+      "location": "SF / Singapore",
+      "locations": [
+        "SF",
+        "Singapore"
+      ],
+      "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:b7b883ca-ced4-4511-b84b-fcafbe262aab",
+      "company": "Crane Co.",
+      "title": "Test Engineer Intern - Electrical Test",
+      "location": "Burbank, CA",
+      "locations": [
+        "Burbank, CA"
+      ],
+      "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:24451540-973e-4777-9834-52e526326255",
+      "company": "Bloomberg Industry Group",
+      "title": "Data Analyst Intern",
+      "location": "Arlington County, Arlington, VA",
+      "locations": [
+        "Arlington County, Arlington, VA"
+      ],
+      "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:b7b678d5-32a9-4d71-8069-892689d8a9f5",
+      "company": "Caterpillar",
+      "title": "Product Management Intern",
+      "location": "Peterborough, UK",
+      "locations": [
+        "Peterborough, UK"
+      ],
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:3c839d4f-be08-47c8-89c4-882ae06e4405",
+      "company": "Intel",
+      "title": "CPU Physical Design Engineer Intern",
+      "location": "Austin, TX / Santa Clara, CA",
+      "locations": [
+        "Austin, TX",
+        "Santa Clara, CA"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
     },
     {
       "id": "simplify:8863af05-0bea-4830-bf97-9dfede34987a",
@@ -473,6 +564,23 @@
       "degrees": []
     },
     {
+      "id": "simplify:cec7d9d3-36df-4897-bc6d-17553405e2fc",
+      "company": "Twenty-Six Defense",
+      "title": "Electrical Engineer Intern",
+      "location": "Roanoke, VA",
+      "locations": [
+        "Roanoke, VA"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:2d5d2857-38b6-4593-a92d-e5aca87eac88",
       "company": "Infleqtion",
       "title": "Embedded Systems Intern - Distributed Online Decoders",
@@ -564,6 +672,23 @@
       "season": "",
       "category": "Hardware",
       "degrees": []
+    },
+    {
+      "id": "simplify:6613e8a2-33a6-4e4a-bf19-d42df748159a",
+      "company": "AMETEK",
+      "title": "Electrical Engineer Intern",
+      "location": "Franklin, MA",
+      "locations": [
+        "Franklin, MA"
+      ],
+      "url": "https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors",
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:814af00e-7e42-4e28-a122-151a68e378c1",
@@ -1199,23 +1324,6 @@
         "Waterloo, ON, Canada"
       ],
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:8912f875-586b-4416-9d66-bf20d4607d35",
-      "company": "Invenergy",
-      "title": "Data Engineer Intern - Operations Engineering",
-      "location": "Chicago, IL",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
       "date_posted": "2026-12-14",
       "deadline": "",
       "season": "Summer 2027",
@@ -2745,23 +2853,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:f8bbae54-8df6-4630-8fc7-eb0207dcecb0",
-      "company": "FormFactor",
-      "title": "Automation Software Engineer Intern",
-      "location": "Livermore, CA",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
-      "date_posted": "2026-12-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:747a490e-a9e2-4169-88b4-80abd4e7a87e",
       "company": "UMB",
       "title": "Data Product Management Intern",
@@ -3385,23 +3476,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:a30f01c4-f28a-48d9-9623-a6924ab2376e",
-      "company": "L3Harris Technologies",
-      "title": "Software/Cloud Engineer Intern",
-      "location": "Melbourne, FL",
-      "locations": [
-        "Melbourne, FL"
-      ],
-      "url": "https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -8020,23 +8094,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:44661bd9-b43c-446d-a232-8a1d4bd6d3c6",
-      "company": "APEX Analytix",
-      "title": "Software Engineer Intern - Platform Tooling",
-      "location": "Greensboro, NC",
-      "locations": [
-        "Greensboro, NC"
-      ],
-      "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19",
-      "date_posted": "2026-11-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:a932445e-1f5f-40cf-b791-2660f0bb0b13",
       "company": "L3Harris Technologies",
       "title": "Specialist, Integration/Test Engineering Intern",
@@ -12205,25 +12262,6 @@
       ]
     },
     {
-      "id": "simplify:48c464ec-268b-4fbe-a765-3941fb86f1d5",
-      "company": "Roche",
-      "title": "Systems & Hardware Development Intern",
-      "location": "Tucson, AZ",
-      "locations": [
-        "Tucson, AZ"
-      ],
-      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
-      "date_posted": "2026-11-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:402b91bc-9773-4d5f-acdc-da6a76d80934",
       "company": "General Dynamics Information Technology",
       "title": "AI/ML Business Intelligence Development Intern",
@@ -12542,24 +12580,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:ff657a88-b620-4eb7-ab4d-c7ec92fada51",
-      "company": "Wayve",
-      "title": "Research Scientist Intern - GAIA World Models",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
-      "date_posted": "2026-11-10",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -14131,6 +14151,23 @@
       ]
     },
     {
+      "id": "simplify:2a48b4e4-b815-484d-ba1f-6a52419c38d8",
+      "company": "Roku",
+      "title": "Software Engineer Intern",
+      "location": "Cambridge, UK",
+      "locations": [
+        "Cambridge, UK"
+      ],
+      "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+      "date_posted": "2026-11-04",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:24c0beef-0178-4ee1-9cc0-a0ee2aa50f69",
       "company": "Bose",
       "title": "DSP/ML Research Engineer Intern",
@@ -15416,24 +15453,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:1099db4b-84db-44c0-abbd-4f3675aaf6e0",
-      "company": "Garda Capital Partners",
-      "title": "Software Engineer Intern - C#",
-      "location": "Wayzata, MN",
-      "locations": [
-        "Wayzata, MN"
-      ],
-      "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
-      "date_posted": "2026-10-28",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -17648,24 +17667,6 @@
       ]
     },
     {
-      "id": "simplify:a60efa9b-43c1-4b1c-bc8f-a61640fe4c3d",
-      "company": "Textron",
-      "title": "Industrial Software Engineer Intern",
-      "location": "Williamsport, PA",
-      "locations": [
-        "Williamsport, PA"
-      ],
-      "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=345735",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:135b8fde-7c9d-4852-a29b-385efc07e7b4",
       "company": "Steel",
       "title": "Software Engineer Intern",
@@ -18152,6 +18153,24 @@
       "season": "",
       "category": "Hardware",
       "degrees": []
+    },
+    {
+      "id": "simplify:c9f2736c-ca54-46f8-98a1-81570a3bd159",
+      "company": "Johnson & Johnson",
+      "title": "Quality Data Science Co-op",
+      "location": "Cincinnati, OH",
+      "locations": [
+        "Cincinnati, OH"
+      ],
+      "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629",
+      "date_posted": "2026-10-19",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
     },
     {
       "id": "simplify:e3203be3-937d-47e4-b14c-f375df2d2fa8",
@@ -18867,24 +18886,6 @@
       "category": "Product",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:b76294ab-9e28-4ca6-abbb-20c351eabfb6",
-      "company": "Wayve",
-      "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true",
-      "date_posted": "2026-10-15",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -20629,23 +20630,6 @@
       ]
     },
     {
-      "id": "simplify:61dda24d-33f5-4c50-9d90-8d7de6ea82a6",
-      "company": "Merck",
-      "title": "Associate Scientist Postdoctoral Fellow - AI/ML and Agentic AI for Drug Discovery",
-      "location": "South SF",
-      "locations": [
-        "South SF"
-      ],
-      "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---California---South-San-Francisco-Grand-Ave/Associate-Scientist--Postdoctoral-Fellow---AI-ML-and-Agentic-AI-for-Drug-Discovery_R420647-1",
-      "date_posted": "2026-10-08",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:fd295519-9a15-422a-a9c7-36067c9a404a",
       "company": "Modernizing Medicine",
       "title": "Software Engineer Intern",
@@ -21315,21 +21299,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:73c27fd9-ebbf-4db8-a79a-2cc3cc9c43b2",
-      "company": "Astera Labs",
-      "title": "Applied AI Intern - Non-Silicon",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:5fdf7b23-cdb5-4291-bf68-d6e4d8443b70",
@@ -23270,24 +23239,6 @@
       ]
     },
     {
-      "id": "simplify:e88effb2-7748-41ae-9be2-407af5870c56",
-      "company": "Waymo",
-      "title": "Software Engineer Intern - Simulation Evaluation ML Model",
-      "location": "Mountain View, CA",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-      "date_posted": "2026-09-22",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:02dee7ff-6975-4a5e-8aea-ee0dc2ebfde9",
       "company": "ByteDance",
       "title": "Product Management Project Intern - Global Payment",
@@ -24651,6 +24602,21 @@
       "degrees": [
         "Bachelor's"
       ]
+    },
+    {
+      "id": "simplify:2d2f7e33-f9fc-4dce-b050-563ad16c370a",
+      "company": "Formlabs",
+      "title": "Electrical Engineer Intern",
+      "location": "Somerville, MA",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
+      "date_posted": "2026-09-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
     },
     {
       "id": "simplify:ff444496-1e1f-48f2-9ca2-7d93404b7eea",
@@ -26456,24 +26422,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:48c0bb4b-9270-49f7-8ef8-72f592c37b0a",
-      "company": "Momentive",
-      "title": "Data Science Intern - Enterprise Reporting & Analytics",
-      "location": "Niskayuna, NY",
-      "locations": [
-        "Niskayuna, NY"
-      ],
-      "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
         "Master's"
