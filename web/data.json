@@ -1,11 +1,79 @@
 {
   "stats": {
-    "postings_tracked": 1840,
+    "postings_tracked": 1847,
     "sources": 1,
-    "companies": 708,
+    "companies": 707,
     "last_updated": "2026-12-17"
   },
   "postings": [
+    {
+      "id": "simplify:ac074767-ec84-4250-bda5-b6dacf8823d6",
+      "company": "Microsoft",
+      "title": "Research Intern - Systems for efficient LLM inference",
+      "location": "Cambridge, UK",
+      "locations": [
+        "Cambridge, UK"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:65024dac-3955-477b-b7de-81e5389ca249",
+      "company": "Honeywell",
+      "title": "Full Stack Software Engineer Co-op",
+      "location": "Atlanta, GA",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:ac56993a-222a-44a2-b1ec-30d7b129c049",
+      "company": "NinjaHoldings",
+      "title": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:85a11d36-c013-4c97-9f76-c2b12553f741",
+      "company": "NinjaHoldings",
+      "title": "Data Science Intern",
+      "location": "Chicago, IL",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
       "company": "Steelhead Technologies",
@@ -275,6 +343,58 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c95b3149-7f49-44fc-995a-5563b09ade60",
+      "company": "G-Research",
+      "title": "Architecture and Innovation Software Engineer Intern",
+      "location": "London, UK",
+      "locations": [
+        "London, UK"
+      ],
+      "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:fe13ac52-d8a3-4789-b368-16f276c11269",
+      "company": "Intel",
+      "title": "High Speed SerDes Logic Design Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:6e0ee736-d65b-4efb-8487-9903d51aed2f",
+      "company": "Global Partners",
+      "title": "Data Engineer Intern",
+      "location": "Newton, MA",
+      "locations": [
+        "Newton, MA"
+      ],
+      "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -8348,23 +8468,6 @@
       ]
     },
     {
-      "id": "simplify:fd035325-c111-46c9-b277-51698b00fed9",
-      "company": "Sparksoft",
-      "title": "Business / Data Analyst Intern",
-      "location": "Maryland",
-      "locations": [
-        "Maryland"
-      ],
-      "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5308152007",
-      "date_posted": "2026-11-24",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:f250aee1-baf7-4cf5-8963-1a8276aad0de",
       "company": "Eulerity",
       "title": "Finance Data Analyst Intern - Finance",
@@ -11170,6 +11273,24 @@
       ]
     },
     {
+      "id": "simplify:d0993388-3885-4832-906b-e548b1224d09",
+      "company": "State Street",
+      "title": "Software Engineer Intern - Integration Services",
+      "location": "Quincy, MA",
+      "locations": [
+        "Quincy, MA"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
+      "date_posted": "2026-11-17",
+      "deadline": "",
+      "season": "Winter 2027 / Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:a91bd85b-9b89-48e4-862e-f62215b42537",
       "company": "State Street",
       "title": "Software Engineer Intern - Jan - June 2027",
@@ -11184,6 +11305,24 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:4697bb13-acc9-434d-91d4-4787cc82510c",
+      "company": "State Street",
+      "title": "Full Stack Development Intern",
+      "location": "Quincy, MA",
+      "locations": [
+        "Quincy, MA"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
+      "date_posted": "2026-11-17",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -25678,23 +25817,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:03022a61-b516-4ee6-87d5-7cee0f290ac2",
-      "company": "Momentive",
-      "title": "Product Management Intern - Specialty Additives",
-      "location": "Friendly, WV",
-      "locations": [
-        "Friendly, WV"
-      ],
-      "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816",
-      "date_posted": "2026-09-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
       "degrees": [
         "Bachelor's"
       ]
