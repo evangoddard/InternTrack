@@ -1,11 +1,233 @@
 {
   "stats": {
-    "postings_tracked": 1816,
+    "postings_tracked": 1826,
     "sources": 1,
-    "companies": 704,
+    "companies": 706,
     "last_updated": "2026-12-17"
   },
   "postings": [
+    {
+      "id": "simplify:d5eda5e0-b40f-449a-af19-54b42a1c03f4",
+      "company": "Bank of Montreal",
+      "title": "Global Markets Analyst Intern - Quantitative",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:365a4f58-ffb0-4533-8501-02efceeec941",
+      "company": "Apple",
+      "title": "AI/ML Resident - Machine Intelligence Neural Design",
+      "location": "Cupertino, CA",
+      "locations": [
+        "Cupertino, CA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700015",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:10fe903b-be71-4e62-97bf-cb2843b15f07",
+      "company": "Apple",
+      "title": "AIML Resident - Cellular Software AIML",
+      "location": "Sunnyvale, CA",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700440",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:d77a5d10-a5a4-49df-9701-7e019c69b4ec",
+      "company": "Apple",
+      "title": "AIML Resident - Applied Sensing & Health",
+      "location": "Cupertino, CA",
+      "locations": [
+        "Cupertino, CA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700419",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:c54fb2a9-d765-4bca-af78-7370ae7da11f",
+      "company": "Apple",
+      "title": "AI/ML Resident - Human Centered Machine Learning",
+      "location": "Pittsburgh, PA",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700397",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:31e0d081-3906-480a-a65e-2cf895b3d906",
+      "company": "Apple",
+      "title": "AI/ML Resident - Multimodal Intelligence",
+      "location": "Cupertino, CA",
+      "locations": [
+        "Cupertino, CA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700448",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:22bf44ad-49d4-4d00-9a94-a72ce3a22464",
+      "company": "Apple",
+      "title": "AIML Resident - Audio Algorithms",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700404",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:91a26100-c8a0-4a7e-8cb4-b3dee25b0072",
+      "company": "Apple",
+      "title": "AIML Resident - Proactive AI",
+      "location": "Cupertino, CA",
+      "locations": [
+        "Cupertino, CA"
+      ],
+      "url": "https://jobs.apple.com/en-us/details/200700423",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:b8e605ac-68f2-4e38-a7b3-6e9049c8c977",
+      "company": "Amazon",
+      "title": "Data Scientist Intern",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:8a8235b9-0209-4902-835b-e388fcb5d70a",
+      "company": "Tesla",
+      "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/293239",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:7534dbba-8a29-424c-abf0-67e8176eca9f",
+      "company": "Tesla",
+      "title": "Machine Learning Software Engineer Intern - Information Security",
+      "location": "Bellevue, WA",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/293242",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
+      "company": "University of Phoenix",
+      "title": "Data Engineer Intern",
+      "location": "Remote in USA",
+      "locations": [
+        "Remote in USA"
+      ],
+      "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:b6d632d9-d720-428f-b6e4-599f9905ce5f",
+      "company": "Handshake",
+      "title": "Software Engineer Intern",
+      "location": "SF",
+      "locations": [
+        "SF"
+      ],
+      "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:9073cb5c-7583-47a4-a6b6-7ce4410bcecf",
       "company": "Toyota Research Institute",
@@ -37,6 +259,23 @@
       "season": "Summer 2027",
       "category": "Hardware",
       "degrees": []
+    },
+    {
+      "id": "simplify:239ceb8f-5634-4723-b9f3-14df2d753a9b",
+      "company": "Smartsheet",
+      "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:46cd2b6c-4b14-4586-bd23-2daa2053932c",
@@ -557,6 +796,41 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:a1b59a0c-a92c-4250-ac78-df897f85ed4a",
+      "company": "Royal Bank of Canada",
+      "title": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+      "location": "Bedford, NS, Canada",
+      "locations": [
+        "Bedford, NS, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:6f564b4e-3141-47e6-a262-28e6621b7f97",
+      "company": "Applied Materials",
+      "title": "AI/Machine Learning Engineering Intern",
+      "location": "Santa Clara, CA",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -6038,23 +6312,6 @@
       ]
     },
     {
-      "id": "simplify:587fdaaa-ae51-41b4-838d-74d3631f8601",
-      "company": "Tesla",
-      "title": "Hardware Validation Engineer Intern",
-      "location": "Palo Alto, CA",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://www.tesla.com/careers/search/job/291638",
-      "date_posted": "2026-12-02",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:48955f63-88cd-42c8-919b-0dbd3f1cd65e",
       "company": "Tesla",
       "title": "Test Engineer Intern - Vehicle Engineering",
@@ -10929,24 +11186,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:08505e6e-b7a1-4868-a4ad-c0e7fa1769de",
-      "company": "Analog Devices",
-      "title": "Research Science Engineer Intern",
-      "location": "Wilmington, MA",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -19192,23 +19431,6 @@
       ]
     },
     {
-      "id": "simplify:2acdcd90-8b9e-4836-9f89-88b79316d9ec",
-      "company": "Figure",
-      "title": "Embedded Software Engineer Intern - Platform",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-      "date_posted": "2026-10-14",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:a2e8ff34-66d7-49a5-95c4-a4df19b9c46f",
       "company": "Microsoft",
       "title": "Research Intern - Machine Learning",
@@ -20032,23 +20254,6 @@
         "Kanata, Ottawa, ON, Canada"
       ],
       "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
-      "date_posted": "2026-10-12",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:35a95991-96d0-490a-a3c5-6a80496b8aa1",
-      "company": "Aptiv",
-      "title": "Cloud Software Engineer Intern",
-      "location": "Kanata, Ottawa, ON, Canada",
-      "locations": [
-        "Kanata, Ottawa, ON, Canada"
-      ],
-      "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381",
       "date_posted": "2026-10-12",
       "deadline": "",
       "season": "",
@@ -25136,24 +25341,6 @@
       ]
     },
     {
-      "id": "simplify:fe11ba13-7a53-44f0-a0dc-56189ee93f03",
-      "company": "Lyft",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-      "date_posted": "2026-09-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:0b7f448f-85cf-4eb9-95a0-7de074ec13a5",
       "company": "Lyft",
       "title": "Software Engineer Intern - Fullstack",
@@ -26364,23 +26551,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Quant",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:596dd9f7-ec11-4d3b-99e8-bcce4bd4a605",
-      "company": "Tesla",
-      "title": "Embedded Software Engineer Intern - Optimus",
-      "location": "Palo Alto, CA",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://www.tesla.com/careers/search/job/282340",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "Spring 2027 / Summer 2027",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
