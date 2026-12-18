@@ -1,11 +1,147 @@
 {
   "stats": {
-    "postings_tracked": 1848,
+    "postings_tracked": 1859,
     "sources": 1,
-    "companies": 705,
-    "last_updated": "2026-12-17"
+    "companies": 713,
+    "last_updated": "2026-12-18"
   },
   "postings": [
+    {
+      "id": "simplify:38c678ad-cb69-4640-8abd-9daa07f4f7b1",
+      "company": "Planet Labs",
+      "title": "Electrical Engineer Intern",
+      "location": "SF",
+      "locations": [
+        "SF"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:7d3680c2-fa54-464b-bb20-68b1ed6f880e",
+      "company": "Toshiba America Electronic Components",
+      "title": "Firmware Engineer Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
+    },
+    {
+      "id": "simplify:0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
+      "company": "Extant Aerospace",
+      "title": "Test Engineer Intern",
+      "location": "Melbourne, FL",
+      "locations": [
+        "Melbourne, FL"
+      ],
+      "url": "https://extantaero.bamboohr.com/careers/206/",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:a6cbd1a0-739d-4e07-b3a9-3fe8fb768cad",
+      "company": "Dominion Energy",
+      "title": "Data Platform Engineer Intern",
+      "location": "Richmond, VA",
+      "locations": [
+        "Richmond, VA"
+      ],
+      "url": "https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2028 / Summer 2029 / Summer 2030",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2d4909d4-b476-4275-8974-01f3f9dfa0b4",
+      "company": "Honeywell",
+      "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+      "location": "Charlotte, NC",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:5dd5b412-9b68-4ecc-8a0f-45c6c2c99c7d",
+      "company": "Meta",
+      "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+      "location": "Burlingame, CA",
+      "locations": [
+        "Burlingame, CA"
+      ],
+      "url": "https://www.metacareers.com/jobs/1559676779328422",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:cdceba50-89bc-49e7-a733-0b49d10964ba",
+      "company": "Prophet",
+      "title": "Software Engineer Intern - AI Foundry & Digital Growth",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:9529a7dc-c90c-43ba-b059-32271cfbd095",
+      "company": "Schonfeld",
+      "title": "Software Engineer Intern",
+      "location": "Greenwich, CT",
+      "locations": [
+        "Greenwich, CT"
+      ],
+      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:7ddb3ebe-b2de-4d77-bb03-d436bec77820",
       "company": "Nokia",
@@ -557,6 +693,62 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:72890862-8feb-41ba-958e-e09cd458a753",
+      "company": "Jain Global",
+      "title": "Commodities Quantitative Research Extern Intern",
+      "location": "London, UK / Houston, TX",
+      "locations": [
+        "London, UK",
+        "Houston, TX"
+      ],
+      "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:c29d50be-dd12-4b90-8c79-29f69406e007",
+      "company": "Royal Bank of Canada",
+      "title": "AI & Data Scientist Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:0ca263aa-0365-439b-8e2b-8cb351afcda8",
+      "company": "Hitachi",
+      "title": "Robotics Intern",
+      "location": "Novi, MI",
+      "locations": [
+        "Novi, MI"
+      ],
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
     },
     {
       "id": "simplify:9073cb5c-7583-47a4-a6b6-7ce4410bcecf",
@@ -1968,26 +2160,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:a0bdfddc-2a81-40ef-8447-c934606b4bce",
-      "company": "CVS Health",
-      "title": "Data Engineer Intern",
-      "location": "Hartford, CT +3 more",
-      "locations": [
-        "Hartford, CT",
-        "NYC",
-        "Woonsocket, RI",
-        "Wellesley, MA"
-      ],
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
@@ -4979,23 +5151,6 @@
       "degrees": [
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:e82a2ebc-8e93-4555-af7a-c311c1ad3b6f",
-      "company": "Smartsheet",
-      "title": "Software Engineering Intern - Table Team",
-      "location": "Bellevue, WA",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
-      "date_posted": "2026-12-07",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -10972,6 +11127,24 @@
       ]
     },
     {
+      "id": "simplify:4821a95a-0b10-4b1b-abd4-9329a3684260",
+      "company": "PsiQuantum",
+      "title": "Quantum Architecture Intern",
+      "location": "Palo Alto, CA / Brisbane QLD, Australia",
+      "locations": [
+        "Palo Alto, CA",
+        "Brisbane QLD, Australia"
+      ],
+      "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
+      "date_posted": "2026-11-18",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:e0a4ae5b-f142-4d19-802f-89beac33b2da",
       "company": "Samsung",
       "title": "SSD Firmware Engineer Intern",
@@ -14758,6 +14931,23 @@
       "degrees": []
     },
     {
+      "id": "simplify:1eeacbc8-6f20-4cf6-b5a2-0a2578151236",
+      "company": "Susquehanna International Group",
+      "title": "Quantitative Systematic Trading Intern",
+      "location": "Bala Cynwyd, PA",
+      "locations": [
+        "Bala Cynwyd, PA"
+      ],
+      "url": "https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false",
+      "date_posted": "2026-11-05",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:7da3c280-040c-4a6b-bbdc-ccf7e3d9f527",
       "company": "Susquehanna International Group",
       "title": "Machine Learning Research Intern",
@@ -14770,6 +14960,23 @@
       "deadline": "",
       "season": "",
       "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:4f46a01a-d152-4a18-9cf9-ff106eede269",
+      "company": "Susquehanna International Group",
+      "title": "Quantitative Research Intern",
+      "location": "Bala Cynwyd, PA",
+      "locations": [
+        "Bala Cynwyd, PA"
+      ],
+      "url": "https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false",
+      "date_posted": "2026-11-05",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
       "degrees": [
         "PhD"
       ]
@@ -19235,23 +19442,6 @@
       ]
     },
     {
-      "id": "simplify:6128a4f5-8798-47fb-a46b-e553d79e7c09",
-      "company": "Qualcomm",
-      "title": "Automotive Engineering Intern",
-      "location": "Markham, ON, Canada",
-      "locations": [
-        "Markham, ON, Canada"
-      ],
-      "url": "https://qualcomm.eightfold.ai/careers/job/446721615591",
-      "date_posted": "2026-10-16",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:d406eb27-7b16-48d4-a6b9-5dc91655644c",
       "company": "Meta",
       "title": "Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science",
@@ -20060,24 +20250,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:8efc5434-3c49-410a-90f6-5f6124037e2b",
-      "company": "General Motors",
-      "title": "Product Management Intern - Vehicle Autonomy",
-      "location": "Sunnyvale, CA",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-      "date_posted": "2026-10-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Master's",
-        "MBA"
       ]
     },
     {
@@ -29074,6 +29246,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1c385c6d-d388-465d-9ccb-4051032c9a09",
+      "company": "Sysco",
+      "title": "Software Engineer Intern",
+      "location": "Houston, TX",
+      "locations": [
+        "Houston, TX"
+      ],
+      "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-Corporate/Software-Dev-Engineer-Intern_R263660",
+      "date_posted": "2026-08-20",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
