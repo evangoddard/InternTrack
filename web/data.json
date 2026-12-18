@@ -1,11 +1,116 @@
 {
   "stats": {
-    "postings_tracked": 1859,
+    "postings_tracked": 1857,
     "sources": 1,
-    "companies": 713,
+    "companies": 714,
     "last_updated": "2026-12-18"
   },
   "postings": [
+    {
+      "id": "simplify:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+      "company": "Lux Aeterna",
+      "title": "Software Engineer Intern - Ground & Operations",
+      "location": "Denver, CO",
+      "locations": [
+        "Denver, CO"
+      ],
+      "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:a9bd420b-1884-4532-ac88-4a28d57df889",
+      "company": "Lux Aeterna",
+      "title": "Electrical Engineer Intern",
+      "location": "Denver, CO",
+      "locations": [
+        "Denver, CO"
+      ],
+      "url": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:e42934fc-6381-4fe3-b31f-e223022616d5",
+      "company": "Corsair",
+      "title": "Data Scientist Intern",
+      "location": "Milpitas, CA",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:6ed3c38b-bd29-4731-a694-c33a7d299610",
+      "company": "Tesla",
+      "title": "Software Engineer Intern - Cell Data Engineering",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/293227",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:bd56bba8-0e52-4875-842d-95672f25f4b6",
+      "company": "Tesla",
+      "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+      "location": "Austin, TX",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/293401",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8ed8ac9b-b854-457c-aff3-e780b1a73184",
+      "company": "Netflix",
+      "title": "Video Algorithms & Media Systems Intern",
+      "location": "LA / Los Gatos, CA",
+      "locations": [
+        "LA",
+        "Los Gatos, CA"
+      ],
+      "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:38c678ad-cb69-4640-8abd-9daa07f4f7b1",
       "company": "Planet Labs",
@@ -656,24 +761,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:b8cf1007-c333-43a8-af10-7202b9e0c798",
-      "company": "Boston Dynamics",
-      "title": "Systems Test Engineer Intern",
-      "location": "Waltham, MA",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543",
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -6188,23 +6275,6 @@
       "date_posted": "2026-12-03",
       "deadline": "",
       "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:935dd2f8-3dd7-4e0e-a3f2-cede89f4a6bc",
-      "company": "Vertiv",
-      "title": "Software Engineering Intern - Summer 2027",
-      "location": "Austin, TX",
-      "locations": [
-        "Austin, TX"
-      ],
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
@@ -14010,23 +14080,6 @@
       ]
     },
     {
-      "id": "simplify:e46db8b4-5fd0-4667-a875-cfb503bd75ac",
-      "company": "Schweitzer Engineering Laboratories",
-      "title": "Hardware Engineer Intern",
-      "location": "Pullman, WA",
-      "locations": [
-        "Pullman, WA"
-      ],
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:32d9ef54-e889-4b9f-acc8-c5536b9f485d",
       "company": "Maxinsights",
       "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
@@ -19188,24 +19241,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:c9f2736c-ca54-46f8-98a1-81570a3bd159",
-      "company": "Johnson & Johnson",
-      "title": "Quality Data Science Co-op",
-      "location": "Cincinnati, OH",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629",
-      "date_posted": "2026-10-19",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:e3203be3-937d-47e4-b14c-f375df2d2fa8",
       "company": "Analog Devices",
       "title": "Analog/Mixed Signal Design Intern",
@@ -20891,23 +20926,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:b4f29a88-6c81-4e77-b066-260acc9ce202",
-      "company": "Bridge Neurotech",
-      "title": "Machine Learning Software Engineer Intern",
-      "location": "Redwood City, CA",
-      "locations": [
-        "Redwood City, CA"
-      ],
-      "url": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application?embed=true",
-      "date_posted": "2026-10-12",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
       ]
     },
     {
@@ -23790,24 +23808,6 @@
       ]
     },
     {
-      "id": "simplify:6f7bf192-fce8-4fd8-b5b2-80bea38e4c1e",
-      "company": "Marvell",
-      "title": "Data Center Silicon Hardware Engineering Intern Co-op - BS",
-      "location": "Toronto, ON, Canada / Ottawa, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada",
-        "Ottawa, ON, Canada"
-      ],
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525",
-      "date_posted": "2026-09-24",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:641e5df2-28c3-4b93-9707-1071b5f603f4",
       "company": "ZipRecruiter",
       "title": "Software Engineer Intern",
@@ -26628,24 +26628,6 @@
       ]
     },
     {
-      "id": "simplify:1ab411c4-7013-4eeb-8835-d8bb9baa3f39",
-      "company": "Dick's Sporting Goods",
-      "title": "Product Management Intern - Corporate Internship",
-      "location": "Pittsburgh, PA",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1",
-      "date_posted": "2026-09-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:cd25d440-052a-4851-9715-cd9f0d4cc849",
       "company": "Dick's Sporting Goods",
       "title": "Software Engineer Intern - Corporate Internship",
@@ -26982,23 +26964,6 @@
       "season": "",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:58cf8fe8-1a98-42de-92d9-2a915d02739d",
-      "company": "Scale AI",
-      "title": "Software Engineer Intern - Summer 2027",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-      "date_posted": "2026-09-04",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:4f65c1a2-2842-4064-92f3-14fbb0e9cf06",
