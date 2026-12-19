@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 1849,
+    "postings_tracked": 1844,
     "sources": 1,
-    "companies": 715,
+    "companies": 717,
     "last_updated": "2026-12-19"
   },
   "postings": [
@@ -79,6 +79,23 @@
       "degrees": []
     },
     {
+      "id": "simplify:b8fa8e6a-3d24-4623-9de1-8b1c7b1b0747",
+      "company": "Rubrik",
+      "title": "Product Management Intern - Identity Resilience",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "MBA"
+      ]
+    },
+    {
       "id": "simplify:2f6f127b-87d3-4adf-b690-05c5073c044b",
       "company": "Meta",
       "title": "Research Scientist Intern - AI & Compute Foundation, MTIA Software",
@@ -108,6 +125,25 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
+      "company": "Rubrik",
+      "title": "Software Engineer Intern - Summer 2027",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -678,6 +714,24 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
+      "company": "Santander",
+      "title": "Digital Product Management & Transformation Intern",
+      "location": "Miami, FL / NYC",
+      "locations": [
+        "Miami, FL",
+        "NYC"
+      ],
+      "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -3197,23 +3251,6 @@
       ]
     },
     {
-      "id": "simplify:8fc3665c-9175-47d9-893a-30498a48d57b",
-      "company": "7-Eleven",
-      "title": "Software Engineer Intern",
-      "location": "Irving, TX",
-      "locations": [
-        "Irving, TX"
-      ],
-      "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:b79e240c-4963-4294-a46f-5415a7f70e26",
       "company": "Capital One",
       "title": "Backend Software Engineer Intern - Customer Acquisitions App Experience",
@@ -3451,23 +3488,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:fbce5260-2c6c-443e-bfe8-a28e03ebccf1",
-      "company": "Workday",
-      "title": "Data Scientist Intern",
-      "location": "Pleasanton, CA",
-      "locations": [
-        "Pleasanton, CA"
-      ],
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
@@ -4468,23 +4488,6 @@
       ]
     },
     {
-      "id": "simplify:c5f509d1-3152-4be2-8460-e02142bbc96b",
-      "company": "Rockwell Automation",
-      "title": "Robotics Research Co-op - Computer Vision",
-      "location": "Waterloo, ON, Canada",
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
-      "date_posted": "2026-12-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:071ff8ba-0296-491c-bb56-3965a546e2af",
       "company": "AeroVironment",
       "title": "Software Quality Assurance Engineering Intern",
@@ -4604,23 +4607,6 @@
       ]
     },
     {
-      "id": "simplify:82f23e33-f34f-4332-ba57-6fa10b080641",
-      "company": "Amazon",
-      "title": "Robotics Software Development Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:63fc484e-86ea-4f66-8c1c-8d0bc35a2367",
       "company": "Qualcomm",
       "title": "GPU Formal Engineer Intern - 6 months",
@@ -4712,23 +4698,6 @@
         "Fairborn, OH"
       ],
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:9a126aca-463b-4744-8972-b948f678f227",
-      "company": "Waymo",
-      "title": "Software Engineer Intern - Multiple Teams",
-      "location": "Mountain View, CA",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
       "date_posted": "2026-12-09",
       "deadline": "",
       "season": "Summer 2027",
@@ -8878,23 +8847,6 @@
       ]
     },
     {
-      "id": "simplify:8b4b2bce-20ad-45a0-bf4e-a27a396c5f72",
-      "company": "Microsoft",
-      "title": "Research Intern - AI Systems Architecture - Efficient LLM Inference",
-      "location": "Redmond, WA",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
-      "date_posted": "2026-11-25",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:a25c6fcf-1b2b-4b7f-be99-31a8e0e14608",
       "company": "Microsoft",
       "title": "Research Intern - CXL Memory",
@@ -12735,24 +12687,6 @@
       "category": "Hardware",
       "degrees": [
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:31ab742c-419d-487a-a7db-05afa0bf3014",
-      "company": "Texas Instruments",
-      "title": "Analog Design Engineer Intern - GaN Device",
-      "location": "Santa Clara, CA",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016345",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -23248,24 +23182,6 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:9966d0c4-2f1f-41c0-b665-32e7860ef0e3",
-      "company": "CarGurus",
-      "title": "Data Platform Engineer Intern",
-      "location": "Boston, MA",
-      "locations": [
-        "Boston, MA"
-      ],
-      "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750",
-      "date_posted": "2026-09-30",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
