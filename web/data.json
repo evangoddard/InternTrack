@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 1844,
+    "postings_tracked": 1840,
     "sources": 1,
-    "companies": 717,
+    "companies": 715,
     "last_updated": "2026-12-19"
   },
   "postings": [
@@ -17073,23 +17073,6 @@
       ]
     },
     {
-      "id": "simplify:aa777b1a-9c23-48b4-8c56-23f0944caa64",
-      "company": "Saviynt",
-      "title": "Research Scientist Intern",
-      "location": "Milpitas, CA",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply",
-      "date_posted": "2026-10-27",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:7e1845c8-0856-45a5-92cb-e20daea7e6ca",
       "company": "Toyota Research Institute",
       "title": "Robotics Intern - Trustworthy Learning under Uncertainty",
@@ -19762,24 +19745,6 @@
       "date_posted": "2026-10-15",
       "deadline": "",
       "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:2f809092-b7fc-460f-a4e3-0bb90bdac60b",
-      "company": "Microsoft",
-      "title": "Researcher Intern - Coreai",
-      "location": "Redmond, WA / Mountain View, CA",
-      "locations": [
-        "Redmond, WA",
-        "Mountain View, CA"
-      ],
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-      "date_posted": "2026-10-15",
-      "deadline": "",
-      "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
@@ -25397,23 +25362,6 @@
       ]
     },
     {
-      "id": "simplify:33919652-9bd9-484e-a9f6-0e54a5e8dcc6",
-      "company": "North Atlantic Industries",
-      "title": "Electrical Engineer Power Intern",
-      "location": "Bohemia, NY",
-      "locations": [
-        "Bohemia, NY"
-      ],
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161",
-      "date_posted": "2026-09-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:fe0f0f3d-3ecc-46df-85f6-1122898c33f5",
       "company": "Constellation Energy",
       "title": "PMO/Data Analyst Intern",
@@ -27500,23 +27448,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:98540e92-9f57-4fcc-9005-6dc6593e8205",
-      "company": "Trane Technologies",
-      "title": "AI Intern - AI Product Management - AI Controls Integration",
-      "location": "Montreal, QC, Canada",
-      "locations": [
-        "Montreal, QC, Canada"
-      ],
-      "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
