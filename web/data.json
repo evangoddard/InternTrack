@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1840,
+    "postings_tracked": 1841,
     "sources": 1,
     "companies": 715,
-    "last_updated": "2026-12-19"
+    "last_updated": "2026-12-20"
   },
   "postings": [
     {
@@ -21334,6 +21334,23 @@
         "Redmond, WA"
       ],
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+      "date_posted": "2026-10-08",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:73991760-c68e-4b47-874e-ec12e4f7e356",
+      "company": "Microsoft",
+      "title": "Research Intern - Audio and Acoustics",
+      "location": "Redmond, WA",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
       "date_posted": "2026-10-08",
       "deadline": "",
       "season": "Summer 2026",
