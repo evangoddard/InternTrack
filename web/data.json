@@ -1,32 +1,11 @@
 {
   "stats": {
-    "postings_tracked": 1841,
+    "postings_tracked": 1837,
     "sources": 1,
     "companies": 715,
     "last_updated": "2026-12-20"
   },
   "postings": [
-    {
-      "id": "simplify:05e075e7-e84c-49bb-8e54-71628fe366b4",
-      "company": "Cisco",
-      "title": "Software Engineer Full Stack / Backend 1 Intern",
-      "location": "Research Triangle Park, Durham, NC +3 more",
-      "locations": [
-        "Research Triangle Park, Durham, NC",
-        "Milpitas, CA",
-        "SF",
-        "San Jose, CA"
-      ],
-      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
-      "date_posted": "2026-12-18",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Associate's"
-      ]
-    },
     {
       "id": "simplify:160aed5f-e0b7-4db2-a430-f960ce73d55c",
       "company": "Tesla",
@@ -1246,23 +1225,6 @@
       ]
     },
     {
-      "id": "simplify:fe13ac52-d8a3-4789-b368-16f276c11269",
-      "company": "Intel",
-      "title": "High Speed SerDes Logic Design Intern",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:6e0ee736-d65b-4efb-8487-9903d51aed2f",
       "company": "Global Partners",
       "title": "Data Engineer Intern",
@@ -1812,23 +1774,6 @@
       ]
     },
     {
-      "id": "simplify:dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
-      "company": "Intel",
-      "title": "High Speed Serdes Post-Silicon Validation PEY Intern",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
-      "date_posted": "2026-12-16",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:bf509bba-fb9c-49b6-bb7b-5554cd10c3bc",
       "company": "Royal Bank of Canada",
       "title": "Technical Systems Analyst Co-op",
@@ -2332,21 +2277,6 @@
       ]
     },
     {
-      "id": "simplify:0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
-      "company": "Infleqtion",
-      "title": "Quantum Physicist Intern",
-      "location": "Madison, WI",
-      "locations": [
-        "Madison, WI"
-      ],
-      "url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": []
-    },
-    {
       "id": "simplify:cec7d9d3-36df-4897-bc6d-17553405e2fc",
       "company": "Twenty-Six Defense",
       "title": "Electrical Engineer Intern",
@@ -2361,67 +2291,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:2d5d2857-38b6-4593-a92d-e5aca87eac88",
-      "company": "Infleqtion",
-      "title": "Embedded Systems Intern - Distributed Online Decoders",
-      "location": "Madison, WI +2 more",
-      "locations": [
-        "Madison, WI",
-        "Chicago, IL",
-        "Louisville, CO"
-      ],
-      "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:e9014c8d-c8f6-4711-85e7-e93bb3c39779",
-      "company": "Infleqtion",
-      "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-      "location": "Madison, WI +2 more",
-      "locations": [
-        "Madison, WI",
-        "Chicago, IL",
-        "Louisville, CO"
-      ],
-      "url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:d3af9d37-c58d-48d3-86a3-016288595b85",
-      "company": "Infleqtion",
-      "title": "Embedded Systems Intern - Time-Sensitive Networks",
-      "location": "Madison, WI +2 more",
-      "locations": [
-        "Madison, WI",
-        "Chicago, IL",
-        "Louisville, CO"
-      ],
-      "url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -4254,6 +4123,21 @@
         "Master's",
         "PhD"
       ]
+    },
+    {
+      "id": "simplify:13b25bb9-c043-488d-bf92-dee6acd1ef7a",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "location": "Vancouver, BC, Canada",
+      "locations": [
+        "Vancouver, BC, Canada"
+      ],
+      "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+      "date_posted": "2026-12-10",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
     },
     {
       "id": "simplify:9f2aa799-26d1-44eb-bc9b-7509160d7a50",
@@ -10058,6 +9942,24 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:84967d4b-ab14-49cd-85fd-8c8673edc612",
+      "company": "Calamos Investments",
+      "title": "IT Architecture & Sales Systems Intern",
+      "location": "Naperville, IL",
+      "locations": [
+        "Naperville, IL"
+      ],
+      "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64",
+      "date_posted": "2026-11-20",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -16700,6 +16602,24 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1099db4b-84db-44c0-abbd-4f3675aaf6e0",
+      "company": "Garda Capital Partners",
+      "title": "Software Engineer Intern - C#",
+      "location": "Wayzata, MN",
+      "locations": [
+        "Wayzata, MN"
+      ],
+      "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
+      "date_posted": "2026-10-28",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
       "degrees": [
         "Bachelor's",
         "Master's"
