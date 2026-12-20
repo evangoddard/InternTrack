@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1837,
+    "postings_tracked": 1838,
     "sources": 1,
     "companies": 715,
     "last_updated": "2026-12-20"
@@ -14155,6 +14155,24 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c7ab76aa-55a7-4283-bba4-e4f368c17bd5",
+      "company": "7-Eleven",
+      "title": "Data Engineer Intern",
+      "location": "Irving, TX",
+      "locations": [
+        "Irving, TX"
+      ],
+      "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+      "date_posted": "2026-11-09",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
