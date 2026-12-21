@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 1839,
+    "postings_tracked": 1833,
     "sources": 1,
-    "companies": 715,
+    "companies": 713,
     "last_updated": "2026-12-21"
   },
   "postings": [
@@ -2953,23 +2953,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
-      "company": "Rockwell Automation",
-      "title": "Robotics Research Co-op - Physical AI",
-      "location": "Waterloo, ON, Canada",
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:8912f875-586b-4416-9d66-bf20d4607d35",
       "company": "Invenergy",
       "title": "Data Engineer Intern - Operations Engineering",
@@ -5236,23 +5219,6 @@
       "degrees": [
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:d969f4a7-068d-48ad-a4f3-0fcf14f0f5c3",
-      "company": "Synopsys",
-      "title": "R&D Intern - AI-Driven FPGA",
-      "location": "Sunnyvale, CA",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "url": "https://synopsys.avature.net/careers/JobDetail/20005",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's"
       ]
     },
     {
@@ -10666,23 +10632,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:e02d7030-30ac-407a-9855-1a49d83479e1",
-      "company": "Rolls-Royce",
-      "title": "FPGA Engineer Intern",
-      "location": "Glasgow, UK",
-      "locations": [
-        "Glasgow, UK"
-      ],
-      "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Glasgow/FPGA-Summer-Internship---Glasgow--UK_JR6163435",
-      "date_posted": "2026-11-20",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
@@ -23808,24 +23757,6 @@
       ]
     },
     {
-      "id": "simplify:c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
-      "company": "Booz Allen",
-      "title": "Quantum Research Intern - Summer 2027",
-      "location": "Washington, DC",
-      "locations": [
-        "Washington, DC"
-      ],
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027---Quantum-Research-Intern_R0250129",
-      "date_posted": "2026-09-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:7d13cca3-9bb7-4870-9711-350dc2d4a39e",
       "company": "Two Sigma",
       "title": "Hardware Engineering Intern",
@@ -25347,24 +25278,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:1db1012e-71c6-49b5-9a0e-3399dce55cea",
-      "company": "Robinhood",
-      "title": "Software Engineer Intern - Android - Summer 2027",
-      "location": "Menlo Park, CA / NYC",
-      "locations": [
-        "Menlo Park, CA",
-        "NYC"
-      ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961",
-      "date_posted": "2026-09-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
       "degrees": [
         "Bachelor's"
       ]
@@ -27763,24 +27676,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
-      "company": "HP IQ",
-      "title": "Software Engineer Intern - Product & Developer Productivity - Summer 2027",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114890004",
-      "date_posted": "2026-08-31",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
