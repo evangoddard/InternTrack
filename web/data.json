@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 1838,
+    "postings_tracked": 1839,
     "sources": 1,
     "companies": 715,
-    "last_updated": "2026-12-20"
+    "last_updated": "2026-12-21"
   },
   "postings": [
     {
@@ -29017,6 +29017,26 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:be628885-fde3-4b73-bb0a-58e11856e97b",
+      "company": "NVIDIA",
+      "title": "Software Engineering Intern",
+      "location": "Canada / Santa Clara, CA",
+      "locations": [
+        "Canada",
+        "Santa Clara, CA"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+      "date_posted": "2026-08-19",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
       "degrees": [
         "Bachelor's",
         "Master's",
