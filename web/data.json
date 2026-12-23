@@ -2,10 +2,44 @@
   "stats": {
     "postings_tracked": 1850,
     "sources": 1,
-    "companies": 713,
-    "last_updated": "2026-12-22"
+    "companies": 715,
+    "last_updated": "2026-12-23"
   },
   "postings": [
+    {
+      "id": "simplify:e2813b69-1675-4ff4-b2d0-936fc8f99612",
+      "company": "Infleqtion",
+      "title": "Quantum Software Intern",
+      "location": "Chicago, IL",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:60857604-d7da-41fe-8e35-b3a28deaff9a",
+      "company": "Element Biosciences",
+      "title": "Embedded Systems Intern",
+      "location": "San Diego, CA",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:647e420b-c984-4efd-a98a-121c3fd5d505",
       "company": "Savannah River National Laboratory",
@@ -351,6 +385,58 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+      "company": "Faith Technologies",
+      "title": "Data Engineering Intern",
+      "location": "Menasha, WI",
+      "locations": [
+        "Menasha, WI"
+      ],
+      "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2f738a0e-23c8-4541-b02d-a7e3c225935e",
+      "company": "Amentum",
+      "title": "Software Engineer Intern",
+      "location": "Huntsville, AL",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+      "company": "Bloom Energy",
+      "title": "System Test Engineering Software Intern",
+      "location": "Fremont, CA",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -6322,24 +6408,6 @@
       ]
     },
     {
-      "id": "simplify:d399c341-4a3c-4c0f-96e3-69859255bb3e",
-      "company": "Solventum",
-      "title": "Data Science Intern",
-      "location": "Eagan, MN",
-      "locations": [
-        "Eagan, MN"
-      ],
-      "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-      "date_posted": "2026-12-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
       "company": "Seven Research",
       "title": "Machine Learning Engineer Intern",
@@ -11610,23 +11678,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:94714661-21c6-4c64-8f29-c95da3d8a76d",
-      "company": "Canadian Solar",
-      "title": "Data Engineer Intern",
-      "location": "Kitchener, ON, Canada",
-      "locations": [
-        "Kitchener, ON, Canada"
-      ],
-      "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
@@ -17666,23 +17717,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:89b3498d-d513-460c-aae2-950c5bfec033",
-      "company": "Pattern",
-      "title": "Revenue Operations Data Analyst Intern",
-      "location": "Lehi, UT",
-      "locations": [
-        "Lehi, UT"
-      ],
-      "url": "https://jobs.lever.co/pattern/84c10630-d414-4ad6-a195-05b0691fa97a/apply",
-      "date_posted": "2026-10-26",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
@@ -27353,6 +27387,21 @@
       ]
     },
     {
+      "id": "simplify:a9482871-d257-4ca0-8f13-7420ba68250d",
+      "company": "Sun Life",
+      "title": "Associate Software Engineer",
+      "location": "Waterloo, ON, Canada",
+      "locations": [
+        "Waterloo, ON, Canada"
+      ],
+      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+      "date_posted": "2026-09-03",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
       "id": "simplify:d685084b-bb19-44ee-94e2-9dc27f4ae170",
       "company": "Hewlett Packard Enterprise",
       "title": "Pre-Silicon Diagnostics Intern",
@@ -27563,23 +27612,6 @@
         "San Jose, CA"
       ],
       "url": "https://jobs.bytedance.com/en/position/7678449088065997109/detail",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:974d081a-6d17-4aab-a42a-e9b35cafde7d",
-      "company": "Textron",
-      "title": "Software Engineer Intern - Electronic Systems",
-      "location": "Hunt Valley, Cockeysville, MD",
-      "locations": [
-        "Hunt Valley, Cockeysville, MD"
-      ],
-      "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342688",
       "date_posted": "2026-09-01",
       "deadline": "",
       "season": "Summer 2027",
@@ -27859,39 +27891,6 @@
       ]
     },
     {
-      "id": "simplify:a2379b29-b59b-4caf-b306-c75979e0bc9e",
-      "company": "AeroVironment",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Dayton, OH +15 more",
-      "locations": [
-        "Dayton, OH",
-        "Annapolis Junction, MD",
-        "Pottstown, PA",
-        "Albuquerque, NM",
-        "Sunrise, FL",
-        "Arlington County, Arlington, VA",
-        "Melbourne, FL",
-        "Petaluma, CA",
-        "Centreville, VA",
-        "Lawrence, KS",
-        "Minneapolis, MN",
-        "San Luis Obispo, CA",
-        "Huntsville, AL",
-        "San Diego, CA",
-        "Moorpark, CA",
-        "Simi Valley, CA"
-      ],
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:34237b64-67e9-4cd9-be04-b033bc4dfe90",
       "company": "AeroVironment",
       "title": "Machine Learning Intern",
@@ -27905,37 +27904,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:fa72707f-4823-4764-8588-290af3f65bee",
-      "company": "AeroVironment",
-      "title": "Systems Test Engineer Intern",
-      "location": "Germantown, MD +14 more",
-      "locations": [
-        "Germantown, MD",
-        "Annapolis Junction, MD",
-        "Pottstown, PA",
-        "Albuquerque, NM",
-        "Sunrise, FL",
-        "Arlington County, Arlington, VA",
-        "Melbourne, FL",
-        "Petaluma, CA",
-        "Fairborn, OH",
-        "Minneapolis, MN",
-        "San Luis Obispo, CA",
-        "Herndon, VA",
-        "Huntsville, AL",
-        "Moorpark, CA",
-        "Simi Valley, CA"
-      ],
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Systems-Test-Engineer_8390",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
