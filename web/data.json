@@ -1,11 +1,96 @@
 {
   "stats": {
-    "postings_tracked": 1845,
+    "postings_tracked": 1846,
     "sources": 1,
-    "companies": 714,
+    "companies": 712,
     "last_updated": "2026-12-23"
   },
   "postings": [
+    {
+      "id": "simplify:efb06d2b-54cb-46c5-a299-4988c52d1eed",
+      "company": "Kepler Communications",
+      "title": "Flight Software Engineer Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:cbe4b108-d548-4bce-8180-4b936c2294b5",
+      "company": "Qube Research & Technologies",
+      "title": "Quantitative Research Intern",
+      "location": "Houston, TX",
+      "locations": [
+        "Houston, TX"
+      ],
+      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:e58f8fc8-e366-46be-974e-5ba7ca773af2",
+      "company": "INNIO",
+      "title": "Product Management Intern",
+      "location": "Waukesha, WI",
+      "locations": [
+        "Waukesha, WI"
+      ],
+      "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
+      "company": "United Educators",
+      "title": "Data Engineer Intern",
+      "location": "Bethesda, MD",
+      "locations": [
+        "Bethesda, MD"
+      ],
+      "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:3df0226b-2670-492e-93a0-7322a04323b6",
+      "company": "Intel",
+      "title": "High Speed Serdes Design Validation PEY Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:e2813b69-1675-4ff4-b2d0-936fc8f99612",
       "company": "Infleqtion",
@@ -2560,24 +2645,6 @@
       ]
     },
     {
-      "id": "simplify:b7b883ca-ced4-4511-b84b-fcafbe262aab",
-      "company": "Crane Co.",
-      "title": "Test Engineer Intern - Electrical Test",
-      "location": "Burbank, CA",
-      "locations": [
-        "Burbank, CA"
-      ],
-      "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
-      "date_posted": "2026-12-16",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:b7b678d5-32a9-4d71-8069-892689d8a9f5",
       "company": "Caterpillar",
       "title": "Product Management Intern",
@@ -3254,40 +3321,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:5a3dea70-9ab1-4ecc-b166-9d9f8319ba5d",
-      "company": "University of Arkansas",
-      "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-      "location": "Fayetteville, AR",
-      "locations": [
-        "Fayetteville, AR"
-      ],
-      "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
-      "id": "simplify:e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f",
-      "company": "Motorola Solutions",
-      "title": "Software Developer Intern",
-      "location": "Utah",
-      "locations": [
-        "Utah"
-      ],
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
     },
     {
       "id": "simplify:18db25fc-c237-4ebb-aa0f-2257998db021",
@@ -5886,23 +5919,6 @@
       "category": "Software",
       "degrees": [
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:b57fc923-168f-42b1-96e8-25859a07796c",
-      "company": "Axcelis Technologies",
-      "title": "Data Scientist Co-op",
-      "location": "Beverly, MA",
-      "locations": [
-        "Beverly, MA"
-      ],
-      "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -9189,6 +9205,23 @@
       "date_posted": "2026-11-25",
       "deadline": "",
       "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:88826c3c-80b7-4861-9c92-4e14376065c6",
+      "company": "Tesla",
+      "title": "Robotics Electronic Design Engineer Intern",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/291226",
+      "date_posted": "2026-11-25",
+      "deadline": "",
+      "season": "Summer 2027",
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
@@ -19188,6 +19221,23 @@
       ]
     },
     {
+      "id": "simplify:737b7699-4cd3-419d-a8af-c0e9835eca3e",
+      "company": "AeroVironment",
+      "title": "Electrical Engineer Intern",
+      "location": "San Diego, CA",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
+      "date_posted": "2026-10-20",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:9a83a82e-0789-4e56-8944-40f3428f8630",
       "company": "Microsoft",
       "title": "Research Intern - Algorithms Group - Generative Modeling",
@@ -27297,21 +27347,6 @@
       ]
     },
     {
-      "id": "simplify:a9482871-d257-4ca0-8f13-7420ba68250d",
-      "company": "Sun Life",
-      "title": "Associate Software Engineer",
-      "location": "Waterloo, ON, Canada",
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
-    },
-    {
       "id": "simplify:d685084b-bb19-44ee-94e2-9dc27f4ae170",
       "company": "Hewlett Packard Enterprise",
       "title": "Pre-Silicon Diagnostics Intern",
@@ -30074,25 +30109,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:eaa01856-85b6-42f8-97ab-deedc1304759",
-      "company": "Capula",
-      "title": "Trading and Research Intern",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/apply",
-      "date_posted": "2026-08-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
