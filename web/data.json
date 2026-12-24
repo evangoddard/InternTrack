@@ -1,11 +1,32 @@
 {
   "stats": {
-    "postings_tracked": 1847,
+    "postings_tracked": 1853,
     "sources": 1,
-    "companies": 715,
+    "companies": 718,
     "last_updated": "2026-12-24"
   },
   "postings": [
+    {
+      "id": "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "London, UK +2 more",
+      "locations": [
+        "London, UK",
+        "Paris, France",
+        "Hong Kong"
+      ],
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "Quant",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:015c2257-09f3-4cd6-89dc-95d8e1572df8",
       "company": "Microsoft",
@@ -3567,6 +3588,26 @@
         "Bachelor's",
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:1413bde4-80fe-442c-b37e-eaf80c3b797e",
+      "company": "WSP",
+      "title": "Data Science Intern",
+      "location": "Exton, PA",
+      "locations": [
+        "Exton, PA"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD",
+        "Associate's"
       ]
     },
     {
@@ -21189,6 +21230,24 @@
       ]
     },
     {
+      "id": "simplify:6d682e74-3c9a-4aac-8cb5-70a65c841029",
+      "company": "Lithium Americas",
+      "title": "Data Analyst Intern",
+      "location": "Reno, NV",
+      "locations": [
+        "Reno, NV"
+      ],
+      "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113",
+      "date_posted": "2026-10-12",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:9102f3b7-93b5-45dc-a78f-663455e6e36d",
       "company": "Tencent",
       "title": "Data Science Intern",
@@ -27386,6 +27445,21 @@
       ]
     },
     {
+      "id": "simplify:a9482871-d257-4ca0-8f13-7420ba68250d",
+      "company": "Sun Life",
+      "title": "Associate Software Engineer",
+      "location": "Waterloo, ON, Canada",
+      "locations": [
+        "Waterloo, ON, Canada"
+      ],
+      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+      "date_posted": "2026-09-03",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
       "id": "simplify:d685084b-bb19-44ee-94e2-9dc27f4ae170",
       "company": "Hewlett Packard Enterprise",
       "title": "Pre-Silicon Diagnostics Intern",
@@ -27974,6 +28048,42 @@
       "category": "Product",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:4e01562f-f8bc-4029-bc79-5ea4aa18c8a3",
+      "company": "Integra FEC",
+      "title": "Data Analyst Intern",
+      "location": "Austin, TX",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://job-boards.greenhouse.io/integrainterns/jobs/5406101008",
+      "date_posted": "2026-08-31",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:4c6a393d-581a-4bc1-abf5-6b41bf2f2340",
+      "company": "Integra FEC",
+      "title": "Data Scientist Intern",
+      "location": "Austin, TX",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://job-boards.greenhouse.io/integrainterns/jobs/5406095008",
+      "date_posted": "2026-08-31",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
       ]
     },
     {
