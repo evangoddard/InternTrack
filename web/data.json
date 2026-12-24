@@ -1,6 +1,6 @@
 {
   "stats": {
-    "postings_tracked": 1841,
+    "postings_tracked": 1838,
     "sources": 1,
     "companies": 713,
     "last_updated": "2026-12-24"
@@ -8712,24 +8712,6 @@
       ]
     },
     {
-      "id": "simplify:5d7a36c9-6915-469a-9e0d-5d9f20713b84",
-      "company": "Amazon",
-      "title": "Software Developer Engineer Intern",
-      "location": "San Jose, CA / San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
-      "locations": [
-        "San Jose, CA",
-        "San Jos\u00e9 Province, San Jos\u00e9, Costa Rica"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-      "date_posted": "2026-11-30",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:9088bc56-a67d-4af7-b70d-296cb0a309b1",
       "company": "Aptima",
       "title": "Research Engineer Intern - Human-AI Systems",
@@ -9867,24 +9849,6 @@
       "season": "",
       "category": "Hardware",
       "degrees": []
-    },
-    {
-      "id": "simplify:8e244c2a-10fd-404a-89ce-22136a00bce1",
-      "company": "RTX",
-      "title": "Systems Engineer Co-op - Summer/Fall 2027",
-      "location": "Cedar Rapids, IA",
-      "locations": [
-        "Cedar Rapids, IA"
-      ],
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127",
-      "date_posted": "2026-11-24",
-      "deadline": "",
-      "season": "Summer 2027 / Fall 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:6cd9f2b1-9ba3-4f73-855f-57611fb5a5e5",
@@ -14856,6 +14820,26 @@
       "degrees": []
     },
     {
+      "id": "simplify:9854fe47-0376-4bed-8cf6-95291828f38f",
+      "company": "Amazon",
+      "title": "Quantum Science Intern - Masters, Quantum Technologies team",
+      "location": "Boston, MA +3 more",
+      "locations": [
+        "Boston, MA",
+        "SF",
+        "Pasadena, CA",
+        "Santa Clara, CA"
+      ],
+      "url": "https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+      "date_posted": "2026-11-06",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:96dafcaa-2476-4a84-96ac-a87e54927f0c",
       "company": "Meta",
       "title": "Research Scientist Intern - AI Agents and Machine Learning",
@@ -16313,6 +16297,24 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:65c35c20-efcf-4c73-8b69-84bf4f90577b",
+      "company": "Microsoft",
+      "title": "Research Intern - Office of Applied Research",
+      "location": "Redmond, WA / NYC",
+      "locations": [
+        "Redmond, WA",
+        "NYC"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+      "date_posted": "2026-10-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
     },
     {
       "id": "simplify:c3be7442-0bf7-46ea-8122-a4469f408e61",
@@ -18074,26 +18076,6 @@
       ]
     },
     {
-      "id": "simplify:8878ddd1-1e49-42ed-bfb2-82a00cd15970",
-      "company": "Amazon",
-      "title": "ASIC Engineer Early Career Intern",
-      "location": "Seattle, WA +2 more",
-      "locations": [
-        "Seattle, WA",
-        "Austin, TX",
-        "Cupertino, CA"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:fedc9268-dfe7-4d88-9700-02a53f0ee30f",
       "company": "Amazon",
       "title": "Technical Product Manager Intern",
@@ -18110,21 +18092,6 @@
       "degrees": [
         "MBA"
       ]
-    },
-    {
-      "id": "simplify:e91b16a1-3d02-4a4f-a1f4-9e894c60c881",
-      "company": "Amazon",
-      "title": "Data Science Intern",
-      "location": "Seattle, WA",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": []
     },
     {
       "id": "simplify:78ea4501-d20c-468c-a9f7-9374fd9a67ad",
@@ -20336,26 +20303,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:e7b41cd2-7f10-4102-bc1a-69240c07a403",
-      "company": "Amazon",
-      "title": "Hardware Development Engineer Intern",
-      "location": "North Reading, MA +2 more",
-      "locations": [
-        "North Reading, MA",
-        "Hawthorne, CA",
-        "Sunnyvale, CA"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
-      "date_posted": "2026-10-14",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027 / Fall 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:9e2e7d36-c343-4fed-b4da-67a7639a8fc0",
       "company": "Field AI",
       "title": "Research Scientist Intern - Robot Learning & Manipulation",
@@ -21497,6 +21444,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:b217e2af-9105-4579-b5e6-4e5e7a8bd904",
+      "company": "Microsoft",
+      "title": "Research Intern - Brain-Computer Interfaces",
+      "location": "Redmond, WA",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+      "date_posted": "2026-10-08",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
       ]
     },
     {
@@ -26901,29 +26865,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:ea127849-c2ce-48a3-8ef5-8024831dc02e",
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern - Robotics",
-      "location": "Seattle, WA +6 more",
-      "locations": [
-        "Seattle, WA",
-        "Nashville, TN",
-        "Austin, TX",
-        "North Reading, MA",
-        "Arlington County, Arlington, VA",
-        "Bellevue, WA",
-        "Westborough, MA"
-      ],
-      "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027",
-      "date_posted": "2026-09-04",
-      "deadline": "",
-      "season": "Summer 2027 / Spring 2027 / Fall 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:54dcd1fc-97a6-477a-a5c4-fd602806eaf1",
