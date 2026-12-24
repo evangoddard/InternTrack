@@ -1,11 +1,45 @@
 {
   "stats": {
-    "postings_tracked": 1838,
+    "postings_tracked": 1847,
     "sources": 1,
-    "companies": 713,
+    "companies": 715,
     "last_updated": "2026-12-24"
   },
   "postings": [
+    {
+      "id": "simplify:015c2257-09f3-4cd6-89dc-95d8e1572df8",
+      "company": "Microsoft",
+      "title": "Research Intern - Robotics and Control",
+      "location": "Cambridge, UK",
+      "locations": [
+        "Cambridge, UK"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:161a9267-b2da-49e0-b4f3-672b138d8505",
+      "company": "Summit Credit Union",
+      "title": "Data Analyst Intern",
+      "location": "Cottage Grove, WI",
+      "locations": [
+        "Cottage Grove, WI"
+      ],
+      "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:43c9d3d3-84b8-4e01-a604-22076d94bbe6",
       "company": "Consumers Credit Union",
@@ -21,6 +55,61 @@
       "category": "Product",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8c47fcde-3861-41b1-bad1-d8c3e1331631",
+      "company": "Guardant Health",
+      "title": "Software Engineer Intern",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:639b2689-416a-4683-8570-abcadc6c7cee",
+      "company": "Guardant Health",
+      "title": "Machine Learning Intern",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:29e18478-ec42-4070-b1fd-954f81cf4bd5",
+      "company": "Guardant Health",
+      "title": "AI/Data Science Intern",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
       ]
     },
     {
@@ -4118,6 +4207,23 @@
       ]
     },
     {
+      "id": "simplify:cf88ebcb-531d-4f6b-8030-e88a09112c4c",
+      "company": "Capital One",
+      "title": "Full Stack Software Engineer Intern - Team Integrated Storefront",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:b79e240c-4963-4294-a46f-5415a7f70e26",
       "company": "Capital One",
       "title": "Backend Software Engineer Intern - Customer Acquisitions App Experience",
@@ -4150,6 +4256,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:3b8938a3-e5d3-4684-8c2a-74675a10c900",
+      "company": "Capital One",
+      "title": "Full Stack Software Engineer Intern - Team Sprout",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -10322,6 +10445,24 @@
       ]
     },
     {
+      "id": "simplify:f49fbeee-8f3c-4c12-9e7f-022d133abd73",
+      "company": "ZOLL Medical",
+      "title": "Software Engineer Intern",
+      "location": "Chelmsford, MA",
+      "locations": [
+        "Chelmsford, MA"
+      ],
+      "url": "https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923",
+      "date_posted": "2026-11-23",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:87fc764e-55ac-4c7b-b184-ae94e7fed939",
       "company": "National Laboratory of the Rockies",
       "title": "Graduate Student Intern - Commercial Vehicle Logistics and Data Science",
@@ -11338,24 +11479,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
-      "company": "The Aerospace Corporation",
-      "title": "Software Systems Engineer and Acquisition Intern",
-      "location": "Chantilly, VA / El Segundo, CA",
-      "locations": [
-        "Chantilly, VA",
-        "El Segundo, CA"
-      ],
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175",
-      "date_posted": "2026-11-20",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
         "Master's"
       ]
     },
@@ -18094,6 +18217,21 @@
       ]
     },
     {
+      "id": "simplify:e91b16a1-3d02-4a4f-a1f4-9e894c60c881",
+      "company": "Amazon",
+      "title": "Data Science Intern",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
+      "date_posted": "2026-10-23",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
       "id": "simplify:78ea4501-d20c-468c-a9f7-9374fd9a67ad",
       "company": "Amazon",
       "title": "Applied Science Intern - Recommender Systems/ Information Retrieval - Machine Learning",
@@ -20301,6 +20439,26 @@
       "season": "Summer 2026",
       "category": "Hardware",
       "degrees": []
+    },
+    {
+      "id": "simplify:e7b41cd2-7f10-4102-bc1a-69240c07a403",
+      "company": "Amazon",
+      "title": "Hardware Development Engineer Intern",
+      "location": "North Reading, MA +2 more",
+      "locations": [
+        "North Reading, MA",
+        "Hawthorne, CA",
+        "Sunnyvale, CA"
+      ],
+      "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+      "date_posted": "2026-10-14",
+      "deadline": "",
+      "season": "Winter 2027 / Summer 2027 / Fall 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
     },
     {
       "id": "simplify:9e2e7d36-c343-4fed-b4da-67a7639a8fc0",
@@ -26867,6 +27025,29 @@
       "degrees": []
     },
     {
+      "id": "simplify:ea127849-c2ce-48a3-8ef5-8024831dc02e",
+      "company": "Amazon",
+      "title": "Software Development Engineer Intern - Robotics",
+      "location": "Seattle, WA +6 more",
+      "locations": [
+        "Seattle, WA",
+        "Nashville, TN",
+        "Austin, TX",
+        "North Reading, MA",
+        "Arlington County, Arlington, VA",
+        "Bellevue, WA",
+        "Westborough, MA"
+      ],
+      "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027",
+      "date_posted": "2026-09-04",
+      "deadline": "",
+      "season": "Summer 2027 / Spring 2027 / Fall 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:54dcd1fc-97a6-477a-a5c4-fd602806eaf1",
       "company": "Marvell",
       "title": "Firmware Engineer Intern",
@@ -27875,23 +28056,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:5b170a7d-3303-481f-8fa2-580c9e7274b4",
-      "company": "CACI",
-      "title": "Software Engineer Co-op - Summer & Fall 2027",
-      "location": "Danbury, CT",
-      "locations": [
-        "Danbury, CT"
-      ],
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Software-Engineering-Co-op---Summer---Fall-2027_331354",
-      "date_posted": "2026-08-31",
-      "deadline": "",
-      "season": "Summer 2027 / Fall 2027",
-      "category": "Software",
       "degrees": [
         "Bachelor's"
       ]
