@@ -1,11 +1,96 @@
 {
   "stats": {
-    "postings_tracked": 1835,
+    "postings_tracked": 1841,
     "sources": 1,
-    "companies": 709,
-    "last_updated": "2026-12-23"
+    "companies": 713,
+    "last_updated": "2026-12-24"
   },
   "postings": [
+    {
+      "id": "simplify:43c9d3d3-84b8-4e01-a604-22076d94bbe6",
+      "company": "Consumers Credit Union",
+      "title": "Product Management Intern",
+      "location": "Lake Forest, IL",
+      "locations": [
+        "Lake Forest, IL"
+      ],
+      "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:eb37e242-b37a-4e4e-b7bf-c05bbb34b540",
+      "company": "Vallourec",
+      "title": "Data Analyst Intern",
+      "location": "Houston, TX",
+      "locations": [
+        "Houston, TX"
+      ],
+      "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:a807fb04-0c96-45b9-8b94-b6d1822f81ea",
+      "company": "Cincinnati Financial",
+      "title": "Data Science Intern",
+      "location": "Fairfield, OH",
+      "locations": [
+        "Fairfield, OH"
+      ],
+      "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:356b3ff2-59b5-4d06-a6c4-be249e8c1f65",
+      "company": "Evolve Technology",
+      "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "locations": [
+        "Waltham, MA"
+      ],
+      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:9b295b4b-dd58-47ac-82fa-12caef992663",
+      "company": "KIPP DC",
+      "title": "Data Analyst Intern",
+      "location": "Washington, DC",
+      "locations": [
+        "Washington, DC"
+      ],
+      "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
     {
       "id": "simplify:9a564d45-4eea-446b-9617-97c5d9f2be15",
       "company": "Evolve Technology",
@@ -194,6 +279,60 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:85cd0700-34a1-4071-841a-7af06408139f",
+      "company": "Intel",
+      "title": "High Speed Serdes Analog Physical Design Layout PEY Intern",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8e28e7ab-85a0-482c-a679-022f6da78df9",
+      "company": "Adobe",
+      "title": "GTM AI Product Management Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:f88fd2aa-d165-4fbc-99a7-c2dc6c89ed1a",
+      "company": "Analog Devices",
+      "title": "AI and Agentic Engineering Intern",
+      "location": "San Jose, CA +2 more",
+      "locations": [
+        "San Jose, CA",
+        "Canada",
+        "United States"
+      ],
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
       ]
     },
     {
@@ -6056,6 +6195,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:af0b7a04-a742-482c-b396-1a9e514f98d9",
+      "company": "Abridge",
+      "title": "Research Scientist Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://jobs.ashbyhq.com/abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?embed=true",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
       ]
     },
     {
@@ -19258,24 +19414,6 @@
       ]
     },
     {
-      "id": "simplify:bae92d91-3c07-4aed-a6b7-d47d4f6673e0",
-      "company": "Heron Power",
-      "title": "Firmware Engineer Intern",
-      "location": "Scotts Valley, CA",
-      "locations": [
-        "Scotts Valley, CA"
-      ],
-      "url": "http://jobs.ashbyhq.com/heron-power/5dbf22e3-41ba-40de-b428-6fab9934d6da/application?embed=true",
-      "date_posted": "2026-10-19",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:62d10a03-c20e-4bc5-b9b2-fcab9cce9fdd",
       "company": "Eclipse Automation",
       "title": "Hardware Design Co-op",
@@ -21359,23 +21497,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:b217e2af-9105-4579-b5e6-4e5e7a8bd904",
-      "company": "Microsoft",
-      "title": "Research Intern - Brain-Computer Interfaces",
-      "location": "Redmond, WA",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-      "date_posted": "2026-10-08",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
       ]
     },
     {
@@ -26126,21 +26247,6 @@
       "degrees": [
         "PhD"
       ]
-    },
-    {
-      "id": "simplify:c588f748-c6d2-459d-90b6-c43d81d4522b",
-      "company": "Coinbase",
-      "title": "Associate Product Manager Intern - Multiple Teams",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://boards.greenhouse.io/embed/job_app?token=8168322",
-      "date_posted": "2026-09-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": []
     },
     {
       "id": "simplify:85526fc6-8bae-4c87-9ad5-ddef62ac39df",
