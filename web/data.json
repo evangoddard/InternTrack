@@ -1,11 +1,44 @@
 {
   "stats": {
-    "postings_tracked": 1853,
+    "postings_tracked": 1857,
     "sources": 1,
-    "companies": 718,
-    "last_updated": "2026-12-24"
+    "companies": 722,
+    "last_updated": "2026-12-25"
   },
   "postings": [
+    {
+      "id": "simplify:a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+      "company": "Airborne Maintenance and Engineering Services",
+      "title": "Software Engineer Intern",
+      "location": "Wilmington, OH",
+      "locations": [
+        "Wilmington, OH"
+      ],
+      "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Associate's"
+      ]
+    },
+    {
+      "id": "simplify:fccdc489-237c-452f-8e3a-9a578237801b",
+      "company": "American Trim",
+      "title": "Artificial Intelligence Co-op",
+      "location": "Sidney, OH",
+      "locations": [
+        "Sidney, OH"
+      ],
+      "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
     {
       "id": "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
       "company": "Point72",
@@ -16155,6 +16188,23 @@
       ]
     },
     {
+      "id": "simplify:763325da-fbbb-4655-9d52-0f72a85cf68f",
+      "company": "Tepa",
+      "title": "Environmental Data Analyst Intern",
+      "location": "Denver, CO",
+      "locations": [
+        "Denver, CO"
+      ],
+      "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274",
+      "date_posted": "2026-11-03",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:6ec1e81b-4fcc-4f96-8e08-01f231df526c",
       "company": "Meta",
       "title": "Research Scientist Intern - Robotic Control Policy",
@@ -26797,6 +26847,24 @@
       "deadline": "",
       "season": "Summer 2027 / Fall 2027",
       "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:0e443d9f-684b-4ad6-9e92-c3345bc5332d",
+      "company": "Meijer",
+      "title": "Data Science Intern",
+      "location": "Grand Rapids, MI",
+      "locations": [
+        "Grand Rapids, MI"
+      ],
+      "url": "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579",
+      "date_posted": "2026-09-08",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
         "Master's"
