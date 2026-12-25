@@ -1,11 +1,548 @@
 {
   "stats": {
-    "postings_tracked": 1899,
+    "postings_tracked": 1934,
     "sources": 1,
-    "companies": 737,
+    "companies": 753,
     "last_updated": "2026-12-25"
   },
   "postings": [
+    {
+      "id": "simplify:91900dc2-a4eb-4d84-af91-7ad0ba02661d",
+      "company": "Deloitte",
+      "title": "Software Engineer Intern - Innovation CoE",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:60cbe737-a869-4e9f-90ed-2d5d2172da94",
+      "company": "SMS group",
+      "title": "Systems Engineering Co-op Intern",
+      "location": "Pittsburgh, PA",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:4dc33c9f-d92b-4ade-b719-15d5aa325e31",
+      "company": "SMS group",
+      "title": "Software Developer Intern",
+      "location": "Pittsburgh, PA",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:8adaf74a-9f96-424d-aeb9-8771f9dd210b",
+      "company": "Randa Apparel & Accessories",
+      "title": "Data Analyst Intern",
+      "location": "Farmers Branch, TX",
+      "locations": [
+        "Farmers Branch, TX"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:9729293c-2900-498c-a362-e48f4a061e30",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern",
+      "location": "Archbald, PA",
+      "locations": [
+        "Archbald, PA"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257928",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:dfddacca-fbd4-4b94-896d-3c6960aab96e",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern - Simulation, RMS Core",
+      "location": "Orlando, FL",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c3e1acbd-1c7b-475b-8da4-bb8ee009549b",
+      "company": "Lockheed Martin",
+      "title": "Data Engineer Intern - Enterprise Business Services",
+      "location": "Colorado",
+      "locations": [
+        "Colorado"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360352",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:ebf025b4-6031-4aa7-a036-944573ae9d12",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern - Space",
+      "location": "Huntsville, AL",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:0fda2809-65dd-4e41-8786-ee88ca9c4944",
+      "company": "Drive Medical",
+      "title": "Firmware Intern 1",
+      "location": "Somerset, PA",
+      "locations": [
+        "Somerset, PA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:f99761a9-d488-4991-bb1b-659b36c98f49",
+      "company": "Drive Medical",
+      "title": "Software Engineer 1 Intern",
+      "location": "Somerset, PA",
+      "locations": [
+        "Somerset, PA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
+      "company": "Lockheed Martin",
+      "title": "Systems Engineer Intern - Integration & Test, RMS Core",
+      "location": "Moorestown, NJ",
+      "locations": [
+        "Moorestown, NJ"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8f9eaa80-affa-444b-82f3-94a6b03565ba",
+      "company": "Lockheed Martin",
+      "title": "Research Engineer Intern - Technical, Advanced Technology Labs",
+      "location": "Eagan, MN",
+      "locations": [
+        "Eagan, MN"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:57039d7d-2bc1-4c7c-a52a-f64968e71c3b",
+      "company": "Lockheed Martin",
+      "title": "Electrical Engineer Intern - Electronics, RMS Manufacturing",
+      "location": "Orlando, FL",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2311c51e-a9c9-47b7-9b08-d98196a50f2e",
+      "company": "Lockheed Martin",
+      "title": "AI Software Engineer Intern - Enterprise Business Services",
+      "location": "Atlanta, GA",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:1e0634ab-a75b-474d-89e0-0245c66f538a",
+      "company": "Lockheed Martin",
+      "title": "Cyber Software Engineer Intern - Space",
+      "location": "Herndon, VA",
+      "locations": [
+        "Herndon, VA"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:74dc1603-8f53-4199-80d3-0f211964ba2c",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern - Technical, Space",
+      "location": "Herndon, VA",
+      "locations": [
+        "Herndon, VA"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:a2dcdbd6-ec88-4e54-95b4-eb376ff0b05b",
+      "company": "Lockheed Martin",
+      "title": "FPGA Design or Verification Intern",
+      "location": "Sunnyvale, CA",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:79b4d6c7-3264-4098-b5d2-22fb3d18077b",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern - RMS Core",
+      "location": "Orlando, FL",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:0042203d-2722-4f5c-a90d-d69dc0d9f3e8",
+      "company": "Oceaneering",
+      "title": "C++ Robotics Algorithm Developer Intern",
+      "location": "Austin, TX",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:a3f74540-fa24-4933-a9a2-d398684ffa52",
+      "company": "Oceaneering",
+      "title": "Software Engineer Intern",
+      "location": "Hanover, MD",
+      "locations": [
+        "Hanover, MD"
+      ],
+      "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:1b52a9ce-ac6b-4155-84d0-a68c56231cea",
+      "company": "Northrop Grumman Federal Credit Union",
+      "title": "Data Analyst Intern",
+      "location": "Gardena, CA",
+      "locations": [
+        "Gardena, CA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c7503790-16c9-4beb-b944-0e7f26ed85e6",
+      "company": "Tenet Healthcare",
+      "title": "Data Engineer Intern",
+      "location": "Dallas, TX",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:3af28979-c714-46a6-9b74-9b6c134c83d9",
+      "company": "Los Angeles Capital",
+      "title": "Business Systems Engineering Intern",
+      "location": "LA",
+      "locations": [
+        "LA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:9b9ad98d-6387-472a-9e6f-b73e63b96b18",
+      "company": "Los Angeles Capital",
+      "title": "Global Trading Intern",
+      "location": "LA",
+      "locations": [
+        "LA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": []
+    },
+    {
+      "id": "simplify:af61c11e-85db-45bd-bcd0-019476e316fe",
+      "company": "Hidden Level",
+      "title": "Full Stack Software Engineer Intern - Summer 2027",
+      "location": "Syracuse, NY",
+      "locations": [
+        "Syracuse, NY"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:6dd1551e-5be7-470c-88d7-67e6b2f00e6e",
+      "company": "Hidden Level",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Syracuse, NY",
+      "locations": [
+        "Syracuse, NY"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:4e7fd64a-7cad-40e8-b56c-a21507171dda",
+      "company": "Autodesk",
+      "title": "Software Engineer Intern - JavaScript, Time Tracking",
+      "location": "Sheffield, UK",
+      "locations": [
+        "Sheffield, UK"
+      ],
+      "url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:f58023f8-c122-4c9c-ac21-b44bf641f41b",
+      "company": "Autodesk",
+      "title": "Software Developer Intern - Time Tracking",
+      "location": "Montreal, QC, Canada",
+      "locations": [
+        "Montreal, QC, Canada"
+      ],
+      "url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:5af38456-e5dc-489f-bee3-fd7fe7b38591",
+      "company": "Autodesk",
+      "title": "Software Engineer Intern - C++/.Net, Time Tracking",
+      "location": "Sheffield, UK",
+      "locations": [
+        "Sheffield, UK"
+      ],
+      "url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:81b8c052-b539-44e3-8fb6-de800f85cd7e",
+      "company": "Autodesk",
+      "title": "Software Engineer Intern - Time Tracking",
+      "location": "Birmingham, UK",
+      "locations": [
+        "Birmingham, UK"
+      ],
+      "url": "https://autodesk.eightfold.ai/careers/job/1443153846546",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c22536ce-0921-49eb-9e6c-97dacee9a93d",
+      "company": "Harmonic",
+      "title": "Software Engineer Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:1fe3f965-ef57-451a-aa29-7ed08c014d06",
+      "company": "BetaNXT",
+      "title": "Product Management Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:53388657-0874-4904-999e-f019afd2287e",
       "company": "Lam Research",
@@ -5064,6 +5601,23 @@
       ]
     },
     {
+      "id": "simplify:7fe55011-6238-419f-9a5c-4f2b64e00f0d",
+      "company": "Boardwalk Pipelines",
+      "title": "Innovation & Product Management Intern",
+      "location": "Houston, TX",
+      "locations": [
+        "Houston, TX"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:f5bdf702-20cc-40d9-b711-978e3dc12884",
       "company": "Royal Bank of Canada",
       "title": "Developer Co-op - Software Developer",
@@ -7167,6 +7721,21 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:cd797ced-deca-40cd-9c0e-49e02e9722c6",
+      "company": "Klein Tools",
+      "title": "Product Management Intern",
+      "location": "Mansfield, TX",
+      "locations": [
+        "Mansfield, TX"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549",
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "season": "",
+      "category": "Product",
       "degrees": []
     },
     {
@@ -20996,6 +21565,24 @@
       "deadline": "",
       "season": "Summer 2026",
       "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:6bd22e7d-4f10-4c18-b965-785cc9d60f38",
+      "company": "MS Transverse Insurance Group",
+      "title": "Data Engineer Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089",
+      "date_posted": "2026-10-16",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
         "Master's"
