@@ -1,11 +1,29 @@
 {
   "stats": {
-    "postings_tracked": 1857,
+    "postings_tracked": 1844,
     "sources": 1,
-    "companies": 722,
+    "companies": 723,
     "last_updated": "2026-12-25"
   },
   "postings": [
+    {
+      "id": "simplify:c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
+      "company": "Metropolitan Family Services",
+      "title": "Business Intelligence Intern - Information Systems Department",
+      "location": "Chicago, IL",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
       "company": "Airborne Maintenance and Engineering Services",
@@ -4657,25 +4675,6 @@
       "category": "Product",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:ba037060-528f-49ff-b5b3-2f36539debf0",
-      "company": "Synopsys",
-      "title": "GPU-Accelerated Design Analysis & Verification Intern",
-      "location": "Sunnyvale, CA",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "url": "https://synopsys.avature.net/careers/JobDetail/20084",
-      "date_posted": "2026-12-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -13395,23 +13394,6 @@
       ]
     },
     {
-      "id": "simplify:0a8f361d-eac9-4e93-9219-0611e828cf85",
-      "company": "TikTok",
-      "title": "Machine Learning Scientist Intern - Local Services",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7703925583541979445",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:710b4782-710d-4d0d-b636-26fef8fa8649",
       "company": "Samsung",
       "title": "Compiler Engineer Intern",
@@ -13427,23 +13409,6 @@
       "degrees": [
         "Bachelor's",
         "Master's",
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:98dc807a-1c66-4aa7-be8a-e92415806904",
-      "company": "TikTok",
-      "title": "Research Scientist Intern - Content Ecology - Local Services",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7707222170826623285",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
         "PhD"
       ]
     },
@@ -28768,24 +28733,6 @@
       ]
     },
     {
-      "id": "simplify:9461eef2-85ff-4810-8147-6cf294000c7d",
-      "company": "TikTok",
-      "title": "Product Manager Intern - Pgc",
-      "location": "LA",
-      "locations": [
-        "LA"
-      ],
-      "url": "https://lifeattiktok.com/search/7673365416605010229",
-      "date_posted": "2026-08-24",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:cb7c7665-f749-4ac4-82aa-36376548fdc7",
       "company": "TikTok",
       "title": "Client Solutions Intern",
@@ -31077,24 +31024,6 @@
       ]
     },
     {
-      "id": "simplify:0fb5cd0a-2141-450b-b5c0-d7a1d71036dd",
-      "company": "TikTok",
-      "title": "Data Science Intern - TikTok Live",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7669700822370945333",
-      "date_posted": "2026-08-04",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:3b44efc2-7d58-43bc-a375-21f4344932d3",
       "company": "TikTok",
       "title": "Data Science Intern - Integrity and Safety",
@@ -31207,24 +31136,6 @@
         "San Jose, CA"
       ],
       "url": "https://jobs.bytedance.com/en/position/7668212952030841093/detail",
-      "date_posted": "2026-08-04",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:04eb8758-e0be-4ae4-aca7-40e1626d3e24",
-      "company": "TikTok",
-      "title": "Backend Software Engineer Intern - Product Infrastructure",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667935633764370741",
       "date_posted": "2026-08-04",
       "deadline": "",
       "season": "Summer 2027",
@@ -31759,95 +31670,6 @@
       ]
     },
     {
-      "id": "simplify:06c11bb5-43c4-40be-8e95-f79d8f4b6ee6",
-      "company": "TikTok",
-      "title": "Backend Software Engineer Intern - Innovative Growth",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667934860750063925",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:2e35f7c5-6439-4055-8645-1f6e1035fcd6",
-      "company": "TikTok",
-      "title": "Backend Software Engineer Intern - Digital Content Center",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667934302872537397",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac",
-      "company": "TikTok",
-      "title": "Software Engineer Intern - Social Friending",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667935399050692917",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:7488c664-80c5-4270-8dba-8eeb45c1397a",
-      "company": "TikTok",
-      "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667933770625599749",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:df848f9e-ca3e-4ea9-ac5c-e1e9596730ba",
-      "company": "TikTok",
-      "title": "Machine Learning Scientist Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667934169444485429",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:b810a416-7ff9-4dd2-9bee-5b5b5ca5e317",
       "company": "TikTok",
       "title": "Frontend Engineer Intern - Open Platform",
@@ -31862,24 +31684,6 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:ac3e3883-21b0-4ad1-8011-bf5060c01aab",
-      "company": "TikTok",
-      "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-      "location": "Seattle, WA",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667934792727906565",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
@@ -31908,24 +31712,6 @@
         "Seattle, WA"
       ],
       "url": "https://lifeattiktok.com/search/7668582146236631349",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:8f05dd2f-befa-4ddd-8488-134b03cc716d",
-      "company": "TikTok",
-      "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7668445566565321013",
       "date_posted": "2026-08-03",
       "deadline": "",
       "season": "Summer 2027",
@@ -31998,24 +31784,6 @@
         "San Jose, CA"
       ],
       "url": "https://lifeattiktok.com/search/7668582031916435717",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:21843187-b30d-4873-8247-27a9a3d7b05d",
-      "company": "TikTok",
-      "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7668584161852229893",
       "date_posted": "2026-08-03",
       "deadline": "",
       "season": "Summer 2027",
