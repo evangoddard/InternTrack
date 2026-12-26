@@ -1,11 +1,47 @@
 {
   "stats": {
-    "postings_tracked": 1934,
+    "postings_tracked": 1935,
     "sources": 1,
     "companies": 753,
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-26"
   },
   "postings": [
+    {
+      "id": "simplify:2fb79678-872e-4c7c-99e1-ab7d681eff2e",
+      "company": "Municipality of Chatham-Kent",
+      "title": "Student Geographic Information Systems Intern - GIS",
+      "location": "Chatham-Kent, ON, Canada",
+      "locations": [
+        "Chatham-Kent, ON, Canada"
+      ],
+      "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Associate's",
+        "Certificate"
+      ]
+    },
+    {
+      "id": "simplify:d3af0300-2077-4790-9f23-7c79574fe393",
+      "company": "Astera Labs",
+      "title": "Applications Engineer Intern - Custom Silicon",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:91900dc2-a4eb-4d84-af91-7ad0ba02661d",
       "company": "Deloitte",
@@ -16149,25 +16185,6 @@
       "season": "",
       "category": "Hardware",
       "degrees": [
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:5d76baf6-4844-4194-bbcc-1389f637363d",
-      "company": "Lila Sciences",
-      "title": "Applied AI Platform Engineer Co-op",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
         "PhD"
       ]
     },
