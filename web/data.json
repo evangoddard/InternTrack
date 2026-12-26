@@ -1,11 +1,348 @@
 {
   "stats": {
-    "postings_tracked": 2002,
+    "postings_tracked": 2025,
     "sources": 1,
-    "companies": 792,
+    "companies": 807,
     "last_updated": "2026-12-26"
   },
   "postings": [
+    {
+      "id": "simplify:24628a89-896b-44a0-9b5e-9436ffe5e0b0",
+      "company": "Simon-Kucher",
+      "title": "Data Science Intern - Elevate",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1dd95005-bf5a-45d4-b770-ad207b979af6",
+      "company": "STMicroelectronics",
+      "title": "Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer",
+      "location": "Santa Clara, CA",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:d2b406d7-c835-4c01-8ae9-738d6decba17",
+      "company": "STMicroelectronics",
+      "title": "ASIC Design Verification Intern - Mixed Verification Engineering",
+      "location": "Coppell, TX",
+      "locations": [
+        "Coppell, TX"
+      ],
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173661821",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:e8735cd2-aa81-4479-a6f3-fdb3ad0273bf",
+      "company": "STMicroelectronics",
+      "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+      "location": "Carmel, IN",
+      "locations": [
+        "Carmel, IN"
+      ],
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
+    },
+    {
+      "id": "simplify:e1bd6861-bb16-4d5e-aa46-a524d5d93f67",
+      "company": "STMicroelectronics",
+      "title": "Hardware and Software Design Intern - Lab Validation & Characterization Engineering",
+      "location": "Santa Clara, CA",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:6ed2545f-62a5-4d65-ad02-dd9d9bb7825f",
+      "company": "STMicroelectronics",
+      "title": "Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer",
+      "location": "Santa Clara, CA",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:e79783b5-19a9-4935-b835-4aef393a7651",
+      "company": "TetraMem",
+      "title": "Hardware Analog Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "Hardware",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:82804aca-84da-42dc-86a6-41c0d60e3344",
+      "company": "TetraMem",
+      "title": "Digital Hardware Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:2a45e24d-f12b-456a-923f-6f1df0063031",
+      "company": "Linde",
+      "title": "Generative Artificial Intelligence & Machine Learning Intern",
+      "location": "Tonawanda, NY",
+      "locations": [
+        "Tonawanda, NY"
+      ],
+      "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:a80253a1-b48f-444f-8738-ec15667b4902",
+      "company": "NorthPoint Development",
+      "title": "Software Engineer Intern",
+      "location": "Kansas City, MO",
+      "locations": [
+        "Kansas City, MO"
+      ],
+      "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:e39b65c6-89d7-4783-9f46-13c1a257cdf4",
+      "company": "Chartway Credit Union",
+      "title": "Data Engineering Intern",
+      "location": "Virginia Beach, VA",
+      "locations": [
+        "Virginia Beach, VA"
+      ],
+      "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:7df27851-3b1a-4557-b71e-21abbef02c9d",
+      "company": "Trench Group",
+      "title": "AI & Robotics Intern",
+      "location": "Scarborough, ON, Canada",
+      "locations": [
+        "Scarborough, ON, Canada"
+      ],
+      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:53b0de24-04d3-4f12-b174-3672c4168b83",
+      "company": "Trench Group",
+      "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+      "location": "Scarborough, ON, Canada",
+      "locations": [
+        "Scarborough, ON, Canada"
+      ],
+      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:b38fbf11-ee49-4c82-9378-8580cb7b7989",
+      "company": "Design Ready Controls",
+      "title": "Software Developer Intern",
+      "location": "Brooklyn Park, MN",
+      "locations": [
+        "Brooklyn Park, MN"
+      ],
+      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:eb9cd931-69f3-4147-a039-4c1289ac8eb3",
+      "company": "Electronic Theatre Controls (ETC)",
+      "title": "Software Engineer Intern",
+      "location": "Middleton, WI",
+      "locations": [
+        "Middleton, WI"
+      ],
+      "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:ab1f9489-40f0-4d7b-8253-10b3a94abde8",
+      "company": "Mitsubishi Electric Research Laboratories",
+      "title": "Generative Modeling, Inference, and Uncertainty Quantification Intern",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:561083a0-627b-4b55-be47-a2048f4051d2",
+      "company": "Mitsubishi Electric Research Laboratories",
+      "title": "Scientific Machine Learning for PDE Surrogate Modeling Intern",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://merl.clearcompany.com/careers/jobs/9806ab8c-3b04-4073-0708-0f44031d5c5e/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:051ab383-1e61-49d6-b38e-187789c4587a",
+      "company": "Mitsubishi Electric Research Laboratories",
+      "title": "Embodied AI & Humanoid Robotics Intern",
+      "location": "Cambridge, MA",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:57250d46-2a38-4f39-8fe5-5bcfc70c6872",
+      "company": "Rocketdyne",
+      "title": "Electrical Engineer Intern",
+      "location": "Mason, OH",
+      "locations": [
+        "Mason, OH"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:673414e7-4852-4d73-8fd1-46f617815f4e",
+      "company": "Edible Brands",
+      "title": "Software Engineer Intern",
+      "location": "Sandy Springs, GA",
+      "locations": [
+        "Sandy Springs, GA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
     {
       "id": "simplify:2fa30d7a-5631-45d1-95c3-e9738070f5c5",
       "company": "Palomar Products",
@@ -2736,6 +3073,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:41d94cee-3cf8-4c44-a764-d32cecc67f0d",
+      "company": "Midwest Heritage",
+      "title": "Financial Data Analyst Intern",
+      "location": "West Des Moines, IA",
+      "locations": [
+        "West Des Moines, IA"
+      ],
+      "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -24308,6 +24662,24 @@
       ]
     },
     {
+      "id": "simplify:7f451731-b414-4201-b1ca-2933512435fa",
+      "company": "Greater New York Mutual Insurance Company",
+      "title": "Data Science Intern - Summer 2027",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575",
+      "date_posted": "2026-10-09",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:a88c4837-dfcb-4510-8be0-2b25c43d5754",
       "company": "Waymo",
       "title": "Summer Intern - Machine Learning - Planning/Prediction",
@@ -28570,6 +28942,23 @@
       "deadline": "",
       "season": "",
       "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c31bb72a-184d-48a9-86ad-819027fb943b",
+      "company": "Greystar Worldwide",
+      "title": "Data Engineering Intern",
+      "location": "Michigan",
+      "locations": [
+        "Michigan"
+      ],
+      "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
+      "date_posted": "2026-09-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
