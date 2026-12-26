@@ -1,11 +1,43 @@
 {
   "stats": {
-    "postings_tracked": 2025,
+    "postings_tracked": 2032,
     "sources": 1,
-    "companies": 807,
+    "companies": 813,
     "last_updated": "2026-12-26"
   },
   "postings": [
+    {
+      "id": "simplify:613d0532-c5f6-4fa1-af77-73046057821e",
+      "company": "American Society of Anesthesiologists",
+      "title": "Quality Summer Intern - Product Management",
+      "location": "Schaumburg, IL",
+      "locations": [
+        "Schaumburg, IL"
+      ],
+      "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": []
+    },
+    {
+      "id": "simplify:6793172d-cf1d-4d1c-85f5-70e5ead95627",
+      "company": "Air Transport Services Group",
+      "title": "Talent Acquisition Systems and Analytics Intern",
+      "location": "Wilmington, OH",
+      "locations": [
+        "Wilmington, OH"
+      ],
+      "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4",
+      "date_posted": "2026-12-26",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:24628a89-896b-44a0-9b5e-9436ffe5e0b0",
       "company": "Simon-Kucher",
@@ -5051,6 +5083,21 @@
       ]
     },
     {
+      "id": "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0",
+      "company": "Central Arizona Project",
+      "title": "Data Science Intern - Water Resources",
+      "location": "Phoenix, AZ",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
       "id": "simplify:365a4f58-ffb0-4533-8501-02efceeec941",
       "company": "Apple",
       "title": "AI/ML Resident - Machine Intelligence Neural Design",
@@ -5195,23 +5242,6 @@
         "Bellevue, WA"
       ],
       "url": "https://www.tesla.com/careers/search/job/293242",
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
-      "company": "University of Phoenix",
-      "title": "Data Engineer Intern",
-      "location": "Remote in USA",
-      "locations": [
-        "Remote in USA"
-      ],
-      "url": "https://uop.avature.net/careers/JobDetail/26122",
       "date_posted": "2026-12-17",
       "deadline": "",
       "season": "Summer 2027",
@@ -5586,6 +5616,23 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:848e7c6f-70b0-4790-99d5-70a9fc9c5649",
+      "company": "Merced County",
+      "title": "Geographic Information Systems (GIS) Intern",
+      "location": "Merced, CA",
+      "locations": [
+        "Merced, CA"
+      ],
+      "url": "https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
@@ -6584,6 +6631,23 @@
       "deadline": "",
       "season": "",
       "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:7da91549-e2ab-4ead-8a23-73eefe5df88a",
+      "company": "InterMetro Industries",
+      "title": "Product Management Intern",
+      "location": "Wilkes-Barre, PA",
+      "locations": [
+        "Wilkes-Barre, PA"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "season": "",
+      "category": "Product",
       "degrees": [
         "Bachelor's"
       ]
@@ -8586,6 +8650,21 @@
         "Master's",
         "PhD"
       ]
+    },
+    {
+      "id": "simplify:3b55f1bf-21a7-4d41-95b7-3058e4116005",
+      "company": "City of Redlands",
+      "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+      "location": "Redlands, CA",
+      "locations": [
+        "Redlands, CA"
+      ],
+      "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+      "date_posted": "2026-12-09",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
     },
     {
       "id": "simplify:9f19ba96-69dd-4e35-9d54-8c77550b5b39",
@@ -28964,6 +29043,23 @@
       ]
     },
     {
+      "id": "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
+      "company": "Lynco Products",
+      "title": "Front End Developer Intern",
+      "location": "Milan, IL",
+      "locations": [
+        "Milan, IL"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460",
+      "date_posted": "2026-09-14",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:13c20210-b9de-4f8c-93a7-96ce7766afc3",
       "company": "NVIDIA",
       "title": "Research Intern",
@@ -31833,6 +31929,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:55264efe-184e-4f0a-b8d5-11bdc9275506",
+      "company": "Lynco Products",
+      "title": "Full Stack Software Development Intern",
+      "location": "Milan, IL",
+      "locations": [
+        "Milan, IL"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363",
+      "date_posted": "2026-08-25",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
