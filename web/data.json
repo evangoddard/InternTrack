@@ -1,11 +1,28 @@
 {
   "stats": {
-    "postings_tracked": 2036,
+    "postings_tracked": 2039,
     "sources": 1,
-    "companies": 817,
+    "companies": 820,
     "last_updated": "2026-12-27"
   },
   "postings": [
+    {
+      "id": "simplify:88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+      "company": "American Industrial Transport",
+      "title": "Software Development & Quality Assurance Intern",
+      "location": "St Charles, MO",
+      "locations": [
+        "St Charles, MO"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
     {
       "id": "simplify:cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
       "company": "Data Device Corporation",
@@ -8722,6 +8739,21 @@
       ]
     },
     {
+      "id": "simplify:f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+      "company": "Dare",
+      "title": "Trading Intern",
+      "location": "London, UK",
+      "locations": [
+        "London, UK"
+      ],
+      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+      "date_posted": "2026-12-09",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Quant",
+      "degrees": []
+    },
+    {
       "id": "simplify:1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
       "company": "Schneider Electric",
       "title": "Firmware/Software Engineer Intern",
@@ -14902,6 +14934,21 @@
       "date_posted": "2026-11-19",
       "deadline": "",
       "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
+    },
+    {
+      "id": "simplify:f15013ab-bc88-41a1-b7fc-084a31cdfa69",
+      "company": "Eridu AI",
+      "title": "ASIC Architecture Intern",
+      "location": "Saratoga, CA",
+      "locations": [
+        "Saratoga, CA"
+      ],
+      "url": "https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f",
+      "date_posted": "2026-11-19",
+      "deadline": "",
+      "season": "",
       "category": "Hardware",
       "degrees": []
     },
