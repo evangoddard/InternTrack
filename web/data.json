@@ -1,11 +1,29 @@
 {
   "stats": {
-    "postings_tracked": 2042,
+    "postings_tracked": 2037,
     "sources": 1,
-    "companies": 825,
+    "companies": 820,
     "last_updated": "2026-12-28"
   },
   "postings": [
+    {
+      "id": "simplify:2df91eea-7567-4b27-ac2a-61cdf8a9a8e0",
+      "company": "Spectral AI",
+      "title": "Hardware Engineering Intern",
+      "location": "Dallas, TX",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6",
+      "date_posted": "2026-12-28",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
       "company": "Milwaukee Bucks",
@@ -20,6 +38,24 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
+    },
+    {
+      "id": "simplify:acdd02f1-7697-4e75-a15a-d7b5f30a4f1a",
+      "company": "Blackstone",
+      "title": "Investment Data Science Summer Analyst Intern",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+      "date_posted": "2026-12-28",
+      "deadline": "",
+      "season": "Summer 2028",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
     },
     {
       "id": "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
@@ -420,23 +456,6 @@
       ]
     },
     {
-      "id": "simplify:a80253a1-b48f-444f-8738-ec15667b4902",
-      "company": "NorthPoint Development",
-      "title": "Software Engineer Intern",
-      "location": "Kansas City, MO",
-      "locations": [
-        "Kansas City, MO"
-      ],
-      "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:e39b65c6-89d7-4783-9f46-13c1a257cdf4",
       "company": "Chartway Credit Union",
       "title": "Data Engineering Intern",
@@ -499,23 +518,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:eb9cd931-69f3-4147-a039-4c1289ac8eb3",
-      "company": "Electronic Theatre Controls (ETC)",
-      "title": "Software Engineer Intern",
-      "location": "Middleton, WI",
-      "locations": [
-        "Middleton, WI"
-      ],
-      "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -4703,23 +4705,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:65a0d4c0-4089-4637-8174-d95fc4813de1",
-      "company": "Envita Solutions",
-      "title": "Data Analyst Intern - Operations",
-      "location": "United States",
-      "locations": [
-        "United States"
-      ],
-      "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
-      "date_posted": "2026-12-18",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:73ae11ee-ad0a-4b79-9c65-0026805a206c",
       "company": "Royal Bank of Canada",
       "title": "Wealth Management Summer Data Analyst Intern",
@@ -6929,23 +6914,6 @@
       ]
     },
     {
-      "id": "simplify:b8a54b88-9910-4166-a059-feed9edfad49",
-      "company": "CoServ",
-      "title": "Software Engineer Intern",
-      "location": "Corinth, TX",
-      "locations": [
-        "Corinth, TX"
-      ],
-      "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:35ee7f86-71b5-4624-a948-3063eaff9526",
       "company": "Microsoft",
       "title": "Research Intern - Data Accelerator Pathfinding",
@@ -7490,24 +7458,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:d72ef854-5d8a-4205-a93f-da37847c5782",
-      "company": "Genentech",
-      "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-      "location": "South SF",
-      "locations": [
-        "South SF"
-      ],
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -18474,24 +18424,6 @@
       ]
     },
     {
-      "id": "simplify:e13a771d-0bef-4eba-8e4c-922902e13085",
-      "company": "Waymo",
-      "title": "Software Engineer Intern",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-      "date_posted": "2026-11-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:1d7de898-e1e1-409c-8957-3e5e390d8340",
       "company": "Cummins",
       "title": "Product Manager Intern",
@@ -20156,23 +20088,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
-      "company": "Two Six Technologies",
-      "title": "Systems Software Engineer Intern",
-      "location": "Arlington County, Arlington, VA",
-      "locations": [
-        "Arlington County, Arlington, VA"
-      ],
-      "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-      "date_posted": "2026-10-29",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -31192,23 +31107,6 @@
       ]
     },
     {
-      "id": "simplify:cfcaab3a-1ece-4f3d-80ca-21da950ffc74",
-      "company": "PIMCO",
-      "title": "Quant Research Analyst Intern - Client Solutions & Analytics",
-      "location": "Newport Beach, CA",
-      "locations": [
-        "Newport Beach, CA"
-      ],
-      "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---Masters-Quant-Research-Analyst--Client-Solutions---Analytics--US_R106816",
-      "date_posted": "2026-09-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:efcafcd9-df8e-481e-9264-d67a0345bf68",
       "company": "PIMCO",
       "title": "Quantitative Portfolio Management Intern",
@@ -32457,6 +32355,24 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:e557afc8-009d-464e-a765-a92b4a72e18a",
+      "company": "Blackstone",
+      "title": "Data Science Summer Analyst",
+      "location": "NYC",
+      "locations": [
+        "NYC"
+      ],
+      "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862",
+      "date_posted": "2026-08-21",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
     },
     {
       "id": "simplify:f9783cfd-0933-41da-8102-1c15ae7d9c3c",
