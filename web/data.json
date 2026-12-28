@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2046,
+    "postings_tracked": 2042,
     "sources": 1,
-    "companies": 826,
+    "companies": 825,
     "last_updated": "2026-12-28"
   },
   "postings": [
@@ -12314,24 +12314,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:b244da04-58ed-497d-96ed-ffff5f6e430b",
-      "company": "Trimble",
-      "title": "Electrical Engineer Intern",
-      "location": "Dayton, OH",
-      "locations": [
-        "Dayton, OH"
-      ],
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162",
-      "date_posted": "2026-11-30",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:ab80ed99-0315-4cd0-8ae7-e9d2c2018794",
       "company": "Blacksmith",
       "title": "Software Engineer Intern",
@@ -12432,21 +12414,6 @@
       ]
     },
     {
-      "id": "simplify:10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
-      "company": "Bank of Montreal",
-      "title": "Data Scientist Intern Co-op",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
-      "date_posted": "2026-11-30",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
       "id": "simplify:a43e99d7-9814-4912-b494-b1a2f3766666",
       "company": "Lennar",
       "title": "Data Engineer Intern - Growth Specialist",
@@ -12495,23 +12462,6 @@
       "category": "Hardware",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:e473c3fe-63c0-4a4e-be41-a27e89b8f122",
-      "company": "Microsoft",
-      "title": "Research Intern - Distributed AI systems for agentic workflows",
-      "location": "Cambridge, UK",
-      "locations": [
-        "Cambridge, UK"
-      ],
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-      "date_posted": "2026-11-27",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
       ]
     },
     {
@@ -25948,24 +25898,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
-      "company": "ABB",
-      "title": "AI Engineering Intern - Business Systems",
-      "location": "Cary, NC",
-      "locations": [
-        "Cary, NC"
-      ],
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:0ad37279-28ce-48aa-b70d-05e648b432ea",
