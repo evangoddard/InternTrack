@@ -1,11 +1,129 @@
 {
   "stats": {
-    "postings_tracked": 2039,
+    "postings_tracked": 2046,
     "sources": 1,
-    "companies": 820,
-    "last_updated": "2026-12-27"
+    "companies": 826,
+    "last_updated": "2026-12-28"
   },
   "postings": [
+    {
+      "id": "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
+      "company": "Milwaukee Bucks",
+      "title": "Digital Platforms Developer Intern",
+      "location": "Milwaukee, WI",
+      "locations": [
+        "Milwaukee, WI"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
+      "date_posted": "2026-12-28",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
+      "company": "RouteOne",
+      "title": "Software Engineer Intern - Java",
+      "location": "Farmington Hills, MI",
+      "locations": [
+        "Farmington Hills, MI"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
+      "company": "RouteOne",
+      "title": "Software Engineer Intern",
+      "location": "Farmington Hills, MI",
+      "locations": [
+        "Farmington Hills, MI"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:26fbfec7-c9e7-41b6-b2ae-a82a58c7fc92",
+      "company": "TransTech Group",
+      "title": "Business Data Analyst Intern - AI & Fabric",
+      "location": "Chagrin Falls, OH",
+      "locations": [
+        "Chagrin Falls, OH"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:5f03d209-17b9-4faa-80c1-bfa0abab06c7",
+      "company": "Advantest",
+      "title": "Electrical Engineer Intern",
+      "location": "San Jose, CA",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:a608baba-5b05-435d-8b46-c39ff80b3ee0",
+      "company": "Simmonds Precision Products",
+      "title": "Software Engineer Co-op",
+      "location": "Vergennes, VT",
+      "locations": [
+        "Vergennes, VT"
+      ],
+      "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:58db9cdc-d8da-4f29-98fa-4a57764dc1fa",
+      "company": "Plymouth Rock Assurance",
+      "title": "Data Science Intern",
+      "location": "Boston, MA",
+      "locations": [
+        "Boston, MA"
+      ],
+      "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+      "date_posted": "2026-12-27",
+      "deadline": "",
+      "season": "Spring 2027 / Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
       "company": "American Industrial Transport",
