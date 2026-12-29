@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2051,
+    "postings_tracked": 2046,
     "sources": 1,
-    "companies": 836,
+    "companies": 833,
     "last_updated": "2026-12-29"
   },
   "postings": [
@@ -123,26 +123,6 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:958d922c-dbfb-4ad5-a6ec-26c67edcfcd4",
-      "company": "Bitdeer",
-      "title": "Research Engineer Model Efficiency Intern",
-      "location": "Austin, TX / Singapore",
-      "locations": [
-        "Austin, TX",
-        "Singapore"
-      ],
-      "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
-      "date_posted": "2026-12-29",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -5224,24 +5204,6 @@
       ]
     },
     {
-      "id": "simplify:446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
-      "company": "Santander",
-      "title": "Digital Product Management & Transformation Intern",
-      "location": "Miami, FL / NYC",
-      "locations": [
-        "Miami, FL",
-        "NYC"
-      ],
-      "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-      "date_posted": "2026-12-18",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:7d3680c2-fa54-464b-bb20-68b1ed6f880e",
       "company": "Toshiba America Electronic Components",
       "title": "Firmware Engineer Intern",
@@ -9762,24 +9724,6 @@
       "season": "Summer 2027",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:b0252b6d-778d-4cdb-97fd-2e8ea69a9596",
-      "company": "Scout AI",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Sunnyvale, CA",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true",
-      "date_posted": "2026-12-08",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:8ce759df-3cb0-40d4-b500-41dbd93e5a00",
@@ -28631,23 +28575,6 @@
       ]
     },
     {
-      "id": "simplify:4c81f85e-2b26-4deb-8711-3bf27be310ef",
-      "company": "Illinois Tool Works",
-      "title": "Product Management Intern",
-      "location": "Troy, OH",
-      "locations": [
-        "Troy, OH"
-      ],
-      "url": "https://careers.itw.com/global/en/job/JR10105",
-      "date_posted": "2026-09-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:0c7e299c-ffc6-40e5-8fd6-e8e2e744740a",
       "company": "Lunar Outpost",
       "title": "Embedded Software Engineer Intern - Summer 2027",
@@ -30990,21 +30917,6 @@
         "Bachelor's",
         "Master's"
       ]
-    },
-    {
-      "id": "simplify:a9482871-d257-4ca0-8f13-7420ba68250d",
-      "company": "Sun Life",
-      "title": "Associate Software Engineer",
-      "location": "Waterloo, ON, Canada",
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-      "date_posted": "2026-09-03",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:d685084b-bb19-44ee-94e2-9dc27f4ae170",
