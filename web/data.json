@@ -7,6 +7,57 @@
   },
   "postings": [
     {
+      "id": "simplify:efdea02d-84a8-4ce8-b797-d95402a2a647",
+      "company": "DC Water",
+      "title": "Summer Intern Project Management Information Systems Analyst",
+      "location": "Washington, DC",
+      "locations": [
+        "Washington, DC"
+      ],
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:6ac2e364-495e-444e-af86-7251d6903028",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern - Water Infrastructure",
+      "location": "Washington, DC",
+      "locations": [
+        "Washington, DC"
+      ],
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:e76090c7-3be4-4d0d-99ec-6ce33ae26e5b",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern",
+      "location": "Washington, DC",
+      "locations": [
+        "Washington, DC"
+      ],
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
       "id": "simplify:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
       "company": "Loop",
       "title": "AI Software Engineer Intern",
@@ -9277,21 +9328,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
-      "company": "Dare",
-      "title": "Trading Intern",
-      "location": "London, UK",
-      "locations": [
-        "London, UK"
-      ],
-      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": []
     },
     {
       "id": "simplify:1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
@@ -28084,23 +28120,6 @@
       ]
     },
     {
-      "id": "simplify:5292f2d8-70e9-44a6-a50e-aea6724dfacd",
-      "company": "Symbotic",
-      "title": "Software Engineer",
-      "location": "Wilmington, MA",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-      "date_posted": "2026-09-21",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:d2c8d6aa-577e-4c0d-8edc-a385f1d6ad60",
       "company": "Symbotic",
       "title": "Hardware Engineer",
@@ -28130,23 +28149,6 @@
       "deadline": "",
       "season": "",
       "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:2f8a387d-dfa7-4b6f-8951-1e037c559cae",
-      "company": "Symbotic",
-      "title": "Data Engineer",
-      "location": "Wilmington, MA",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-      "date_posted": "2026-09-21",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's"
       ]
