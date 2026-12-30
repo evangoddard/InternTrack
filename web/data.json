@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2054,
+    "postings_tracked": 2051,
     "sources": 1,
-    "companies": 840,
+    "companies": 839,
     "last_updated": "2026-12-30"
   },
   "postings": [
@@ -20902,23 +20902,6 @@
       ]
     },
     {
-      "id": "simplify:5d11caab-2ae8-4dbf-9d64-b3e5984a4d30",
-      "company": "Allegion",
-      "title": "Software Systems Engineering Intern",
-      "location": "Golden, CO",
-      "locations": [
-        "Golden, CO"
-      ],
-      "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1",
-      "date_posted": "2026-10-28",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:f5f92fa6-34b5-4a3d-9bb0-65f4e2a13555",
       "company": "Subtotal",
       "title": "Software Engineer Intern",
@@ -34320,24 +34303,6 @@
       ]
     },
     {
-      "id": "simplify:fe93fbfa-cba0-4f3c-8f20-9cbc4828ef01",
-      "company": "ByteDance",
-      "title": "Student Researcher Intern - AI Foundation Models Infrastructure - Seed Infra",
-      "location": "Seattle, WA",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "url": "https://jobs.bytedance.com/en/position/7670330161462364421/detail",
-      "date_posted": "2026-08-05",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:d51738a7-c696-4490-8b3f-37c15f392347",
       "company": "Qualcomm",
       "title": "AI Integration & Interoperability Intern",
@@ -35195,23 +35160,6 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:0311ac29-d2ee-4cf9-ae1e-28a3abdb428c",
-      "company": "TikTok",
-      "title": "Research Scientist Intern - Neural Graphics and World Models",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://lifeattiktok.com/search/7667935738840090933",
-      "date_posted": "2026-08-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "PhD"
       ]
     },
     {
