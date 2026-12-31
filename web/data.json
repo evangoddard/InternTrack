@@ -1,11 +1,29 @@
 {
   "stats": {
-    "postings_tracked": 2045,
+    "postings_tracked": 2040,
     "sources": 1,
-    "companies": 843,
+    "companies": 842,
     "last_updated": "2026-12-31"
   },
   "postings": [
+    {
+      "id": "simplify:28c06748-ed00-4c9c-a65b-a5818daff49f",
+      "company": "CNH Industrial",
+      "title": "Firmware Software Intern",
+      "location": "Oak Brook, IL",
+      "locations": [
+        "Oak Brook, IL"
+      ],
+      "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:c0a73649-705f-4e9a-bfcd-a255c47784d0",
       "company": "Microsoft",
@@ -1593,24 +1611,6 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
-    },
-    {
-      "id": "simplify:b38fbf11-ee49-4c82-9378-8580cb7b7989",
-      "company": "Design Ready Controls",
-      "title": "Software Developer Intern",
-      "location": "Brooklyn Park, MN",
-      "locations": [
-        "Brooklyn Park, MN"
-      ],
-      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:ab1f9489-40f0-4d7b-8253-10b3a94abde8",
@@ -5123,6 +5123,23 @@
       ]
     },
     {
+      "id": "simplify:ae164eef-6d7f-45ac-add2-2ec2dd6d8d05",
+      "company": "SetPoint Medical",
+      "title": "Electrical Engineering Intern/Co-op",
+      "location": "Valencia, Santa Clarita, CA",
+      "locations": [
+        "Valencia, Santa Clarita, CA"
+      ],
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279",
+      "date_posted": "2026-12-19",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:160aed5f-e0b7-4db2-a430-f960ce73d55c",
       "company": "Tesla",
       "title": "Software Engineer Intern - Robotaxi Experience",
@@ -6251,6 +6268,23 @@
       ]
     },
     {
+      "id": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
+      "company": "University of Phoenix",
+      "title": "Data Engineer Intern",
+      "location": "Remote in USA",
+      "locations": [
+        "Remote in USA"
+      ],
+      "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:b6d632d9-d720-428f-b6e4-599f9905ce5f",
       "company": "Handshake",
       "title": "Software Engineer Intern",
@@ -6876,24 +6910,6 @@
       "season": "Summer 2027",
       "category": "Quant",
       "degrees": []
-    },
-    {
-      "id": "simplify:ef8f841a-4240-4ebd-8a29-b19e60115b87",
-      "company": "ASML",
-      "title": "Engineering Intern - Data Science & Computer Vision",
-      "location": "San Diego, CA",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
-      "date_posted": "2026-12-16",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:a1b59a0c-a92c-4250-ac78-df897f85ed4a",
@@ -8163,23 +8179,6 @@
       ]
     },
     {
-      "id": "simplify:7176271b-fd47-4350-8b25-2cf17d5dede4",
-      "company": "Parsons",
-      "title": "Computer Engineer Intern",
-      "location": "Huntsville, AL",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637",
-      "date_posted": "2026-12-14",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:8ea8449e-7d42-45a1-9dfb-0e7edf63463a",
       "company": "KLA",
       "title": "Software Engineer Intern - Tooling Analytics & Automation",
@@ -8806,25 +8805,6 @@
       "category": "Software",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:cb1e10dd-7cb0-48fe-aaa6-1653de3b34a3",
-      "company": "ASML",
-      "title": "EUV Software Engineer Intern",
-      "location": "San Diego, CA",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
-      "date_posted": "2026-12-11",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -14096,24 +14076,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Product",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:ec1965e3-23dc-426a-9f35-ab4422b2d42e",
-      "company": "The Toro Company",
-      "title": "Data Science Intern",
-      "location": "Bloomington, MN",
-      "locations": [
-        "Bloomington, MN"
-      ],
-      "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932",
-      "date_posted": "2026-11-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -19729,41 +19691,6 @@
       ]
     },
     {
-      "id": "simplify:db9560be-7703-4449-b71e-f01139b9b317",
-      "company": "HP Inc.",
-      "title": "Software Engineer Intern - AIML Platform - HP IQ",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800",
-      "date_posted": "2026-11-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:8389b458-1a55-45d4-a63d-b9cfecb8824d",
-      "company": "HP Inc.",
-      "title": "Software Engineer Intern - Product & Developer Productivity",
-      "location": "SF",
-      "locations": [
-        "SF"
-      ],
-      "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803",
-      "date_posted": "2026-11-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:62010bd5-cbb0-48cf-b5f1-9c19e45d69f5",
       "company": "Marvell",
       "title": "Hardware Signal Integrity Intern",
@@ -21490,23 +21417,6 @@
       "season": "",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:c9e31c4f-86b8-46c5-9152-5c9ae49ea875",
-      "company": "Highmark Health",
-      "title": "Enterprise Data Warehouse Systems Engineering Intern",
-      "location": "Pittsburgh, PA",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826",
-      "date_posted": "2026-10-26",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:5055f3a1-8816-4390-a4a1-437461953487",
