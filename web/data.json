@@ -1,11 +1,48 @@
 {
   "stats": {
-    "postings_tracked": 2062,
+    "postings_tracked": 2045,
     "sources": 1,
-    "companies": 846,
+    "companies": 843,
     "last_updated": "2026-12-31"
   },
   "postings": [
+    {
+      "id": "simplify:c0a73649-705f-4e9a-bfcd-a255c47784d0",
+      "company": "Microsoft",
+      "title": "Research Intern - Large Language Model Foundations",
+      "location": "Redmond, WA",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:04a04c63-f22f-4c1e-8a72-f5086a5cb891",
+      "company": "Nuro",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Mountain View, CA",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
     {
       "id": "simplify:f05b6f39-d78a-479e-9c63-350a613c223b",
       "company": "The Church of Jesus Christ of Latter-day Saints",
@@ -2616,23 +2653,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
-      "company": "Lockheed Martin",
-      "title": "Systems Engineer Intern - Integration & Test, RMS Core",
-      "location": "Moorestown, NJ",
-      "locations": [
-        "Moorestown, NJ"
-      ],
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
-      "date_posted": "2026-12-25",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:8f9eaa80-affa-444b-82f3-94a6b03565ba",
       "company": "Lockheed Martin",
       "title": "Research Engineer Intern - Technical, Advanced Technology Labs",
@@ -3238,23 +3258,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
-      "company": "IBM",
-      "title": "Data Engineer Intern - Data Services",
-      "location": "Baton Rouge, LA",
-      "locations": [
-        "Baton Rouge, LA"
-      ],
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
-      "date_posted": "2026-12-25",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -4348,23 +4351,6 @@
       ]
     },
     {
-      "id": "simplify:ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
-      "company": "Eaton",
-      "title": "Electronics Hardware Engineer Intern - Research & Development Engineering",
-      "location": "Moon Twp, PA",
-      "locations": [
-        "Moon Twp, PA"
-      ],
-      "url": "https://eaton.eightfold.ai/careers/job/687240985494",
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:3b93db6e-bfcc-48bb-8832-2f48df06490b",
       "company": "Intuitive Surgical",
       "title": "Computer Vision Software Engineer Intern",
@@ -4984,26 +4970,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:5cf23bbd-e524-47d1-bd16-396ff59b743d",
-      "company": "State Street",
-      "title": "Software Engineer/AI Engineering Technology Intern",
-      "location": "Boston, MA / Quincy, MA",
-      "locations": [
-        "Boston, MA",
-        "Quincy, MA"
-      ],
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:ec8f1998-d05d-44ab-b189-9a32593a651a",
       "company": "Santander",
       "title": "Digital Product Management Intern",
@@ -5050,57 +5016,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:6907633e-7a6f-476d-a809-c8afaecb7c57",
-      "company": "Baxter International",
-      "title": "Embedded Software Intern - R&D",
-      "location": "Raleigh, NC",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1",
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:6559e0f3-600e-4585-90e5-6f9850464012",
-      "company": "Baxter International",
-      "title": "Research and Development Intern - Embedded Software",
-      "location": "Round Lake, IL",
-      "locations": [
-        "Round Lake, IL"
-      ],
-      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1",
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:1446bd51-b2e4-4180-8f37-3b4b4802b3b0",
-      "company": "Baxter International",
-      "title": "R&D Intern - Electrical Engineering",
-      "location": "Round Lake, IL",
-      "locations": [
-        "Round Lake, IL"
-      ],
-      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1",
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
@@ -5186,6 +5101,23 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:66ff1643-ca2d-40fa-b776-a8e795b3eaee",
+      "company": "SetPoint Medical",
+      "title": "Systems Engineering Intern",
+      "location": "Valencia, Santa Clarita, CA",
+      "locations": [
+        "Valencia, Santa Clarita, CA"
+      ],
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+      "date_posted": "2026-12-19",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
       "degrees": [
         "Bachelor's"
       ]
@@ -5579,21 +5511,6 @@
       "deadline": "",
       "season": "",
       "category": "Software",
-      "degrees": []
-    },
-    {
-      "id": "simplify:73ae11ee-ad0a-4b79-9c65-0026805a206c",
-      "company": "Royal Bank of Canada",
-      "title": "Wealth Management Summer Data Analyst Intern",
-      "location": "Richmond Hill, ON, Canada",
-      "locations": [
-        "Richmond Hill, ON, Canada"
-      ],
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
-      "date_posted": "2026-12-18",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
       "degrees": []
     },
     {
@@ -12512,24 +12429,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:1d17aeb3-b139-4c68-9f5b-78b5ba335c82",
-      "company": "ASML",
-      "title": "Firmware Engineer Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
-      "date_posted": "2026-12-01",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:bbbe97d9-51f2-448e-9a51-5bfbedf138d2",
       "company": "Lennox International",
       "title": "Product Management Intern",
@@ -12665,21 +12564,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:46632f33-2608-46f0-842c-d3642f35ebac",
-      "company": "Helm Operations",
-      "title": "Software Developer Co-op",
-      "location": "British Columbia, Canada",
-      "locations": [
-        "British Columbia, Canada"
-      ],
-      "url": "https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1",
-      "date_posted": "2026-12-01",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:1cf474d8-d2d8-4839-81b9-f5ee419d48e4",
@@ -13561,24 +13445,6 @@
       ]
     },
     {
-      "id": "simplify:bfe76672-c2b2-4e3b-b67e-2f0fa5d94aa8",
-      "company": "State Street",
-      "title": "Software Engineer Intern",
-      "location": "Boston, MA",
-      "locations": [
-        "Boston, MA"
-      ],
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
-      "date_posted": "2026-11-25",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:347de250-7760-4abd-a7c2-f89f2b261f3c",
       "company": "Meta",
       "title": "Research Scientist Intern - Machine Learning for Robust 3D Perception",
@@ -13886,6 +13752,24 @@
       "degrees": [
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:19512e26-1925-4054-b9e1-198b405f70f8",
+      "company": "National Laboratory of the Rockies",
+      "title": "Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems",
+      "location": "Golden, CO",
+      "locations": [
+        "Golden, CO"
+      ],
+      "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
+      "date_posted": "2026-11-24",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
@@ -16312,59 +16196,6 @@
       ]
     },
     {
-      "id": "simplify:d0993388-3885-4832-906b-e548b1224d09",
-      "company": "State Street",
-      "title": "Software Engineer Intern - Integration Services",
-      "location": "Quincy, MA",
-      "locations": [
-        "Quincy, MA"
-      ],
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:a91bd85b-9b89-48e4-862e-f62215b42537",
-      "company": "State Street",
-      "title": "Software Engineer Intern - Jan - June 2027",
-      "location": "Quincy, MA",
-      "locations": [
-        "Quincy, MA"
-      ],
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:4697bb13-acc9-434d-91d4-4787cc82510c",
-      "company": "State Street",
-      "title": "Full Stack Development Intern",
-      "location": "Quincy, MA",
-      "locations": [
-        "Quincy, MA"
-      ],
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:0d7f3334-a2be-4353-86dc-4628c5717a0c",
       "company": "Marvell",
       "title": "AI Infrastructure Engineer Intern",
@@ -16412,23 +16243,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:1b959d61-7151-4278-abe6-8493db351b1c",
-      "company": "AVEVA",
-      "title": "Software Developer Intern",
-      "location": "Cambridge, UK",
-      "locations": [
-        "Cambridge, UK"
-      ],
-      "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084",
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -17948,23 +17762,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ]
-    },
-    {
-      "id": "simplify:f6847fb1-43ae-49c0-8db8-2b2c75bc3b6d",
-      "company": "Lennar",
-      "title": "Data Engineer Intern",
-      "location": "Miami, FL",
-      "locations": [
-        "Miami, FL"
-      ],
-      "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
-      "date_posted": "2026-11-11",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -21548,24 +21345,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:d6943265-b3db-43a3-84ab-48acea19c07d",
-      "company": "JP Morgan Chase",
-      "title": "Quant AI Associate Intern",
-      "location": "Palo Alto, CA",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936",
-      "date_posted": "2026-10-26",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:06117524-06d7-43ef-9ecc-89fd1e7e9baf",
       "company": "Toyota Research Institute",
       "title": "Robotics Intern - World Foundation Models",
@@ -22649,23 +22428,6 @@
       ]
     },
     {
-      "id": "simplify:986abdef-dc72-4aa6-a4da-fbbcadaadc49",
-      "company": "CVS Health",
-      "title": "Innovation & Technology Software Engineering: Data & Intelligence Intern",
-      "location": "NYC",
-      "locations": [
-        "NYC"
-      ],
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
-      "date_posted": "2026-10-22",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's"
-      ]
-    },
-    {
       "id": "simplify:e9ffddfd-c901-481b-9318-85bd783fd600",
       "company": "CVS Health",
       "title": "Innovation & Technology Internship - Data Science",
@@ -23011,26 +22773,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:f9299641-0cec-447d-8ed6-26445441d4ec",
-      "company": "JP Morgan Chase",
-      "title": "Machine Learning Summer Associate Intern - NLP",
-      "location": "Palo Alto, CA +2 more",
-      "locations": [
-        "Palo Alto, CA",
-        "Seattle, WA",
-        "NYC"
-      ],
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790",
-      "date_posted": "2026-10-20",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
     },
     {
       "id": "simplify:90b26c34-8b2a-4e81-aff8-b07e14249a73",
@@ -26210,28 +25952,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:390b577f-8b47-4020-9b35-f850536b8fa2",
-      "company": "JP Morgan Chase",
-      "title": "Consumer & Community Banking Internship - Risk Modeling Associate Program",
-      "location": "Palo Alto, CA +4 more",
-      "locations": [
-        "Palo Alto, CA",
-        "Plano, TX",
-        "Jersey City, NJ",
-        "Columbus, OH",
-        "Wilmington, DE"
-      ],
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061",
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -33363,24 +33083,6 @@
         "PhD",
         "JD",
         "MD"
-      ]
-    },
-    {
-      "id": "simplify:1560332f-3e4c-4d15-819d-df9bf4889deb",
-      "company": "Goldman Sachs",
-      "title": "Summer Analyst Intern - FICC and Equities - Sales and Trading",
-      "location": "West Palm Beach, FL",
-      "locations": [
-        "West Palm Beach, FL"
-      ],
-      "url": "https://higher.gs.com/roles/181628?type=students",
-      "date_posted": "2026-08-15",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ]
     },
     {
