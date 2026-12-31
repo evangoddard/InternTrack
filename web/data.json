@@ -1,11 +1,255 @@
 {
   "stats": {
-    "postings_tracked": 2047,
+    "postings_tracked": 2062,
     "sources": 1,
-    "companies": 839,
-    "last_updated": "2026-12-30"
+    "companies": 846,
+    "last_updated": "2026-12-31"
   },
   "postings": [
+    {
+      "id": "simplify:f05b6f39-d78a-479e-9c63-350a613c223b",
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "Data Scientist Intern",
+      "location": "Salt Lake City, UT",
+      "locations": [
+        "Salt Lake City, UT"
+      ],
+      "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:e234de69-adbb-43d8-9fe5-28eba50f4684",
+      "company": "Woven",
+      "title": "Software Engineer Intern - Full Stack",
+      "location": "Ann Arbor, MI",
+      "locations": [
+        "Ann Arbor, MI"
+      ],
+      "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:d1c1a8bd-d88d-4abb-8b6f-7efd0d5e71b7",
+      "company": "Tesla",
+      "title": "Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain",
+      "location": "Palo Alto, CA / Fremont, CA",
+      "locations": [
+        "Palo Alto, CA",
+        "Fremont, CA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/292731",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:c3c34476-d4ce-4a09-9110-91df12e92dd6",
+      "company": "TE Connectivity",
+      "title": "Product Manager Intern",
+      "location": "Middletown, PA",
+      "locations": [
+        "Middletown, PA"
+      ],
+      "url": "https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:e1de0ab5-e9db-486e-aadb-78139c0944a7",
+      "company": "Idaho National Laboratory",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Idaho Falls, ID",
+      "locations": [
+        "Idaho Falls, ID"
+      ],
+      "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:1a20849d-4268-4a26-a6be-7d3093289f38",
+      "company": "Brooks Running",
+      "title": "Run Research Data Science Intern",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:f79a96ee-19f6-4376-b231-9f5b5115d446",
+      "company": "CAPITAL Services",
+      "title": "Data Scientist Intern",
+      "location": "Sioux Falls, SD",
+      "locations": [
+        "Sioux Falls, SD"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:98a4b8f3-6b27-48fe-b9a3-6b44ed2aac73",
+      "company": "Kinetic Vision",
+      "title": "Hardware Embedded Co-op",
+      "location": "Cincinnati, OH",
+      "locations": [
+        "Cincinnati, OH"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
+    },
+    {
+      "id": "simplify:581a3036-142b-434c-8421-16e9bfc5f95c",
+      "company": "Kinetic Vision",
+      "title": "Machine Learning and Data Engineering Co-op",
+      "location": "Cincinnati, OH",
+      "locations": [
+        "Cincinnati, OH"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:fb058243-2798-4af2-a917-dfa88aa7a821",
+      "company": "Kinetic Vision",
+      "title": "Firmware Embedded Co-op",
+      "location": "Cincinnati, OH",
+      "locations": [
+        "Cincinnati, OH"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Hardware",
+      "degrees": []
+    },
+    {
+      "id": "simplify:65717b45-7c8b-4976-be24-ae70ec462779",
+      "company": "MITRE",
+      "title": "Data Science Intern",
+      "location": "McLean, VA",
+      "locations": [
+        "McLean, VA"
+      ],
+      "url": "https://careers.mitre.org/us/en/job/R118209",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:8d44eb00-8cdc-47c1-8172-71206ff52b10",
+      "company": "MITRE",
+      "title": "Autonomous Systems Intern",
+      "location": "McLean, VA",
+      "locations": [
+        "McLean, VA"
+      ],
+      "url": "https://careers.mitre.org/us/en/job/R117720",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:96743149-9e4d-4da4-b1c5-430482a89279",
+      "company": "MITRE",
+      "title": "Data Science and Engineering Intern",
+      "location": "McLean, VA",
+      "locations": [
+        "McLean, VA"
+      ],
+      "url": "https://careers.mitre.org/us/en/job/R117661",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:1236f25c-0ee5-4b73-a6fc-70907fc33333",
+      "company": "Genmab",
+      "title": "Data Engineer and Analyst Intern - Databricks",
+      "location": "Princeton, NJ",
+      "locations": [
+        "Princeton, NJ"
+      ],
+      "url": "https://careers.genmab.com/global/en/job/R18979",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:b8f005da-555e-4f44-ad40-f507db5e90c5",
+      "company": "Colorfuel",
+      "title": "Software Developer Intern",
+      "location": "Minneapolis, MN",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "url": "https://colorfuel.bamboohr.com/careers/59/",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:8d561455-9827-4344-aba0-2e2eb80b3dbd",
       "company": "SIG SAUER",
@@ -127,6 +371,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:da5b8e51-155a-4040-860e-3af132e5f01f",
+      "company": "Tucson Electric Power",
+      "title": "Enterprise Data & Analytics Intern - Information Systems",
+      "location": "Tucson, AZ",
+      "locations": [
+        "Tucson, AZ"
+      ],
+      "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598",
+      "date_posted": "2026-12-30",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -5550,6 +5811,21 @@
       ]
     },
     {
+      "id": "simplify:a8f6c263-28c5-4e3c-ab52-f4e2479afe78",
+      "company": "Activision-Blizzard",
+      "title": "Software Engineering Co-op - Software Development",
+      "location": "Vancouver, BC, Canada",
+      "locations": [
+        "Vancouver, BC, Canada"
+      ],
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
+      "date_posted": "2026-12-18",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
       "id": "simplify:7d3680c2-fa54-464b-bb20-68b1ed6f880e",
       "company": "Toshiba America Electronic Components",
       "title": "Firmware Engineer Intern",
@@ -8083,6 +8359,21 @@
         "Toronto, ON, Canada"
       ],
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
+      "date_posted": "2026-12-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": []
+    },
+    {
+      "id": "simplify:874084a4-9fd3-4abd-9d20-c50d1cd3a5a0",
+      "company": "Royal Bank of Canada",
+      "title": "Reference Data Analyst Intern - CDO",
+      "location": "Bedford, NS, Canada",
+      "locations": [
+        "Bedford, NS, Canada"
+      ],
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994-1",
       "date_posted": "2026-12-14",
       "deadline": "",
       "season": "Summer 2027",
@@ -10930,23 +11221,6 @@
       ]
     },
     {
-      "id": "simplify:6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
-      "company": "Cantor Fitzgerald",
-      "title": "FPGA Technology Intern",
-      "location": "NYC",
-      "locations": [
-        "NYC"
-      ],
-      "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:72a4a02d-2420-406e-a13b-ca4f937fa528",
       "company": "Microsoft",
       "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -13244,24 +13518,6 @@
       "deadline": "",
       "season": "Summer 2027",
       "category": "Hardware",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:07fa3ffd-e710-430b-b375-70c3bfd7b64a",
-      "company": "Apex",
-      "title": "Software Engineering Operating Systems Intern",
-      "location": "LA",
-      "locations": [
-        "LA"
-      ],
-      "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true",
-      "date_posted": "2026-11-25",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
       "degrees": [
         "Bachelor's",
         "Master's"
@@ -19711,21 +19967,6 @@
       ]
     },
     {
-      "id": "simplify:85296cc2-e177-4e6b-a942-962f6643c9b5",
-      "company": "CareSource",
-      "title": "Data Science Intern",
-      "location": "Remote in USA",
-      "locations": [
-        "Remote in USA"
-      ],
-      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306",
-      "date_posted": "2026-11-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
       "id": "simplify:62010bd5-cbb0-48cf-b5f1-9c19e45d69f5",
       "company": "Marvell",
       "title": "Hardware Signal Integrity Intern",
@@ -22047,21 +22288,6 @@
       ]
     },
     {
-      "id": "simplify:598f7d86-9ae9-4217-9a5c-b8cdda8d7431",
-      "company": "TELUS Digital",
-      "title": "Software Engineering Intern Co-op",
-      "location": "Vancouver, BC, Canada",
-      "locations": [
-        "Vancouver, BC, Canada"
-      ],
-      "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
-      "date_posted": "2026-10-23",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
-    },
-    {
       "id": "simplify:2bb1d6b4-5603-48ba-8da8-17884b8142f7",
       "company": "Trace Labs",
       "title": "Robotics Engineer Intern - Hardware & Software",
@@ -22558,6 +22784,26 @@
         "Bachelor's",
         "Master's",
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:f8f882fd-ee8e-4b25-ae90-0f2a5746e3ed",
+      "company": "Uber",
+      "title": "Software Engineer Intern",
+      "location": "Seattle, WA +2 more",
+      "locations": [
+        "Seattle, WA",
+        "SF",
+        "Sunnyvale, CA"
+      ],
+      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922",
+      "date_posted": "2026-10-21",
+      "deadline": "",
+      "season": "",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
       ]
     },
     {
