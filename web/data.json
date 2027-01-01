@@ -1,11 +1,95 @@
 {
   "stats": {
-    "postings_tracked": 2040,
+    "postings_tracked": 2041,
     "sources": 1,
     "companies": 840,
     "last_updated": "2027-01-01"
   },
   "postings": [
+    {
+      "id": "simplify:7f62580f-d629-49f7-a7c2-6a85edc7291e",
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "Product Management Technical Intern",
+      "location": "Riverton, UT",
+      "locations": [
+        "Riverton, UT"
+      ],
+      "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "season": "Summer 2027 / Fall 2027",
+      "category": "Product",
+      "degrees": []
+    },
+    {
+      "id": "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "Software Engineer Technical Intern",
+      "location": "Riverton, UT / Lehi, UT",
+      "locations": [
+        "Riverton, UT",
+        "Lehi, UT"
+      ],
+      "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "season": "Summer 2027 / Fall 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:be584220-517a-40f3-92df-16a573830948",
+      "company": "ASTM International",
+      "title": "Additive Manufacturing Data Analyst Intern",
+      "location": "West Conshohocken, PA / United States",
+      "locations": [
+        "West Conshohocken, PA",
+        "United States"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:097f23ea-89ef-4910-a4a4-bfaaa9066b42",
+      "company": "ASTM International",
+      "title": "Product Management Intern",
+      "location": "Remote in USA",
+      "locations": [
+        "Remote in USA"
+      ],
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Product",
+      "degrees": []
+    },
+    {
+      "id": "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
+      "company": "Adidas",
+      "title": "AI & Automation Engineering Intern - Software Engineering",
+      "location": "Portland, OR",
+      "locations": [
+        "Portland, OR"
+      ],
+      "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:c117fef7-3e9f-444c-9d03-3a5fe5d87163",
       "company": "IBM",
@@ -1110,24 +1194,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:47bd67f8-9b9b-4dba-824e-4db253b33b87",
-      "company": "Gallo",
-      "title": "Geospatial Data Science Intern",
-      "location": "Modesto, CA",
-      "locations": [
-        "Modesto, CA"
-      ],
-      "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
-      "date_posted": "2026-12-28",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:e7dc5882-85aa-417e-ba50-a01d9a728ab7",
@@ -2643,23 +2709,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:ebf025b4-6031-4aa7-a036-944573ae9d12",
-      "company": "Lockheed Martin",
-      "title": "Software Engineer Intern - Space",
-      "location": "Huntsville, AL",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
-      "date_posted": "2026-12-25",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -7208,6 +7257,23 @@
       "degrees": []
     },
     {
+      "id": "simplify:6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
+      "company": "Vantage MedTech",
+      "title": "Medical Device Electrical Engineer Intern",
+      "location": "Olathe, KS",
+      "locations": [
+        "Olathe, KS"
+      ],
+      "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "season": "Summer 2026",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
       "id": "simplify:b69d4efb-d4e7-4d62-89ed-fb226e9b1284",
       "company": "Meta",
       "title": "Research Scientist Intern - Physical Foundational Model",
@@ -9787,24 +9853,6 @@
       ]
     },
     {
-      "id": "simplify:509a5b70-21c3-4e5a-b201-8d49361382bb",
-      "company": "ASML",
-      "title": "Algorithm/Deep Learning Intern",
-      "location": "San Jose, CA",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:2b316c6c-284c-4ad3-b34f-858a9bffd772",
       "company": "Crane Co.",
       "title": "Systems Engineering Intern",
@@ -11505,23 +11553,6 @@
       ]
     },
     {
-      "id": "simplify:70b0d747-d73e-4cb4-a3b2-14d2b1ba0cce",
-      "company": "Panduit",
-      "title": "Product Management Intern",
-      "location": "Tinley Park, IL",
-      "locations": [
-        "Tinley Park, IL"
-      ],
-      "url": "https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:d26a3715-99f6-4a2f-be28-527fd5d41a8c",
       "company": "Twin Labs",
       "title": "Research Engineer Intern - Core Platform",
@@ -12355,21 +12386,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:5e4b67d5-87fe-484c-8db3-279875da5bce",
-      "company": "Robinhood",
-      "title": "Software Engineer Intern - iOS",
-      "location": "Menlo Park, CA",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
-      "date_posted": "2026-12-01",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
