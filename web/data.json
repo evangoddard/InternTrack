@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2045,
+    "postings_tracked": 2040,
     "sources": 1,
-    "companies": 844,
+    "companies": 840,
     "last_updated": "2027-01-01"
   },
   "postings": [
@@ -168,23 +168,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:f12edd28-7430-4c0d-9db0-ed7461757328",
-      "company": "Loblaw Companies",
-      "title": "Master Data Analyst Co-op",
-      "location": "Toronto, ON, Canada",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
-      "date_posted": "2026-12-31",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -1692,38 +1675,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:7df27851-3b1a-4557-b71e-21abbef02c9d",
-      "company": "Trench Group",
-      "title": "AI & Robotics Intern",
-      "location": "Scarborough, ON, Canada",
-      "locations": [
-        "Scarborough, ON, Canada"
-      ],
-      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:53b0de24-04d3-4f12-b174-3672c4168b83",
-      "company": "Trench Group",
-      "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
-      "location": "Scarborough, ON, Canada",
-      "locations": [
-        "Scarborough, ON, Canada"
-      ],
-      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
       "id": "simplify:ab1f9489-40f0-4d7b-8253-10b3a94abde8",
       "company": "Mitsubishi Electric Research Laboratories",
       "title": "Generative Modeling, Inference, and Uncertainty Quantification Intern",
@@ -2402,25 +2353,6 @@
       "date_posted": "2026-12-26",
       "deadline": "",
       "season": "Summer 2027 / Fall 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
-      "id": "simplify:a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Human Health and Performance Systems Co-op",
-      "location": "Lexington, MA",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027",
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
@@ -4476,6 +4408,23 @@
       "deadline": "",
       "season": "",
       "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
+    },
+    {
+      "id": "simplify:43c4cc87-35f9-450e-8475-809343c44a05",
+      "company": "Tesla",
+      "title": "Software Engineer Intern - Integration Tools",
+      "location": "Palo Alto, CA",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.tesla.com/careers/search/job/293543",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
       "degrees": [
         "Bachelor's"
       ]
@@ -7259,23 +7208,6 @@
       "degrees": []
     },
     {
-      "id": "simplify:6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
-      "company": "Vantage MedTech",
-      "title": "Medical Device Electrical Engineer Intern",
-      "location": "Olathe, KS",
-      "locations": [
-        "Olathe, KS"
-      ],
-      "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "Summer 2026",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:b69d4efb-d4e7-4d62-89ed-fb226e9b1284",
       "company": "Meta",
       "title": "Research Scientist Intern - Physical Foundational Model",
@@ -7692,23 +7624,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:231710b2-1c9d-40a6-ba0c-ae1bc25bf4a5",
-      "company": "Antunes",
-      "title": "Firmware Engineer Intern",
-      "location": "Carol Stream, IL",
-      "locations": [
-        "Carol Stream, IL"
-      ],
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/189bbbda99614edf0e784c09ec260f66/jobs/559877",
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
@@ -18054,24 +17969,6 @@
       ]
     },
     {
-      "id": "simplify:55e6b934-6590-46a7-97c8-0304e24dd3bb",
-      "company": "REGENT",
-      "title": "Mission Software Engineering Intern",
-      "location": "North Kingstown, RI",
-      "locations": [
-        "North Kingstown, RI"
-      ],
-      "url": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true",
-      "date_posted": "2026-11-10",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": [
-        "Master's",
-        "PhD"
-      ]
-    },
-    {
       "id": "simplify:e6fb5000-2e1c-4620-a9c8-da52d2e6ca4d",
       "company": "General Dynamics Mission Systems",
       "title": "Systems and Software Development Intern",
@@ -23940,6 +23837,21 @@
         "Johns Creek, GA"
       ],
       "url": "https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91780",
+      "date_posted": "2026-10-14",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
+    },
+    {
+      "id": "simplify:a79f7fb4-d7b1-4429-a9e6-94c1462ee5d1",
+      "company": "Skydio",
+      "title": "Software Engineer Intern",
+      "location": "San Mateo, CA",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application?embed=true",
       "date_posted": "2026-10-14",
       "deadline": "",
       "season": "Summer 2027",
