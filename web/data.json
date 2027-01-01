@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2041,
+    "postings_tracked": 2039,
     "sources": 1,
-    "companies": 840,
+    "companies": 838,
     "last_updated": "2027-01-01"
   },
   "postings": [
@@ -15112,23 +15112,6 @@
       ]
     },
     {
-      "id": "simplify:a330f92d-8bbe-4101-99dd-42c10ff9ec7a",
-      "company": "Tarana Wireless",
-      "title": "Hardware Test Engineer Intern",
-      "location": "Milpitas, CA",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "url": "https://taranawireless.applytojob.com/apply/qLnpfwLHew/Hardware-Test-Engineer-Intern",
-      "date_posted": "2026-11-20",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
       "id": "simplify:e0dd6ddb-be26-46c8-90bf-1131ea814357",
       "company": "Microsoft",
       "title": "Research Intern - AI Serving Systems and Hardware",
@@ -17133,24 +17116,6 @@
       "category": "AI/ML/Data",
       "degrees": [
         "Bachelor's",
-        "Master's"
-      ]
-    },
-    {
-      "id": "simplify:8e9af166-ff54-453a-b560-244a89a45555",
-      "company": "Camping World",
-      "title": "Data Engineering Intern",
-      "location": "Chicago, IL / Lincolnshire, IL",
-      "locations": [
-        "Chicago, IL",
-        "Lincolnshire, IL"
-      ],
-      "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
-      "date_posted": "2026-11-13",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
         "Master's"
       ]
     },
