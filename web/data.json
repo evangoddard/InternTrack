@@ -1,11 +1,87 @@
 {
   "stats": {
-    "postings_tracked": 2040,
+    "postings_tracked": 2045,
     "sources": 1,
-    "companies": 842,
-    "last_updated": "2026-12-31"
+    "companies": 844,
+    "last_updated": "2027-01-01"
   },
   "postings": [
+    {
+      "id": "simplify:c117fef7-3e9f-444c-9d03-3a5fe5d87163",
+      "company": "IBM",
+      "title": "AI Native Hardware & Software Codesign Intern",
+      "location": "San Jose, CA / Yorktown Heights, NY",
+      "locations": [
+        "San Jose, CA",
+        "Yorktown Heights, NY"
+      ],
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:0a47b375-9aec-49a6-a569-720296f7b702",
+      "company": "Microsoft",
+      "title": "Research Intern - Azure Research, Systems",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:8f926926-c872-4394-a866-e10961924deb",
+      "company": "RosaicLabs",
+      "title": "Platforms Intern",
+      "location": "Santa Clara, CA",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "",
+      "category": "Hardware",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ]
+    },
+    {
+      "id": "simplify:57e1cb46-bc10-4cc6-88e0-851a4f8068de",
+      "company": "Great West Casualty Company",
+      "title": "Data Science Intern",
+      "location": "South Sioux City, NE / Sioux City, IA",
+      "locations": [
+        "South Sioux City, NE",
+        "Sioux City, IA"
+      ],
+      "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
     {
       "id": "simplify:28c06748-ed00-4c9c-a65b-a5818daff49f",
       "company": "CNH Industrial",
@@ -75,6 +151,41 @@
       "season": "",
       "category": "AI/ML/Data",
       "degrees": []
+    },
+    {
+      "id": "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
+      "company": "Empower",
+      "title": "Data Scientist Intern",
+      "location": "Greenwood Village, CO",
+      "locations": [
+        "Greenwood Village, CO"
+      ],
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    {
+      "id": "simplify:f12edd28-7430-4c0d-9db0-ed7461757328",
+      "company": "Loblaw Companies",
+      "title": "Master Data Analyst Co-op",
+      "location": "Toronto, ON, Canada",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+      "date_posted": "2026-12-31",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
+      ]
     },
     {
       "id": "simplify:e234de69-adbb-43d8-9fe5-28eba50f4684",
@@ -2840,21 +2951,6 @@
       ]
     },
     {
-      "id": "simplify:9b9ad98d-6387-472a-9e6f-b73e63b96b18",
-      "company": "Los Angeles Capital",
-      "title": "Global Trading Intern",
-      "location": "LA",
-      "locations": [
-        "LA"
-      ],
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
-      "date_posted": "2026-12-25",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": []
-    },
-    {
       "id": "simplify:af61c11e-85db-45bd-bcd0-019476e316fe",
       "company": "Hidden Level",
       "title": "Full Stack Software Engineer Intern - Summer 2027",
@@ -4365,6 +4461,23 @@
       "category": "AI/ML/Data",
       "degrees": [
         "PhD"
+      ]
+    },
+    {
+      "id": "simplify:f5bb4d30-a840-4cc8-8446-13cb80d6d91d",
+      "company": "City of Seattle",
+      "title": "Data Analyst Intern",
+      "location": "Seattle, WA",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
+      "date_posted": "2026-12-22",
+      "deadline": "",
+      "season": "",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
@@ -29757,24 +29870,6 @@
       "season": "Summer 2027",
       "category": "Software",
       "degrees": []
-    },
-    {
-      "id": "simplify:a8f74022-e7f9-431a-a969-0b7d525a735c",
-      "company": "Zions Bank",
-      "title": "Quantitative Modeling Analyst Intern - Corporate Quantitative Analytics",
-      "location": "United States",
-      "locations": [
-        "United States"
-      ],
-      "url": "https://zionsbancorp.taleo.net/careersection/joinexternalmobile/jobdetail.ftl?job=071620",
-      "date_posted": "2026-09-09",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Quant",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ]
     },
     {
       "id": "simplify:2ef8d3a4-d742-471f-81ab-d84c40ed6070",
