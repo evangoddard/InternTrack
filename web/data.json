@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2034,
+    "postings_tracked": 2035,
     "sources": 1,
-    "companies": 836,
+    "companies": 837,
     "last_updated": "2027-01-02"
   },
   "postings": [
@@ -17443,6 +17443,21 @@
         "Master's",
         "PhD"
       ]
+    },
+    {
+      "id": "simplify:7c3a4e38-9f60-4930-b927-0bca4f0e442f",
+      "company": "Brex",
+      "title": "Software Engineer Intern",
+      "location": "SF",
+      "locations": [
+        "SF"
+      ],
+      "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
+      "date_posted": "2026-11-11",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "Software",
+      "degrees": []
     },
     {
       "id": "simplify:47a7afaa-c52b-4d1d-94af-9a9176e50f40",
