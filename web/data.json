@@ -1,9 +1,9 @@
 {
   "stats": {
-    "postings_tracked": 2039,
+    "postings_tracked": 2038,
     "sources": 1,
     "companies": 838,
-    "last_updated": "2027-01-01"
+    "last_updated": "2027-01-02"
   },
   "postings": [
     {
@@ -2305,24 +2305,6 @@
       "category": "Product",
       "degrees": [
         "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:96b68bd5-f195-41eb-a28f-b68bfaac31a1",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Biomedical Image Processing & Machine Learning Co-op",
-      "location": "Lexington, MA",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "Winter 2027 / Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Master's",
-        "PhD"
       ]
     },
     {
@@ -6370,23 +6352,6 @@
         "Bellevue, WA"
       ],
       "url": "https://www.tesla.com/careers/search/job/293242",
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": [
-        "Bachelor's"
-      ]
-    },
-    {
-      "id": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
-      "company": "University of Phoenix",
-      "title": "Data Engineer Intern",
-      "location": "Remote in USA",
-      "locations": [
-        "Remote in USA"
-      ],
-      "url": "https://uop.avature.net/careers/JobDetail/26122",
       "date_posted": "2026-12-17",
       "deadline": "",
       "season": "Summer 2027",
@@ -15282,6 +15247,23 @@
       "degrees": [
         "Bachelor's",
         "Master's"
+      ]
+    },
+    {
+      "id": "simplify:7695a76f-bb7b-4733-b10c-b79149dba4d3",
+      "company": "Greenheck Group",
+      "title": "Data Analyst Co-op",
+      "location": "Schofield, WI",
+      "locations": [
+        "Schofield, WI"
+      ],
+      "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+      "date_posted": "2026-11-20",
+      "deadline": "",
+      "season": "Summer 2027",
+      "category": "AI/ML/Data",
+      "degrees": [
+        "Bachelor's"
       ]
     },
     {
