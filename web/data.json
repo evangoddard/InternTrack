@@ -1,8 +1,8 @@
 {
   "stats": {
-    "postings_tracked": 2038,
+    "postings_tracked": 2034,
     "sources": 1,
-    "companies": 838,
+    "companies": 836,
     "last_updated": "2027-01-02"
   },
   "postings": [
@@ -2368,21 +2368,6 @@
         "Lexington, MA"
       ],
       "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors",
-      "date_posted": "2026-12-26",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "AI/ML/Data",
-      "degrees": []
-    },
-    {
-      "id": "simplify:3a6d9152-e566-4870-9968-e9736b7d50b7",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-      "location": "Lexington, MA",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
       "date_posted": "2026-12-26",
       "deadline": "",
       "season": "Summer 2027",
@@ -5061,23 +5046,6 @@
       "season": "Summer 2027",
       "category": "Quant",
       "degrees": []
-    },
-    {
-      "id": "simplify:ec8f1998-d05d-44ab-b189-9a32593a651a",
-      "company": "Santander",
-      "title": "Digital Product Management Intern",
-      "location": "Boston, MA",
-      "locations": [
-        "Boston, MA"
-      ],
-      "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Product",
-      "degrees": [
-        "Bachelor's"
-      ]
     },
     {
       "id": "simplify:28166c64-6212-47f7-95ab-8f1d35a5c57a",
@@ -11291,21 +11259,6 @@
       "degrees": [
         "Bachelor's"
       ]
-    },
-    {
-      "id": "simplify:14940adb-94de-4cd6-a44e-3c170fdf7deb",
-      "company": "WoodmenLife",
-      "title": "Software Engineer Intern",
-      "location": "Omaha, NE",
-      "locations": [
-        "Omaha, NE"
-      ],
-      "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "season": "Summer 2027",
-      "category": "Software",
-      "degrees": []
     },
     {
       "id": "simplify:22a8d186-3291-4dcc-b160-16af9912e24b",
@@ -27452,23 +27405,6 @@
       "degrees": [
         "Bachelor's",
         "Master's"
-      ]
-    },
-    {
-      "id": "simplify:9861557d-858b-485b-a94e-ae1705e8c149",
-      "company": "Acuity",
-      "title": "Hardware Development Intern - Hardware",
-      "location": "Brossard, QC, Canada",
-      "locations": [
-        "Brossard, QC, Canada"
-      ],
-      "url": "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100/?ats=successfactors",
-      "date_posted": "2026-09-24",
-      "deadline": "",
-      "season": "",
-      "category": "Hardware",
-      "degrees": [
-        "Bachelor's"
       ]
     },
     {
